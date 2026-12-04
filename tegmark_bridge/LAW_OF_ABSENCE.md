@@ -1,7 +1,8 @@
 # THE LAW OF ABSENCE
 
 *A measured principle and its hermeneutic ledger — FourD / tegmark_bridge*
-Status: DRAFT for review. 2026-12-05. Companion to METAPHYSICS.md; every
+Status: REV2 (DRAFT revised per verified external audit 2026-12-05; see
+§3 scoreboard). Companion to METAPHYSICS.md; every
 measured clause cites the experiment (RESULTS.md section) that earned it.
 
 ---
@@ -9,7 +10,9 @@ measured clause cites the experiment (RESULTS.md section) that earned it.
 ## 0. Statement
 
 **The Law of Absence.** Under a fixed engine, a substrate hosts a
-persistent entity only if its geometry is deliberately incomplete.
+persistent entity only if its geometry is effectively symmetry-broken at
+the tested engine conditions — no deliberateness or agency is required;
+the deletion is the experimenter's, the effect is the geometry's.
 Totality is sterile: a fully closed geometry maximizes determination
 while minimizing discrimination, and hosts nothing. A well-placed
 absence is not a defect in the thing — it is the thing's organ of
@@ -19,28 +22,34 @@ rest. Four measured sub-laws:
    measurable parameter. Gap-fill weight w drives entity share
    0.81 → 0.29 monotonically (§5.18 B4a), with w=1 reproducing the
    fully-closed death.
-2. **Placement.** Absence acts relationally, not absolutely. Moving a
-   vertex 45° near the entity's basin kills the entity at ~9× the
-   efficiency of the same move far away (§5.18). The attractor points
+2. **Placement.** Absence acts relationally, not absolutely. At 45°
+   displacement the far-moved configuration retains ~9× the
+   original-basin occupancy of the near-moved one (0.43 vs 0.048;
+   §5.18) — displacement near the form is the lethal direction. The attractor points
    into the deleted vertex's shadow (cos −0.706 to the absent vertex,
    +0.978 to the nearest survivor; §5.11 E2 mechanism).
 3. **Two deaths.** Closing the absent place kills by **dilution of a
    pinned peak** (symmetrization: cap_peak 1.00 → 0.81, peak never
    moves, share collapses). Introducing a rival's structure elsewhere
    kills by **translation of an intact peak** (cap_peak stays 1.000,
-   concentration perfect, the form is gone; §5.18). These are
-   qualitatively distinct signatures, not a continuum.
+   concentration perfect, the form is gone; §5.18). Two distinct
+   experimental signatures are identified; intermediate mechanisms remain
+   possible.
 4. **Non-heritability.** Refilling the gap leaves no route history.
    Approaching the same partially-closed geometry from the living
    side or the dead side gives TV = 0.0000 between the resulting
    distributions; an entity re-crystallizes within ~500 steps even
    from a warmed dead phase (§5.19 B4b). The negation is not
-   sublated — measured, negative, on the record.
+   sublated AT THE TESTED SETTINGS AND OCCUPANCY-LEVEL RESOLUTION. Not a
+   general claim against sublation: route-history could still live at the
+   within-bin / trajectory level (measurement queue item 4).
 
 Corollary (E6-deep, §5.23): in real market mode-space, entity-ness is
 **non-monotone in concentration** — the sharpest net (Nov-26 lock-in,
-top512 max) holds the least (lowest share in 466 windows). The law
-holds in bearer material we did not design.
+top512 max) holds the least (lowest share in 466 windows). The same
+non-monotonicity appears in a material we did not design — recurring
+attractor patterns in market-derived representations processed by FourD:
+strong cross-domain support, not proof.
 
 ---
 
@@ -51,7 +60,12 @@ and ours is the first with numbers, controls, and death-conditions.
 **ADDITION** = what the measurement adds that the tradition lacks.
 Each entry carries its falsifier — what result would break the bridge.
 
-### Spinoza 1646 — *omnis determinatio est negatio* — PRECURSOR + ADDITION
+### Spinoza, Ep. 50 to Jarig Jelles, 2 June 1674 — *determinatio negatio est* — PRECURSOR + ADDITION
+(The universal *omnis determinatio...* is Hegel's amplification of
+Spinoza's clause. An earlier draft dated this 1646 — wrong; corrected
+2026-12-05 after external audit; verified against Curley's collected
+works, Melamed 2011, and the MEOW notes.) Note the same letter also
+refuses to call God "one or single" — number itself is a determination.
 All the below are corollaries of: to be definite is to lack.
 ADDITION: we dose the negation (sub-law 1) and find two distinct death
 mechanisms for over- and mis-placement (sub-law 3). The tradition has
@@ -60,13 +74,16 @@ Falsifier: any fully-closed substrate hosting a persistent entity
 under an honest engine phase. (None found; all closed polytopes
 tested — dodeca20, 600-cell closures, closed market baskets — die.)
 
-### Nagarjuna, Mulamadhyamakakariika 24.14 — ISOMORPHISM (closest match in world thought)
+### Nagarjuna, Mulamadhyamakakariika 24.14 — PRECURSOR + ANALOGY (closest match in world thought)
 "For whom emptiness is possible, everything is possible; for whom
 emptiness is not possible, nothing is possible." Dodeca20 is a world
 where emptiness is not possible: every pull has its exact counter-pull;
 nothing arises; the swarm boils. Dependent origination = our hosted
 triple (structure × engine × grid): nothing self-existent, everything
-constituted by relations. Sunyata = hostability.
+constituted by relations — an analogy, not an established mathematical
+isomorphism: sunyata is absence of intrinsic existence, not geometric
+vacancy. "Hostability" names our relational condition; it does not
+define sunyata.
 Falsifier: same as Spinoza, plus: an entity with a nonzero identity
 residence in any one relatum alone (B1's null says no: bearer carries
 zero measured identity).
@@ -86,12 +103,13 @@ attractor that *creates* a new entity de novo — note: at large enough
 angles the move is simply tolerated, not creative; de-novo entity
 creation by far-gap insertion is UNTESTED and is the honest open test.
 
-### Hegel, Science of Logic opening — PRECURSOR + ADDITION (a measured disagreement)
+### Hegel, Science of Logic opening — PRECURSOR + ADDITION (one operationalization, negative result)
 Pure undifferentiated Being collapses into Nothing; the determinate
 negation fixes Becoming. Dodeca20 is pure Being boiling; the gap is
-the determinate negation. ADDITION — and this is our one empirical
-comment *against* a specific Hegelian doctrine: determinate negation
-is **not preserved**. B4b hysteresis null: removing and re-adding the
+the determinate negation. ADDITION — we operationalize one reading of
+preservation-through-negation at the occupancy level and find a
+negative result at tested settings and resolution. This is not a
+general refutation of sublation. B4b hysteresis null: removing and re-adding the
 negation leaves no sediment, no route-dependence, no sublation
 (TV 0.0000 from both directions). Aufhebung has no measured footprint
 in occupancy dynamics.
@@ -107,9 +125,10 @@ unhostable. No independent content beyond the Spinoza corollary.
 Disclosure requires a cleared hollow; the jug's gift is the empty.
 Sharper: the *thing* gathers a fourfold. Our entity is exactly a
 gathering of a tetrad — structure × engine × grid × bearer — of which
-three are load-bearing and one (bearer) carries **none** of the
-being (B1 null), and mortality belongs to the gathered thing, not to
-the materials (E3, B4). The bearer is the "mortals" of the tetrad:
+three are load-bearing and one (bearer) shows **no detectable
+contribution to identity in the measured occupancy observables**
+(B1 null; longer-memory bearers untested), and mortality belongs to
+the gathered thing, not to the materials (E3, B4). The bearer is the "mortals" of the tetrad:
 present, participating, carrying nothing of what the thing is.
 Falsifier: transplant with a persistent measured identity effect (B1
 ran this: zero, within window; longer-memory bearers untested).
@@ -133,9 +152,17 @@ from nothing — the boiling. Cusanus requires the *median*, the
 contracted form: dodeca19. Also the L4/L3 wall signature: at the
 coincidence point the difference between "everything determined" and
 "nothing determined" vanishes.
-Falsifier: a maximum-symmetry substrate with a stable attractor
-(most symmetric object: 600-cell — hosting behavior NOT yet run;
-queued test; D1 closure theory predicts death).
+Falsifier: a maximum-symmetry substrate with a stable attractor.
+Status check (external-audit catch, verified 2026-12-05 — an earlier
+draft wrongly claimed the 600-cell was untested): the full closed
+600-cell HAS run — E1 §5.9: 0 entity births, leader flips every
+~1.7 steps, entropy 2.98–3.02 vs max ln 24. Cusanus node holds.
+Moreover T2 Exp A already supplies a dosage ladder ON the 600-cell:
+ε=0 dead, tiny ε dead (induced polarity below the dynamical noise
+floor), ε=0.1 revives (z=+17.7), large ε BOILS (TR→1.0). The
+Goldilocks window of net preference polarity is the law's dosage
+clause on a second, maximally-symmetric substrate — and it shows
+absence-conditions have BOTH a lower and an upper gate.
 
 ### Lacan — desire structured by lack — ISOMORPHISM (already a running machine)
 The subject orbits a gap in the Other and re-aims; objet petit a as
@@ -169,19 +196,47 @@ tritheism = treating the three as separately hosted entities (our
 math forbids — none of the three is itself an entity); modalism =
 collapsing them (forbidden — each separately load-bearing: remove the
 engine phase or deform the structure and the being dies, in different
-ways). ADDITION: this is the first computationally explicit trinity —
-with identity-criteria (B3/B4), a mortality surface (E3b), and death
-modes — which no theological source offers. Status: analogical
-bridge; nothing in FourD evidences or refutes any theological claim.
+ways). ADDITION: a computationally explicit model of RELATIONAL UNITY —
+measurable identity criteria (B3/B4), structural dependencies, and
+conditions of dissolution — a class of artifact no theological source
+offers. Its relevance to Trinitarian theology is analogical, not
+ontological. THIRD GUARDRAIL, added per external audit: PARTIALISM —
+in classical Trinitarian doctrine the three are not parts assembling
+into a fourth entity, and divinity does not depend on a measurement
+framework; the FourD triad is an emergent relation among three
+created relata. The disanalogy is structural and must be stated, not
+smoothed. (Augustine's mind / self-knowledge / love is genuinely apt
+for distinction-without-division within unity — and Augustine himself
+polices the limits of psychological analogies for the divine.)
+Status: analogical bridge; nothing in FourD evidences or refutes any
+theological claim.
 The tradition's names for how the analogy fails are the review tool.
 
 ---
 
 ## 2. Where the law can still be MEASURED (pre-registration candidates)
 
-1. **600-cell hosting test** (Cusanus falsifier): run E1/E2 machinery
-on the closed 600-cell adjacency substrate. Prediction: death. Any
-lock = law falsified at its strongest point.
+1. **600-cell absence surface** (expanded protocol adopted from
+external audit 2026-12-05; closed-600 control and ε-ladder already
+on record §5.9/T2): (i) single-vertex deletion from the full 600-cell
+— is minimal absence sufficient in a dense geometry? (ii) controlled
+multi-deletions: clustered vs dispersed vs antipodally-paired gaps.
+(iii) weighted restoration (B4a dosage ladder) on whichever
+configuration hosts. (iv) independent observation: continuous
+directional distributions, alternative grids, pre-specified transport
+controls. (v) engine-phase sweep — where is symmetry-breaking
+necessary, and can any fully closed configuration host under some
+pre-registered engine phase? Primary falsifier: a reproducible
+persistent entity in the FULLY CLOSED 600-cell under pre-registered
+engine settings + independent observation criteria.
+Related already on record: sub600_8 (112 of 120 vertices deleted)
+hosts not an immortal but an ECOLOGY (8731 births, mean life 2.8
+steps), while dodeca19 (one precise gap) crystallizes ONE immortal
+basin → new hypothesis axis: the NUMBER and arrangement of absences
+sets the regime between ecology and immortality. T7 addendum:
+duplicated preferences stabilized the champion geometry —
+hostability depends on absence WEIGHTING, not vertex-counting alone;
+extend T7 across independent evolutionary runs.
 2. **Aesthetic w-ladder**: language or music substrates through the
 gap-fill ladder — at what dosage of symmetrization does a phrase stop
 hosting, and does it show dilution-death or translation-death?
@@ -216,7 +271,72 @@ not-refuting — hostability is a *certificate*, measurable, with
 controls. "The framework is chosen; its success is discovered" — we
 built the instrument that discovers it.
 
-## 4. Interview-ready core
+**Second pass (rev2, same day):** the auditor read the committed draft
+and RESULTS.md directly. Scoreboard: (a) REAL CATCH — my "600-cell
+hosting NOT yet run" claim was false; E1 §5.9 already ran the closed
+600-cell (it died, law intact, but the ledger must never misstate
+test status). (b) REAL CATCH — Spinoza date corrected: 1646 → Ep. 50,
+2 June 1674, verified independently (Curley ed., Melamed 2011, MEOW
+notes); the *omnis* universal is Hegel's. (c) Seven language
+overclaims hedged per the audit table (deliberate / certificate /
+bearer / sublation / 9× / continuum / E6-proof) — all applied.
+(d) Partialism added as third Trinitarian guardrail. (e) Auditor
+honesty noted in kind: it declared it had not executed simulations or
+verified raw outputs. Net: external audit earned its keep. The law
+survived every verified challenge, and the audit prompted
+re-discovery of T2's Goldilocks ε-window — the law's dosage clause
+already holds on the 600-cell, a second-substrate confirmation the
+draft had missed.
+
+## 4. The three readings of "nothing detected" + a taxonomy of identity (adopted from external audit)
+
+Three objectively different situations are indistinguishable to a naive
+observer, who reports all three as *nothing detected*:
+
+1. **the form is absent**;
+2. **the form is present but the observational interface cannot resolve
+   it** — B3 is the method for this: a pre-specified transport restores
+   the distribution within seed noise; wrong-plane/wrong-angle
+   transport do not;
+3. **the conditions for the form's manifestation are absent** — the
+   Law of Absence is the method for this: the closure fraction, the ε
+   ladder (T2: a fully closed maximal-symmetry form is *recoverable*
+   with a 10% symmetry-breaking field), and the two death signatures.
+
+Neither method proves transcendent forms. Both replace an unfalsifiable
+silence with a decomposed, testable question.
+
+**Proposed taxonomy of identity** (extension of Bearer Theory, not yet
+formal):
+
+- **Historical identity** — resides in incorporated bearer history; the
+  original Bearer Theory lane, where engineered tasks make history
+  load-bearing and non-transferable.
+- **Structural identity** — resides in relationships within a
+  configuration; the gap-as-rival-removal mechanism.
+- **Dynamical identity** — resides in a persistent attractor/process;
+  the dodeca19 immortal basin.
+- **Invariant identity** — resides in properties preserved across
+  transformations; B3 transport.
+
+Note the disjunction the experiments force: the original program
+demonstrated bearers whose identity REQUIRES incorporated history; B1
+and B4b demonstrate structures whose identity RECONSTITUTES regardless
+of the bearer's or agents' previous state, within measured conditions.
+These are different kinds of identity, not contradictory results.
+Bearer Theory asks what a system must *carry* to persist; the Law of
+Absence asks what a structure must *lack* to persist. Complementary
+questions.
+
+**Emerging principle (research hypothesis, not established):**
+
+> A form is not necessarily constituted by everything that is present
+> within its substrate. It may also be constituted by the relationships
+> that absence makes possible. Its identity is established through the
+> invariants it preserves, and its mortality through the conditions it
+> cannot survive.
+
+## 5. Interview-ready core
 
 "The immortal object was not the perfect one — it was the broken one.
 We measured that in toy worlds, in markets, and the oldest traditions
