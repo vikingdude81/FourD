@@ -411,10 +411,29 @@ and are NOT to be re-litigated or silently re-interpreted:
    corrected scope).
 6. Bearer history null for the structural entity — SUPPORTED within
    tested observables (B1, B4b).
-7. Two structural death mechanisms — NEEDS invariant-measurement audit
-   (B4 was grid-based; re-audit queued).
-8. Market-derived geometries host persistent entities — NEEDS
-   invariant-measurement audit (E6 was grid-based; queued).
+7. Two structural death mechanisms — RESOLVED-REFUTED by Q7a (5.26):
+   under invariants there is ONE death (concentration loss; gap-fill M
+   ladder 0.936→0.0836 = dodeca20 floor). The B4 "takeover death" was
+   the same form (M 0.935-0.943, cap 1.0) parked at another grid
+   address. Hysteresis dM=0.0000 invariant. Fourth grid-observational
+   collapse after B2/E7/E8: the grid keeps watching forms move and
+   calling it death.
+8. Market-derived geometries host persistent entities — DEMOTED, NOT
+   SUPPORTED as frame-free (Q7b 5.29: E8 scalars degenerate on
+   4-vector drive, M=0.732 flat incl. control; Q7c 5.30: rotating the
+   measuring cones by one fixed R0 destroys the dynasty — LOCKED
+   retention 2/29=0.069 vs non-LOCKED 0.030 (n.s.), sign-control
+   retention 4/29=0.138 — worse than noise. The basin-6 dynasty was
+   data×grid-orientation interaction, a fifth observational-absence
+   case. E6-deep signal null stands; existence claim demoted to
+   grid-relative.)
+10. Law-of-Absence phase-robustness — STRONG within this engine family
+    (Q8 5.27: full600 dead at all 45 phases M≤0.086; del1 alive at all
+    phases M≥0.747; fatigue-rate inert on invariant M).
+11. Structural route is body-parameter-independent — STRONG within
+    tested knobs (E9/E9b 5.28 logged nulls: no scalar gain or noise
+    body forecloses the form; third bearer-independence null with B1,
+    E5).
 9. "The Law of Absence applies universally" — OPEN HYPOTHESIS. Never a
    law claim beyond tested substrates and engine conditions.
 

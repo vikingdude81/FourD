@@ -1127,3 +1127,25 @@ upgraded by E8a-style scalars; the correct frame-free instrument is the
 E7-style ROTATED-GRID transport test (does a LOCKED window stay LOCKED when
 the measuring cones are rotated by a fixed prespecified 4D rotation?).
 Launched as q7c (q7c_market_rotgrid.py).
+
+## 5.30 Q7c — rotated-grid transport audit: market dynasty does NOT survive (2026-12-05)
+Script q7c_market_rotgrid.py (pre-registered R1/R2; fixed R0 = seed-77,
+0.7 rad plane(0,1) + 1.3 rad plane(2,3) applied to eng.macro_centers;
+same windows/prefs/seeds as Q7b). CSV q7c_market_rotgrid.csv.
+
+R1 FAIL: of 29 fixed-grid LOCKED windows, retention nchg_rot=0 = 2/29
+(0.069) vs non-LOCKED baseline 13/437 (0.030) — Fisher n.s.
+R2 FAIL: sign-scrambled control retention on the same windows 4/29 (0.138),
+ABOVE real prefs. corr(share_rot, share_fixed) = 0.330.
+
+Reading: E6's LOCKED dynasties (incl. basin-6 dynasty Aug-24→Oct-13) are
+data×grid-orientation interactions, not frame-free entities. This is the
+FIFTH observational-absence collapse (B2 leader cliff, E7 three-fates,
+B4 takeover, Q7a takeover re-collapse, E6 dynasty). The market lane keeps
+only its NEGATIVE results as frame-free: no price signal (E6-deep) and
+no invariant concentration advantage over mode-sign controls (Q7b).
+The geometry lane (600-cell/dodeca) keeps its POSITIVE results because
+those were audited with invariants + rotated grids from E8 onward.
+Methodological law for this program, now five times demonstrated:
+any claim from one fixed measuring grid is provisional until the grid is
+rotated.
