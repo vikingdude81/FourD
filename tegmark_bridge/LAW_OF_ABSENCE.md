@@ -252,6 +252,24 @@ fates; clustered ladders raise share without persistence). The dosage
 clause survives but is refined: dosage acts through closure integrity
 and placement, not vertex arithmetic. Remaining sub-protocol: weighted
 restoration on the hosting del1_s3 configuration (next run).
+**E8 FOLLOW-UP (RESULTS §5.25): (d) above is RETRACTED.** The 600-cell
+is vertex-transitive, and under rotation-invariant order parameters
+(mean resultant length M, cap fraction, cov-spectrum) ALL single-vertex
+deletions host the SAME tightly concentrated form (M = 0.936, identical
+across victims to <1e-4; cap = 1.000). The "three fates" were the fixed
+24-basin measuring grid resolving one true cluster at three
+orientations — a computational DEMONSTRATION of observational absence
+(§4 reading 2): the form persisted; the net failed to resolve it.
+Corrected general form: minimal absence (one vertex of 120) hosts, for
+every victim, precisely because it breaks closure; closure-preserving
+absence hosts nothing by any observer-independent measure (full vs
+anti12: M 0.083 vs 0.084, degenerate cov-spectra). Dosage clause
+confirmed on the second substrate: weighted restoration of the deleted
+vertex collapses the form monotonically (M 0.936 → 0.084, share
+0.767 → 0.093) and w=1 reproduces the closed-cell death state.
+Corollary adopted: **entity claims on regular substrates must report at
+least one rotation-invariant order parameter** — basin occupancy is
+grid × form, not form. The observer's net is part of the measurement.
 2. **Aesthetic w-ladder**: language or music substrates through the
 gap-fill ladder — at what dosage of symmetrization does a phrase stop
 hosting, and does it show dilution-death or translation-death?
@@ -350,6 +368,19 @@ questions.
 > that absence makes possible. Its identity is established through the
 > invariants it preserves, and its mortality through the conditions it
 > cannot survive.
+
+**Taxonomy of absence, completed by E8 (2026-12-05).** The experiments
+now sort absence into three kinds matching the three readings above:
+STRUCTURAL absence (an element missing from the substrate — vertex
+deletion), DYNAMICAL absence (the conditions for a form are not
+realized — closure-induced cancellation), and OBSERVATIONAL absence
+(the form persists but the measuring interface fails to resolve it —
+E8's del1_s1: one true cluster, share 0.317 on one grid orientation
+and 0.768 on another, M = 0.936 regardless). The third kind is no
+longer hypothetical: E8 produced the first controlled instance in this
+program. "A failure to observe a form may be a property of the net,
+not of the form" is now an experimental statement with numbers
+attached, obtainable without any metaphysical commitment.
 
 ## 5. Interview-ready core
 
