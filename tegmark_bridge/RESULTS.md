@@ -948,3 +948,75 @@ Findings:
 6. The dual-grid criterion earned its keep: del1_s1/s2 look immortal on
    the rotated grid alone and flicker on the standard grid; without the
    independent grid we would have misfiled both.
+
+### 5.25 E8 — symmetry equivalence and observational absence (external audit response)
+
+Run: `python tegmark_bridge/e8_symmetry.py` (outputs/e8_symmetry.json).
+Pre-registered before scoring. Trigger: external audit catch that the 600-cell
+symmetry group is VERTEX-TRANSITIVE — all single-vertex deletions are the same
+intrinsic geometry in different orientations — so E7's "three victims, three
+fates" (RESULTS §5.24) had to be observational artifact, finite sampling, or
+implementation-level symmetry breaking.
+
+E8a — rotation-invariant order parameters (deliberately grid-free):
+mean resultant length M(t) = ||mean_i u_i(t)||, cap fraction within 60 deg of
+the instantaneous mean direction, and the cov-spectrum of the agent cloud;
+5 seeds per config, 4000 steps, transient excluded.
+
+| config | M (mean, 5 seeds) | cap | cov-spectrum | fixed-grid share (E7 metric) |
+|---|---|---|---|---|
+| full | 0.083 | 0.25 | [0.30, 0.27, 0.23, 0.20] | 0.093 |
+| anti12 | 0.084 | 0.25 | [0.30, 0.26, 0.23, 0.20] | 0.094 |
+| del1_s1 | 0.9362 | 1.000 | [0.876, 0.049, 0.040, 0.031] | 0.317 |
+| del1_s2 | 0.9363 | 1.000 | [0.883, 0.047, 0.038, 0.031] | 0.418 |
+| del1_s3 | 0.9362 | 1.000 | [0.876, 0.049, 0.042, 0.032] | 0.768 |
+
+Between-config differences <= 0.0001, i.e. below the within-config seed band.
+Pre-registered verdict: SAME_FATE / ORIENTATION_ARTIFACT for all three.
+
+E8b — twin transport (B3 method, SO(4) rotations fixed before running):
+R_ab = H_{da+db} H_{da} maps deleted vertex da -> db. Engine P_s3 run with
+initial agents of s1 (resp s2) pre-rotated by R_13 (resp R_23), same seeds.
+All 6 twins: fixed-grid leader locked 3500/3500, TV(transported occupancy vs
+native s3) = 0.0000 vs seed band 0.0015; EQUIV=True. Noise is drawn in fixed
+coordinates (not equivariant), giving 12-16 deg agent-wise drift by t=4000 —
+the attractor held through the drift anyway.
+
+E8c — weighted restoration ladder on del1_s3 (B4a semantics: weight = pref
+row norm applied AFTER normalization), 3 seeds:
+
+| w | 0.0 | 0.25 | 0.5 | 0.75 | 1.0 |
+|---|---|---|---|---|---|
+| M | 0.936 | 0.920 | 0.887 | 0.790 | 0.084 |
+| share | 0.767 | 0.712 | 0.612 | 0.406 | 0.093 |
+
+Monotone collapse; w=1 reproduces the full-cell death state (M 0.084 vs
+0.083; share 0.093) on a second, much denser substrate. Dosage clause
+generalizes.
+
+Verdicts and retractions:
+1. RETRACTED (E7 finding 4/5): the "victim-geometry lottery" and the claim
+   that hosting on the 600-cell depends on WHICH vertex is deleted. Under
+   grid-free invariants all single-vertex deletions host the SAME tightly
+   concentrated form (M 0.936, cap 1.000). The three "fates" were the fixed
+   24-basin measuring grid resolving one true cluster at three different
+   orientations relative to its wedge boundaries. This is the first
+   computational DEMONSTRATION of observational absence (§4 reading 2):
+   the form was there all along; the net failed to count it.
+2. RETRACTED (E7): "the placement sub-law is confirmed on a second
+   substrate" — what E7 measured was grid placement, not substrate
+   placement. The dodeca19 near/far displacement placement result (§5.18)
+   is a different, relational measurement and stands.
+3. CONFIRMED and strengthened: the closure law. full and anti12 are
+   identical under grid-FREE invariants (M 0.083 vs 0.084, cov-spectra
+   degenerate) — closure death is observer-independent, unlike del1 fates.
+   Minimal absence sufficient: del1 hosts — but now for ALL victims, so
+   "minimal absence breaks closure and hosts" is the correct general form.
+4. E7 errata adopted (audit): §5.24 has 12 substrates x 3 seeds + 2 probes
+   = 38 runs, not 14x3; N=32/512 probes vary POPULATION SIZE, not engine
+   phase (noise/fatigue/steering sweeps still open); the birth criterion
+   does not separate pre-existing leaders from born-during-observation;
+   3500-step persistence is finite-horizon, not literal immortality.
+5. Method lesson: basin-occupancy statistics are grid-geometry x form, not
+   form. Any future entity claim on regular lattices must report at least
+   one rotation-invariant order parameter (M, cap, cov-spectrum).
