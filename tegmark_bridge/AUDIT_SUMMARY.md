@@ -255,6 +255,7 @@ cd FourD
 .venv/Scripts/python.exe tegmark_bridge/e5_dtype.py
 .venv/Scripts/python.exe tegmark_bridge/e6_market_entity.py
 .venv/Scripts/python.exe tegmark_bridge/e6b_edge.py
+.venv/Scripts/python.exe tegmark_bridge/e6_deep.py
 ```
 Raw JSON in `tegmark_bridge/outputs/` (gitignored; regenerate locally).
 Expected: seed-deterministic numbers within ±0.1 z on reruns (fixed seeds).

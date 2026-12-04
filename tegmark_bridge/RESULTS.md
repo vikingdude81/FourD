@@ -849,3 +849,36 @@ possible on 13 months. Deep-history rerun in progress: LPF price
 cache being backfilled 10 years via yfinance (price_history.py
 --backfill), universe fixed to today's 113 names, E6/E6b to be
 re-scored over ~5 years / ~150+ episodes before any edge claim.
+
+### 5.23 E6-deep — ten-year entity watch + pre-registered edge verdict (NULL)
+
+returns_deep.csv: 2,512 days (2016-12-06 -> 2026-12-03), 89-113 names
+live per date, from the 10y yfinance backfill of the LPF cache.
+466 windows (step 5d), same fp64 mode-space machinery, same controls,
+inline forward-excess scoring (e6_deep.py).
+
+EXISTENCE CLAIM SURVIVES the decade:
+- 29 LOCKED windows (nchg=0 across both seeds) in 10 years, 7 runs of
+  >=2 consecutive windows, max run 8 (2021 melt-up era); locked windows
+  cluster in quiet/compressed regimes (2021: 8, 2024: 4, 2026: 13).
+- Locked windows are geometry-carried as before: e.g. 2021-08 share
+  0.398 vs sign-control 0.270; 2026-02 0.337 vs 0.246. Entities recur
+  across regimes; they are not a 2026 fluke.
+
+SIGNAL CLAIM DIES at power:
+- Episode-level ex20 (pre-registered states): LOCKED -0.74% (n=13),
+  MIGRATING -1.26% (n=72), BOILING -0.79% (n=67).
+- LOCKED vs BOILING diff +0.05%, permutation p = 0.98 -> dead flat.
+- corr(share, ex20) = -0.047.
+- Control means: static-basin -0.69%, random-basin +1.09% — leader-
+  basin portfolios do NOT beat a randomly chosen basin over 10 years.
+- The 13-month directional hint (LOCKED +2.0 / BOILING -3.8) was
+  small-sample noise, exactly as the pre-registration anticipated.
+
+Verdict for the record: persistent entities in real market mode-space
+are a replicated REGIME-OBSERVABLE (existence, recurrence,
+geometry-carried, lock-in != crystallization), but entity state as a
+forward-return signal is a hard NULL over 10 years / 152 episodes.
+Any future edge claim must come from a different readout (e.g. the
+B4 deformation signatures or lead/lag vs VEX walls), pre-registered
+anew. This is the discipline working, not failing.
