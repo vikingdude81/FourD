@@ -389,3 +389,69 @@ We measured that in toy worlds, in markets, and the oldest traditions
 in the world said it first. What we added is a knob: you can dial the
 absence, watch the form thicken and thin, and see exactly which way
 it dies."
+
+## 6. Consolidation milestone (2026-12-05, adopted from external audit)
+
+**Frozen measured core.** The following are closed at current standards
+and are NOT to be re-litigated or silently re-interpreted:
+
+1. Antipodal closure suppresses directional concentration under the
+   tested engine — STRONG (E1 §5.9, E7 full/anti ladders, E8
+   invariants; full M=0.083 = uniform-noise floor 1/√128=0.088).
+2. Closure-preserving absence does not restore concentration — STRONG
+   (anti12: M=0.084, share 0.094; 24 vertices removed, nothing gained).
+3. Dosage: restoring absence progressively suppresses the form —
+   REPLICATED on two substrates (B4a gap-fill w-ladder on dodeca;
+   E8c restoration ladder on del1_s3: M 0.936→0.084, death at w=1).
+4. Equivalent geometries can appear different through a fixed grid —
+   DEMONSTRATED (E8: three fates → one form, M=0.936 across all
+   single-victim deletions).
+5. Identity survives rigid transformations — SUPPORTED at distribution
+   level (B3; E8 twin transport at occupancy level with the E8b
+   corrected scope).
+6. Bearer history null for the structural entity — SUPPORTED within
+   tested observables (B1, B4b).
+7. Two structural death mechanisms — NEEDS invariant-measurement audit
+   (B4 was grid-based; re-audit queued).
+8. Market-derived geometries host persistent entities — NEEDS
+   invariant-measurement audit (E6 was grid-based; queued).
+9. "The Law of Absence applies universally" — OPEN HYPOTHESIS. Never a
+   law claim beyond tested substrates and engine conditions.
+
+**The three-space separation (now formal).** Structure/dynamics
+X_{t+1}=F_P(X_t,ξ_t); observation y_t=O_G(X_t); invariant measurement
+I(RX_t)=I(X_t). P (substrate), X (dynamical state), G (measuring
+interface) are distinct objects. Pre-E8 practice sometimes attributed
+properties of y_t directly to X_t; E8 is the cautionary worked
+example. Corollary for the metaphysical ledger: the observational
+interface is load-bearing for our *knowledge* of a form without being
+load-bearing for the form's *existence* (applies to the Trinity
+analogy: the triple structure×engine×grid is an epistemic triple, not
+a claim that divinity requires a measurement framework).
+
+**Structural identity vs developmental identity (bridge to Bearer
+Theory).** The FourD entity is structural identity: sustained by
+configuration + dynamics, reconstitutes after history reset (B1/B4b),
+non-transferable bearer effects never detected — consistent with the
+Generic-Policy Escape Principle of *When Identity Is Load-Bearing*
+(Aug 2026): fixed preferences provide a non-incorporated route, so
+bearer-specificity is not recruited (the archived FourD transplant
+null — self 2.714 vs wrong 2.716, basin divergence 0.003 — was
+predicted by that paper months before B1/E8). Constitutive GPT
+demonstrates the other kind: developmental identity (freeze drop
+0.607; self-vs-wrong gap 0.509±0.049). A persistent form is not
+necessarily a developmental self.
+
+**Queue (updated):**
+- Q6. **Factorial structural×developmental experiment (the unifier).**
+  From the Aug paper §10 falsifiable prediction, now instrumentable:
+  give the engine a task that *requires an integrated body parameter*
+  (foreclosing the structural route), then repeat self-vs-wrong-bearer
+  with E8-grade invariants. Cell (foreclosed × adaptive bearer) is
+  where developmental identity in FourD would first be demonstrable.
+  Highest-value next experiment in the whole program.
+- Q7. Re-audit B4 death mechanisms and E6 market classifications under
+  rotation-invariant order parameters (reanalysis of saved data; no
+  new simulations needed).
+- Q8. Engine-phase sweeps (noise scale, fatigue rate, steering gain)
+  on del1_s3 + full — E7 varied population size, not engine phase.
