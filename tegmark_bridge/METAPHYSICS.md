@@ -190,3 +190,18 @@ cross-engine glider transplant; E5 composites).
 - All theses are read off effect sizes of order |z| ≫ 5 where claimed;
   horizon-relative existence (Thesis VII) is the only thesis currently supported
   by single runs rather than swept conditions.
+
+---
+
+## Pointer (2026-12-05): LAW_OF_ABSENCE.md
+
+The measured core of this file is consolidated in
+`tegmark_bridge/LAW_OF_ABSENCE.md` — statement (dosage, placement,
+two deaths, non-heritability), the hermeneutic ledger (Spinoza,
+Nagarjuna, tzimtzum, Hegel with our sublation-null, Adorno,
+Heidegger's tetrad, Derrida trace-knob, Cusanus, Lacan, Trinity with
+guardrails, Wittgenstein 6.34), each bridge labeled
+PRECURSOR/ISOMORPHISM/ADDITION with its falsifier, plus the
+pre-registered measurement queue (600-cell hosting test first) and a
+cross-model audit note on the ChatGPT repo scan. Status: DRAFT for
+user review.
