@@ -882,3 +882,69 @@ forward-return signal is a hard NULL over 10 years / 152 episodes.
 Any future edge claim must come from a different readout (e.g. the
 B4 deformation signatures or lead/lag vs VEX walls), pre-registered
 anew. This is the discipline working, not failing.
+
+### 5.24 E7 — the 600-cell absence surface (Law of Absence, queue item 1)
+
+Run: `python tegmark_bridge/e7_absence.py` (outputs/e7_absence.json).
+Pre-registered before scoring (protocol + verdict criteria + predictions
+P1-P4 in the script header). Substrates: vertex deletions from the exact
+600-cell set; single (3 victims), clustered k=4/12/24, dispersed
+k=4/12/24 (farthest-point sampling), antipodal-pair k=4/12 (closure
+preserved by construction). Engine as E1, N=128, 4000 steps, 3 seeds,
+500-step transient excluded. Independent observation: a fixed SO(4)-
+rotated macro grid measured every step alongside the standard grid;
+HOSTS_ENTITY requires persistence on both.
+Method note: first launch exposed an unmeasured-pre-window artifact
+(zero rows read as a leader run); no verdict was scored before the fix
+(both grids measured every step). disp-ladders accidentally ran a second
+closure test: farthest-point sampling on a centrally symmetric lattice
+picks exact antipodes, so all disp substrates kept closure_frac=1.0.
+
+Results (std-grid / rot-grid; verdict per pre-registered criteria):
+
+| substrate | nv | closure | verdict | leader max_life (std/rot) | share | entropy |
+|---|---|---|---|---|---|---|
+| full (closed) | 120 | 1.000 | DEAD_FLICKER | 17 / 26 | 0.093 | 3.02 (~ln24) |
+| del1_s1 | 119 | 0.992 | INTERMEDIATE | 22 / 3500 | 0.317 | 1.70 |
+| del1_s2 | 119 | 0.992 | ECOLOGY | 256 / 3500 | 0.418 | 1.53 |
+| del1_s3 | 119 | 0.992 | HOSTS_ENTITY | 3500 / 1276 | 0.768 | 0.66 |
+| clus4 | 116 | 0.966 | DEAD_FLICKER | 15 / 3500 | 0.520 | 0.83 |
+| disp4/12/24 | 116/108/96 | 1.000 | DEAD_FLICKER | ~17 / ~20 | 0.093 | 3.02 |
+| clus12 | 108 | 0.889 | INTERMEDIATE | 197 / 61 | 0.267 | 1.88 |
+| clus24 | 96 | 0.750 | INTERMEDIATE | 172 / 54 | 0.215 | 2.07 |
+| anti4 | 112 | 1.000 | DEAD_FLICKER | 23 / 19 | 0.093 | 3.02 |
+| anti12 | 96 | 1.000 | DEAD_FLICKER | 15 / 21 | 0.094 | 3.01 |
+
+Phase probe: closed cell at N=32 (nchg 2516) and N=512 (nchg 2085) —
+death at both agent numbers.
+
+Findings:
+1. **P1 confirmed and strengthened**: closed 600-cell dies at every
+   engine phase probed (N=32/128/512), on both grids. Primary falsifier
+   of the Law of Absence stands: no persistent entity in fully closed
+   geometry.
+2. **P2 decisive — the sharpest result of the lane**: deleting 24
+   vertices in antipodal pairs yields statistics indistinguishable from
+   the intact cell (entropy 3.01-3.02, 0 births, mean leader life 1.7).
+   MASSIVE absence hosts nothing when closure is preserved. The
+   raw-absence-count hypothesis is refuted; the closure law holds.
+3. **P3 confirmed**: a SINGLE vertex deletion (victim s3) hosts a
+   dodeca19-class immortal: one basin locked 3500/3500 steps, share
+   0.768, entropy 0.66, persisting under the independent rotated grid
+   (max life 744-1276 across seeds, all >=500). Minimal absence is
+   sufficient on the densest regular substrate we have.
+4. **P4 failed informatively**: hosting is a victim-geometry lottery,
+   not a dosage ramp. Three single deletions, three fates (immortal /
+   ecology / flicker); clustered multi-deletions raise share without
+   producing dual-grid persistence (clus4: share 0.52 but std-grid max
+   life 15). Consistent with the gap-as-rival-removal mechanism: the
+   deletion must fall in a basin's shadow to create an attractor; on a
+   dense lattice most deletions cancel.
+5. Ecology<->immortal axis updated: sub600_8 (112 absences, dense) ->
+   ecology; dodeca19 (1 absence, sparse) -> immortal; 600-cell del1_s3
+   (1 absence, dense) -> immortal. Substrate density does not decide;
+   absence PLACEMENT relative to basin structure does — the placement
+   sub-law now has a second-substrate confirmation.
+6. The dual-grid criterion earned its keep: del1_s1/s2 look immortal on
+   the rotated grid alone and flicker on the standard grid; without the
+   independent grid we would have misfiled both.

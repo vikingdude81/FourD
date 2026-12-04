@@ -158,6 +158,7 @@ for name, P in subs.items():
             for t in range(1, len(occ)):
                 if lead[t] == cur: ln += 1
                 else: runs.append(ln); cur = lead[t]; ln = 1
+            runs.append(ln)
             thr = 0.2 * N
             births = int(((occ[:-1] < thr) & (occ[1:] >= thr)).sum())
             ent = -((occ / N) * np.log((occ + 1e-9) / N)).sum(1).mean()
@@ -199,7 +200,8 @@ for nprobe in (32, 512):
     eng = make_engine("cuda:0", nprobe, STEPS, V600, "s3")
     for _ in range(STEPS): eng.step()
     B = eng.hist_macro_basin[:, :STEPS].cpu().numpy()
-    occ = np.array([np.bincount(B[:, t], minlength=24) for t in range(STEPS)]).T.astype(float)
+    nb = int(B.max()) + 1
+    occ = np.array([np.bincount(B[:, t].clip(0), minlength=nb) for t in range(STEPS)]).astype(float)
     lead = occ.argmax(1)
     runs = []; cur = lead[0]; ln = 1
     for t in range(1, STEPS):
