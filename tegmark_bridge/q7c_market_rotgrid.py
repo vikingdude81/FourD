@@ -56,7 +56,7 @@ def window_prefs(df):
 def run_rot(P, seed):
     torch.manual_seed(seed); np.random.seed(seed % 2**31)
     eng = make_engine("cuda:0", N, STEPS, P, "s3")
-    eng.macro_centers = eng.macro_centers @ torch.tensor(R0, device=eng.macro_centers.device).T
+    eng.macro_centers = eng.macro_centers @ torch.tensor(R0, dtype=eng.macro_centers.dtype, device=eng.macro_centers.device).T
     for t in range(STEPS):
         eng.step()
     B = eng.hist_macro_basin[:, FIRST:STEPS].cpu().numpy()
