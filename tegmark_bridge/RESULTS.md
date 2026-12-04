@@ -1020,3 +1020,20 @@ Verdicts and retractions:
 5. Method lesson: basin-occupancy statistics are grid-geometry x form, not
    form. Any future entity claim on regular lattices must report at least
    one rotation-invariant order parameter (M, cap, cov-spectrum).
+
+**E8b description correction (external audit 2026-12-05, adopted).** E8b
+pre-rotates the *initial conditions* of s1/s2 into the s3 frame and
+shows the resulting occupancy matches native s3. That is evidence of
+**attractor convergence from transported initial conditions despite
+changed starting points and fixed-coordinate noise drift** — not a
+direct transport-and-compare of complete continuous trajectories. E8a's
+invariants, not E8b, carry the equivalence claim. No re-run required;
+the correction bounds the claim, it does not reverse it.
+
+**Noise-floor anchor (external audit, adopted).** For 128 uniformly
+random agents on S³ the expected mean resultant length is ≈ 1/√128 =
+0.088. The full-cell and anti12 values (0.083, 0.084) sit exactly at
+this unorganized-population baseline, while all del1 configs sit at
+0.936. The gap between 0.088 and 0.936 is the quantitative difference
+between "no directional organization" and "a form" — observer-
+independent, no grid, no threshold tuning.
