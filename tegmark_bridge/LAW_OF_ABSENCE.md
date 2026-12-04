@@ -216,7 +216,8 @@ The tradition's names for how the analogy fails are the review tool.
 
 ## 2. Where the law can still be MEASURED (pre-registration candidates)
 
-1. **600-cell absence surface** (expanded protocol adopted from
+1. **600-cell absence surface** — RUN 2026-12-05 (E7), resolved below
+(expanded protocol adopted from
 external audit 2026-12-05; closed-600 control and ε-ladder already
 on record §5.9/T2): (i) single-vertex deletion from the full 600-cell
 — is minimal absence sufficient in a dense geometry? (ii) controlled
@@ -237,6 +238,20 @@ sets the regime between ecology and immortality. T7 addendum:
 duplicated preferences stabilized the champion geometry —
 hostability depends on absence WEIGHTING, not vertex-counting alone;
 extend T7 across independent evolutionary runs.
+**RESOLVED — E7 run 2026-12-05 (RESULTS §5.24).** Outcome: (a) the
+primary falsifier did NOT fire — closed 600-cell dies at every engine
+phase probed (N=32/128/512), both grids; (b) antipodal-pair deletions
+(8–24 absences, closure preserved) are statistically identical to the
+intact cell — the raw-absence-count hypothesis is REFUTED, the closure
+law holds; (c) minimal absence is sufficient: single-vertex deletion
+del1_s3 hosts an immortal (share 0.768, locked 3500/3500, persists on
+the independent rotated grid); (d) the ecology↔immortal axis is NOT
+set by absence count or substrate density but by absence PLACEMENT
+relative to basin structure (three single-victim deletions → three
+fates; clustered ladders raise share without persistence). The dosage
+clause survives but is refined: dosage acts through closure integrity
+and placement, not vertex arithmetic. Remaining sub-protocol: weighted
+restoration on the hosting del1_s3 configuration (next run).
 2. **Aesthetic w-ladder**: language or music substrates through the
 gap-fill ladder — at what dosage of symmetrization does a phrase stop
 hosting, and does it show dilution-death or translation-death?
