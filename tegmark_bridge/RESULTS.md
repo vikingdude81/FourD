@@ -1062,3 +1062,22 @@ survives under invariants; warm-start history fully absorbed by the attractor.
 Confidence-ladder update: "two distinct structural death mechanisms" DOWNGRADED
 — under rotation-invariant measures there is ONE death (concentration loss via
 restored closure). The second "mechanism" was the grid watching the form move.
+
+## 5.27 Q8 — engine-phase domain of validity (2026-12-05)
+Script q8_engine_phase.py. 45-point grid steering_strength x exploration_noise
+x fatigue_rate x {full600, del1_s3} x 2 seeds, 3000 steps. Outputs
+q8_engine_phase.json.
+
+L1 PASS: closure death robust — full600 invariant M stays in [0.0655, 0.0856]
+(noise floor 0.088) at EVERY engine phase tested. Closure death is not an
+engine-phase artifact.
+L2 PASS: gap form robust — del1_s3 M stays in [0.7474, 0.9952] at every phase
+(worst: steering 1.4 + noise 0.4; still 8.5x the noise floor).
+Fatigue rate has EXACTLY zero effect on invariant M within the observation
+window at fixed steering/noise (identical values across all three fatigue
+settings): fatigue redistributes WHICH basin leads but cannot by itself
+destroy or create concentration.
+
+Gain calibration (dodeca19, steering = 0.707g, g in 0.2..3.0): M falls
+monotonically 0.989 -> 0.816, never below 0.8. No kill band: body GAIN is
+not load-bearing for the structural route (E9 v1 abort, see 5.28).
