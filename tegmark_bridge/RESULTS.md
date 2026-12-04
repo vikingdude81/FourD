@@ -1081,3 +1081,30 @@ destroy or create concentration.
 Gain calibration (dodeca19, steering = 0.707g, g in 0.2..3.0): M falls
 monotonically 0.989 -> 0.816, never below 0.8. No kill band: body GAIN is
 not load-bearing for the structural route (E9 v1 abort, see 5.28).
+
+## 5.28 E9/E9b — adaptive-foreclosure attempts: logged nulls + scoping result (2026-12-05)
+Goal (Q6, pre-registered from When_Identity_Is_Load_Bearing s10): build a
+FourD cell where the STRUCTURAL route (fixed preferences + geometry) is
+foreclosed and only a bearer carrying body-specific history restores the
+form, then run self-vs-wrong-bearer transplant.
+
+E9 v1 (body = steering-gain multiplier): calibration scan g in 0.3..3.0,
+M 0.82-0.98, no kill band. Cells NOT scored (pre-registered abort). LOGGED NULL.
+E9 b (body = exploration-noise multiplier): calibration grid theta in 0.5..4.0
+x c in 0.1..2.0. Worst c=1.0 cell: theta=4.0 -> M=0.4636 > 0.30 foreclosure
+gate; rescue branch confirmed (theta=4.0, c=0.1 -> M=0.9118). No foreclosable
+pair. LOGGED NULL. Cells NOT scored.
+
+SCOPING CONCLUSION (measured, not assumed): across 45 engine phases (5.27),
+a 12-point gain scan and a 40-point noise x gain grid, NO scalar body
+parameter acting on global engine dynamics can kill a hostable form — the
+attractor absorbs every reparametrization (Q8 L2, E9 nulls), and low-gain
+bearsers compensate noise loads. Within this engine family the structural
+route is body-parameter-independent — a THIRD independent bearer-independence
+null alongside B1 (bearer-state transplant) and E5 (arithmetic substrate).
+A load-bearing DEVELOPMENTAL identity test therefore cannot use
+form-maintenance as the task: it needs a payoff functional on body-specific
+states (the Bearer Theory transformer lane's J(B) structure), not on the
+invariant concentration that geometry itself guarantees. FourD answers the
+structural-identity half decisively; the developmental-identity half
+requires a different payoff architecture than any engine knob can foreclose.
