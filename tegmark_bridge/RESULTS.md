@@ -737,3 +737,37 @@ state (B1), and non-rigid deformation routes with dead-phase conditioning
 (B4b). If bearer effects exist in this space they must live below the
 occupancy observable (agent trajectories, within-bin structure, recovery
 rate) — not in the measurable attractor.
+
+### 5.20 E5 — arithmetic-substrate invariance (fp32 vs fp64 control)
+
+With emulated-fp64 compute now available fleet-wide (cuBLAS Ozaki
+lane, 2026-12-01), we tested whether the bearer's arithmetic precision
+is observable at all. Same seeds (9201–9203), dodeca19, N=128, 4000
+steps, engine tensors cast float32 vs float64:
+
+- Occupancy histograms **bit-identical**: TV(fp32,fp64) = 0.0000 at
+  every seed; share₁₅ identical to full float precision; leader basin
+  15 both.
+- Per-agent basin labels agree **100%** over the whole [1000,4000) window.
+- Final-step trajectory separation between the two arithmetics:
+  **1.24–1.38 × 10⁻⁴ rad** (~0.007°) — fp32 rounding (~1e-7) neither
+  amplifies chaotically nor reaches a basin boundary.
+- Reference seed-band TV (9204 vs 9205, fp32): 0.0018 — all observed
+  seed-to-seed variability is genuine initial-condition variability,
+  not numerical noise.
+
+Interpretation: at these settings the entity regime is
+**contraction-dominated, not chaos-dominated**: a 1e-7 perturbation
+decays toward the attractor rather than growing. This is the same
+attractor stability that let the entity re-crystallize within 500
+steps from a dead-phase warm start (B4b) — now measured from the
+inside, at the arithmetic level. The form is invariant even to the
+floating-point substrate that instantiates it: bearer-null extended
+to the hardware arithmetic itself.
+
+Consequence for method: the entity-lane bottleneck is seed count and
+run length, never precision — fp64 buys nothing here. Fp64 (Ozaki)
+matters for the *observation* side: p=512–4096 delay-embedded market
+spectra and the covariance-metric Ricci lane (metric_lane), where the
+"measurement space around market data" is computed from large
+eigendecompositions and precision there is load-bearing.

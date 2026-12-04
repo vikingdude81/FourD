@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/o55LnAklaewoKk7f1hY752p8xQY</id>
+  <title>arXiv Query: search_query=abs:"numerical identity" AND (abs:agent OR abs:machine OR abs:artificial)&amp;id_list=&amp;start=0&amp;max_results=60</title>
+  <updated>2026-11-20T05:27:25Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=abs:%22numerical+identity%22+AND+(abs:agent+OR+(abs:machine+OR+abs:artificial))&amp;start=0&amp;max_results=60&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>60</opensearch:itemsPerPage>
+  <opensearch:totalResults>4</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1510.07659v2</id>
+    <title>Machine Learning and Cosmological Simulations II: Hydrodynamical Simulations</title>
+    <updated>2016-01-12T21:14:17Z</updated>
+    <link href="https://arxiv.org/abs/1510.07659v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1510.07659v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We extend a machine learning (ML) framework presented previously to model galaxy formation and evolution in a hierarchical universe using N-body + hydrodynamical simulations. In this work, we show that ML is a promising technique to study galaxy formation in the backdrop of a hydrodynamical simulation. We use the Illustris Simulation to train and test various sophisticated machine learning algorithms. By using only essential dark matter halo physical properties and no merger history, our model predicts the gas mass, stellar mass, black hole mass, star formation rate, $g-r$ color, and stellar metallicity fairly robustly. Our results provide a unique and powerful phenomenological framework to explore the galaxy-halo connection that is built upon a solid hydrodynamical simulation. The promising reproduction of the listed galaxy properties demonstrably place ML as a promising and a significantly more computationally efficient tool to study small-scale structure formation. We find that ML mimics a full-blown hydrodynamical simulation surprisingly well in a computation time of mere minutes. The population of galaxies simulated by ML, while not numerically identical to Illustris, is statistically and physically robust and follows the same fundamental observational constraints. Machine learning offers an intriguing and promising technique to create quick mock galaxy catalogs in the future.</summary>
+    <category term="astro-ph.GA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="astro-ph.CO" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2015-10-26T20:24:05Z</published>
+    <arxiv:comment>20 pages, 27 figures, 6 tables. Accepted to MNRAS</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.GA"/>
+    <author>
+      <name>Harshil M. Kamdar</name>
+    </author>
+    <author>
+      <name>Matthew J. Turk</name>
+    </author>
+    <author>
+      <name>Robert J. Brunner</name>
+    </author>
+    <arxiv:doi>10.1093/mnras/stv2981</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1093/mnras/stv2981" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2604.26205v2</id>
+    <title>Sequential Estimation of Dynamic Discrete Choice Models with Unobserved Heterogeneity</title>
+    <updated>2026-09-16T04:43:19Z</updated>
+    <link href="https://arxiv.org/abs/2604.26205v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2604.26205v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Unobserved heterogeneity is empirically central in dynamic discrete choice models but computationally costly to incorporate: estimation requires repeatedly solving fixed-point equations for every latent type. We develop EM-NPL($q$), a unified framework combining the sequential pseudo-likelihood (NPL) and finite-mixture Expectation-Maximization (EM) algorithms, truncating the inner solver to $q$ iterations, and accommodating the Bellman, policy valuation, Euler, and Efficient Pseudo-Likelihood (EPL) equations, with step-by-step implementation guidance. For linear-in-parameters models estimated via the policy valuation or EPL equations, we establish truncation invariance: for any $q\geq 1$, EM-NPL($q$) is numerically identical to the fully converged EM-NPL estimator, so q affects computation but not statistical properties. We establish consistency, asymptotic normality, and local convergence. Truncation reduces runtime by up to 26\% for PV\_GMRES in single-agent simulations and 58\% for EPL in dynamic games. In a cola-demand application, ignoring unobserved heterogeneity understates own-price elasticities and soda-tax compensating variation by up to 85\% and 90\%.</summary>
+    <category term="econ.EM" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-04-29T01:14:21Z</published>
+    <arxiv:primary_category term="econ.EM"/>
+    <author>
+      <name>Ertian Chen</name>
+    </author>
+    <author>
+      <name>Hiroyuki Kasahara</name>
+    </author>
+    <author>
+      <name>Katsumi Shimotsu</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.17855v2</id>
+    <title>A Hardware-oriented Approach for Efficient Bayesian Inference Computation and Deployment</title>
+    <updated>2026-07-21T14:40:49Z</updated>
+    <link href="https://arxiv.org/abs/2607.17855v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.17855v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Bayesian inference provides a principled foundation for reasoning under uncertainty, but its computational cost hinders deployment on resource-constrained edge devices. In this paper, we present a hardware-oriented methodology for accelerating discrete Bayesian inference on commercial off-the-shelf embedded GPUs. We identify that the latency of a broad class of variational message-passing algorithms is dominated by tensor contractions. Our approach restructures the memory layout of these operations using two complementary merging strategies that produce compact, regularly-shaped primitives better suited for efficient GPU execution. We then introduce optional sparse array representations and a tensor-clustering scheme to reduce the memory footprint. We instantiate the methodology and produce optimized variants of three message-passing algorithms for Hidden Markov Models (HMMs), namely variational filtering, variational message passing, and marginal message passing. Furthermore, we complement this with a machine-learning-based autotuner that automatically selects the best-performing algorithmic variant for a given generative model specification. Benchmarked on an NVIDIA Jetson Orin AGX across 770 randomly sampled realistic Partially Observable Markov Decision Process (POMDP) configurations, our implementations achieve speedups of up to 5x, with typical gains of 2-2.5x, while producing numerically identical outputs to the baseline implementations.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-20T11:52:14Z</published>
+    <arxiv:comment>Corrected the affiliation of Conor Heins. No changes to the scientific content</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Nikola Pižurica</name>
+    </author>
+    <author>
+      <name>Matteo Risso</name>
+    </author>
+    <author>
+      <name>Nikola Milović</name>
+    </author>
+    <author>
+      <name>Alessio Burrello</name>
+    </author>
+    <author>
+      <name>Igor Jovančević</name>
+    </author>
+    <author>
+      <name>Conor Heins</name>
+    </author>
+    <author>
+      <name>Miguel de Prado</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2609.38811v1</id>
+    <title>DCM-SAM: Defect-Conditioned Mixture of LoRA Experts for NPU-Deployed AM Defect Segmentation</title>
+    <updated>2026-09-30T02:42:03Z</updated>
+    <link href="https://arxiv.org/abs/2609.38811v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2609.38811v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Metal additive manufacturing parts are inspected by X-ray computed tomography, where labelled data is scarce, the pores and inclusions that matter span a few pixels, and inspection must happen at the machine. We present DCM-SAM, a defect-conditioned adaptive mixture of LoRA experts: one frozen Segment Anything backbone carries a separate Conv-LoRA expert bank and mask decoder per defect class, each trained in its own pass, without prompts, on synthetic slices alone, updating only 4.4% of the parameters. On benchmarks that XCT-SAM reports, DCM-SAM improves on every baseline for both classes from a ViT-B backbone against their ViT-H, and reaches 64.2% pore IoU on real NIST scans having seen no real images during training. Deployment then exposes what adaptation work rarely measures: on a Qualcomm Hexagon NPU, ViT-H and ViT-L compile yet cannot allocate at 1024x1024 image resolution, since activations rather than weights exceed the device ceiling, and quantizing weights does not help. ViT-B alone runs, but the adapted encoder then fails to allocate where the stock one succeeds, until a numerically identical rewrite of the attention lets the complete DCM-SAM run in FP16 at 1024x1024, with no operator falling back to the CPU, masks within 0.01% of pixels of the FP32 reference. Code: https://github.com/MushfiqShovon/DCM-SAM.</summary>
+    <category term="cs.CV" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-09-30T02:42:03Z</published>
+    <arxiv:comment>12 pages, 1 figure, 8 tables. Accepted at the NeurIPS 2026 Workshop on On-Device Intelligence: Foundation Models under Real-World Constraints (ODI)</arxiv:comment>
+    <arxiv:primary_category term="cs.CV"/>
+    <author>
+      <name>Md Mushfiqur Rahaman</name>
+    </author>
+    <author>
+      <name>Md Mahedi Hasan</name>
+    </author>
+    <author>
+      <name>Imtiaz Ahmed</name>
+    </author>
+    <author>
+      <name>Srinjoy Das</name>
+    </author>
+  </entry>
+</feed>
