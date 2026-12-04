@@ -820,3 +820,32 @@ raw (non-delay-embedded) p≈64 covariance per window. Next (E6b, pre-
 registered): does entity-ness (share/lock state) have FORWARD edge —
 does a locked state predict continuation and boiling predict reversion,
 scored against the same event-count discipline as the Russell lane.
+
+### 5.22 E6b — pre-registered forward-edge test (first pass, underpowered)
+
+Pre-registered before scoring: states LOCKED (nchg=0) / MIGRATING
+(1–500) / BOILING (>500); portfolio = tickers in the engine-leader
+basin (static fp64 replica assignment to the 24 macro centers, equal
+weight, benchmark SPY); outcome = forward excess at h = 5 and 20
+business days; episodes = maximal same-state runs counted ONCE;
+permutation test on episode means; control C1 = static largest basin
+(engine leader ignored).
+
+Bug found and fixed during run: first pass compounded portfolio
+returns ACROSS tickers instead of averaging per-ticker cumrets
+(produced 38% "excesses"); results below are post-fix.
+
+Window level (n = 9/11/16): no clean separation (LOCKED h20 −5.4%,
+MIGRATING +6.7%, BOILING −0.4% — locked windows overlap within
+dynasties, non-independent).
+Episode level (n = 4 LOCKED / 5 MIGRATING / 8 BOILING): LOCKED +2.0%,
+MIGRATING +7.9%, BOILING −3.8%; LOCKED-vs-BOILING permutation
+p = 0.348. Control C1: +1.1% / +1.2% — the engine-leader choice, not
+the static dense cluster, carries whatever separation exists.
+
+Verdict: directional (locked modest-positive, boiling negative) but
+honest verdict is INCONCLUSIVE at n=4/8 episodes — no edge claim
+possible on 13 months. Deep-history rerun in progress: LPF price
+cache being backfilled 10 years via yfinance (price_history.py
+--backfill), universe fixed to today's 113 names, E6/E6b to be
+re-scored over ~5 years / ~150+ episodes before any edge claim.
