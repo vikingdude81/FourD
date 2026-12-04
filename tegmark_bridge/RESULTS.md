@@ -1108,3 +1108,22 @@ states (the Bearer Theory transformer lane's J(B) structure), not on the
 invariant concentration that geometry itself guarantees. FourD answers the
 structural-identity half decisively; the developmental-identity half
 requires a different payoff architecture than any engine knob can foreclose.
+
+## 5.29 Q7b — invariant re-audit of E6: scalar invariants degenerate on sparse drive (2026-12-05)
+Script q7b_e6_invariants.py. All 466 E6-deep windows rerun with E8-grade
+invariants (M, cap) plus mode-sign control. Series: q7b_e6_invariants_series.csv.
+
+Result: M is FLAT ~0.732 and cap = 1.000 in EVERY window, state, and control:
+LOCKED 0.732 / MIGRATING 0.731 / BOILING 0.731; sign-scrambled control
+identical to dM = -0.0002 +- 0.0010 (paired corr 0.948). The E8a discriminants
+M and cap are DEGENERATE for 4-vector preference drive: any 4 strong vectors
+concentrate the swarm into one dominant cluster; M measures that, not WHICH
+cones lead or for how long.
+
+Reading: E6 entity evidence (nchg=0 dynasties, share contrast vs sign control)
+lives in the TEMPORAL/BASIN-sequence observables, not in spatial-concentration
+scalars. The market-entity row of the confidence ladder therefore cannot be
+upgraded by E8a-style scalars; the correct frame-free instrument is the
+E7-style ROTATED-GRID transport test (does a LOCKED window stay LOCKED when
+the measuring cones are rotated by a fixed prespecified 4D rotation?).
+Launched as q7c (q7c_market_rotgrid.py).
