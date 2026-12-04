@@ -447,8 +447,17 @@ necessarily a developmental self.
   From the Aug paper §10 falsifiable prediction, now instrumentable:
   give the engine a task that *requires an integrated body parameter*
   (foreclosing the structural route), then repeat self-vs-wrong-bearer
-  with E8-grade invariants. Cell (foreclosed × adaptive bearer) is
+  with E8-grade invariants.  Cell (foreclosed × adaptive bearer) is
   where developmental identity in FourD would first be demonstrable.
+  Source verified verbatim in the archived PDF
+  `theology-philosophy-archive/papers/drafts/When_Identity_Is_Load_Bearing_v1_submission.pdf`
+  ("the concrete stated test is the FourD adaptive foreclosure: give the
+  dynamical system's bearer a task-driven objective that requires an
+  integrated body parameter, then repeat the self versus wrong-bearer
+  test. The prediction is that non-transferability then appears");
+  transplant nulls 2.714/2.716 + 0.003 and transformer 0.607 /
+  0.509±0.049 confirmed in-text. Drive copies: Bearer ch1-9, PSD draft,
+  LBL figs at `D:\AI PAPERS-.../AI PAPERS` and `H:\drive-download-20261117...`.
   Highest-value next experiment in the whole program.
 - Q7. Re-audit B4 death mechanisms and E6 market classifications under
   rotation-invariant order parameters (reanalysis of saved data; no
