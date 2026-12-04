@@ -1149,3 +1149,29 @@ those were audited with invariants + rotated grids from E8 onward.
 Methodological law for this program, now five times demonstrated:
 any claim from one fixed measuring grid is provisional until the grid is
 rotated.
+
+## 5.29a AUDIT CORRECTION (external, 2026-12-05): the market sign-control was an isometry
+Verified against committed code (window_prefs + rng.choice sign flip):
+(i) P is (n_tickers x 4) — one preference vector PER TICKER (~90-113 of
+them) in a 4-D embedding. The "4-vector drive" phrasing in 5.29 is WRONG;
+4 is the embedding dimension, not the preference count.
+(ii) The sign-scramble applies P -> P D with D = diag(+-1): a global
+reflection of the embedding space. Measured: PP^T vs (PD)(PD)^T max diff
+= 0.0 EXACTLY. The control preserves every pairwise inner product and
+angular distance: it is an isometry of the intrinsic geometry, changing
+only alignment relative to the FIXED macro-cone grid.
+Consequences:
+- 5.29's "control indistinguishable in M" is DOWNGRADED from empirical
+  finding to expected-by-construction: rotation-invariant measures of
+  isometric configurations MUST agree. It is not evidence that M is
+  blind to geometry destruction — the control never destroyed geometry.
+- E6's original mode-sign control (eigenvector sign flips) is the same
+  isometry (same covariance). E6's real-vs-control share contrast
+  measured GRID-ALIGNMENT SPECIFICITY only — precisely the quantity
+  Q7c then destroyed. One consistent story.
+- Q7c is UNAFFECTED (it rotated the grid itself, independent of control
+  design). Demotion of market dynasties STANDS.
+- A genuine market null must destroy intrinsic structure: e.g., shuffle
+  ticker-to-vector assignment across DIFFERENT windows (randomize P rows
+  against each other), or use a random-window control. Parked per
+  external recommendation; no new market run launched.
