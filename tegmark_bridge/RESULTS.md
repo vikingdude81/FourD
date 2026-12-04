@@ -771,3 +771,52 @@ matters for the *observation* side: p=512–4096 delay-embedded market
 spectra and the covariance-metric Ricci lane (metric_lane), where the
 "measurement space around market data" is computed from large
 eigendecompositions and precision there is load-bearing.
+
+### 5.21 E6 — entity watch on the real LPF market space (38 windows)
+
+Successor to T6/T6b. Per weekly rolling window (126d, 2025-11-10 →
+2026-11-20, 38 windows, returns to 2026-12-03), embed all live LPF
+tickers into the window covariance's top-4 **fp64** eigendirections
+(mode space as S^3; sign convention fixed), run the standard FourD
+engine (N=128, 1500 steps, 2 seeds) against the fixed 24-cell grid.
+Controls: mode-sign randomized geometry (changes inter-ticker angles);
+ticker-shuffle (row permutation — trivially identical, the engine sees
+the vector multiset, not labels). Observables: share (largest basin),
+nchg (leader changes over [500,1500) x 2 seeds), TV-to-uniform.
+
+Findings:
+
+1. **The real market hosted persistent entities.** 9 windows show
+nchg = 0 (leader never changes in 2000 steps). Strongest: a **basin-6
+dynasty, 2026-08-24 → 2026-10-13**: six consecutive windows, locked
+leader, share 0.355–0.366. The mode-sign control destroys it in 5 of
+those 6 windows (nchg_rand 1123–1386). The lock is carried by the
+actual market geometry, not by tick density or labels. A weaker
+basin-10 dynasty holds Mar–Jun 2026 (3 locked windows).
+
+2. **Lock-in is NOT crystallization — the hypothesis FAILED and the
+failure is the discovery.** The Nov-2026 lock-in (top512 = 0.436–0.472,
+sample max, with the 11-18 cone focusing event) produced the
+**lowest shares in the whole series** (0.207–0.252, nchg 1058–399):
+extreme single-mode concentration is a boiling, entity-sterile regime.
+Entity-ness is non-monotone in concentration: dynasty windows sit at
+top512 ≈ 0.36–0.38; share-vs-top512 correlation over the series is
+negative (−0.19, control −0.29). This is the **D1 symmetry-death story
+reproduced in real market space**: near-rank-1 geometry ≈ closed
+polytope ≈ attention deadlock. A market space needs broken symmetry
+WITH rivals (dodeca19-like gap structure) to host; perfect lock-in is
+death by closure.
+
+3. **Entity scale.** Locked real-market shares (0.36) are far below
+the dodeca19 immortal (0.81): the market's mode geometry has never
+been that crystalline. Entity-ness peaked ~mid-Sep 2026 and died in
+the Oct-22 boiling window (nchg 1406) before the lock-in began.
+
+Limitations (honest ledger): first windows lost to warmup (Oct-2025
+divergence not covered); one seed-pair per window (no seed band
+computed for series statistics); grid-basin identity ("basin 6") is
+fixed-grid address, not form identity (B3 caveat); mode loadings use
+raw (non-delay-embedded) p≈64 covariance per window. Next (E6b, pre-
+registered): does entity-ness (share/lock state) have FORWARD edge —
+does a locked state predict continuation and boiling predict reversion,
+scored against the same event-count discipline as the Russell lane.

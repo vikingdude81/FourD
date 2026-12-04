@@ -253,6 +253,7 @@ cd FourD
 .venv/Scripts/python.exe tegmark_bridge/b4_deformation.py
 .venv/Scripts/python.exe tegmark_bridge/b4b_hysteresis.py
 .venv/Scripts/python.exe tegmark_bridge/e5_dtype.py
+.venv/Scripts/python.exe tegmark_bridge/e6_market_entity.py
 ```
 Raw JSON in `tegmark_bridge/outputs/` (gitignored; regenerate locally).
 Expected: seed-deterministic numbers within ±0.1 z on reruns (fixed seeds).
