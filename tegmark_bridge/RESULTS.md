@@ -1037,3 +1037,28 @@ this unorganized-population baseline, while all del1 configs sit at
 0.936. The gap between 0.088 and 0.936 is the quantitative difference
 between "no directional organization" and "a form" — observer-
 independent, no grid, no threshold tuning.
+
+## 5.26 Q7a — invariant re-audit of B4 (2026-12-05)
+Scripts: q7a_b4_invariants.py (pre-registered V1-V3). Exact b4 configs rerun
+with E8-grade invariants (M = ||mean u||, cap = fraction within 60 deg of mean
+direction), seeds 9201-9203, window 1000-4000. Outputs q7a_b4_invariants.json.
+
+Gap-fill ladder (invariant M, mean over seeds): native19 0.9361 → w0.2 0.9243
+→ w0.4 0.9046 → w0.6 0.8661 → w0.8 0.7580 → w1.0 0.0836 = dodeca20 exactly
+(0.0836), noise floor. V1 PASS: dilution/closure death is INVARIANT.
+
+Displacement (V2 FAIL = only ONE invariant death): every near-displacement
+config at 30/60/90 deg moved the fixed-grid leader to basin 8 (share15 0.31 →
+0.002 → 0.000) while invariant M stayed 0.935-0.943 with cap 1.000. The B4
+"takeover death" was never a loss of form: it is the SAME concentrated form
+parked at a different fixed-grid address — a frame effect, exactly the
+observational-absence pattern E8 established for the 600-cell. Far-displacement
+rows: leader held 15, M 0.943-0.959.
+
+Hysteresis (V3 PASS): dM(from19 - from20) = 0.0000 at w*=0.25/0.5/0.75
+(M 0.9202/0.8886/0.7995 both directions; leader 15 both). Route-independence
+survives under invariants; warm-start history fully absorbed by the attractor.
+
+Confidence-ladder update: "two distinct structural death mechanisms" DOWNGRADED
+— under rotation-invariant measures there is ONE death (concentration loss via
+restored closure). The second "mechanism" was the grid watching the form move.
