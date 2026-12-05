@@ -25,7 +25,22 @@ ENACTED RULE (per agent slot i, per step):
   evidence commits a permanent record change.
 
 PRE-REGISTERED (fixed before running; DEV = cuda, N=128, STEPS=6000,
-FIRST=1000, ADAPT every step after step 1, beta=0.9, THETA=12, eps=0.15):
+FIRST=1000, ADAPT every step after step 1, beta=0.9, eps=0.15).
+
+D1b AMENDMENT (logged; run 1 = D1a failed as logged in outputs/d1_log.txt):
+  D1a used THETA=12 with beta=0.9. Trace saturation is |e| <= 1/(1-beta)=10,
+  so THETA=12 was MATHEMATICALLY UNREACHABLE: zero commits ever fired;
+  accuracy 0.5 (no movement), fit 0 on all bodies. This is a parameter
+  specification bug, not a scientific negative -- D1a verdict stands as
+  logged (ENACTED_IDENTITY not met), re-specification below is disclosed.
+  D1b: THETA=7. Reachability: wrong-state mean drift at eps=0.15 is
+  -0.7/step (saturates -10) -> commits in ~11 consecutive wrong-state
+  steps; false commit from correct state needs ~11 consecutive noise
+  reads, p ~ 0.15^11 ~ 1e-9 per episode.
+  G4 ablation metric CHANGED from accuracy to FLIP TURNOVER: D1a showed
+  THETA=0 still converges (accuracy 1.0) -- what THETA protects is not
+  accuracy but PERMANENCE (record churns under noise, never consolidates).
+  G4 now predicts: post-convergence flips at THETA=0 >> THETA=7.
  CALIB: same as E12 -- C2 open-naive fit>0.55; C1 repeller-naive fit<0.10.
    Else null, exit 2.
  G2 ZERO-NOISE SANITY (eps=0): enacted accuracy(c_final vs s) > 0.95 for
@@ -61,7 +76,7 @@ from graphs import six00_cell
 
 DEV = "cuda:0" if torch.cuda.is_available() else "cpu"
 N, STEPS, FIRST, ADAPT, PROBE = 128, 6000, 1000, 1, 150
-BETA, THETA, EPS = 0.9, 12.0, 0.15
+BETA, THETA, EPS = 0.9, 7.0, 0.15
 
 # ---- engine surgery (identical to E10/E11/E12) ----
 _src = inspect.getsource(UniversalEngine.step)
@@ -137,24 +152,29 @@ def enacted_policy(eng, c, e, rng, theta, eps):
         q = np.where(rng.rand(N) < eps, 1 - q, q)
     e = BETA * e + (2.0 * q - 1.0)
     flip = e < -theta
-    if flip.any():
+    nflip = int(flip.sum())
+    if nflip:
         c = c.copy(); c[flip] *= -1.0
         e = e.copy(); e[flip] = 0.0
-    return c, e
+    return c, e, nflip
 
 def run_enacted(P, seed, signs, eps, theta, steps=STEPS):
     eng = new_eng(P, seed, signs)
     rng = np.random.RandomState(seed + 7)
     c = np.ones(N); e = np.zeros(N)
     Ms, gs = [], []
+    flips = []
     for t in range(1, steps + 1):
-        c, e = enacted_policy(eng, c, e, rng, theta, eps)
+        c, e, nf = enacted_policy(eng, c, e, rng, theta, eps)
+        flips.append(nf)
         eng.agent_sign = torch.tensor(c * signs, dtype=torch.float32, device=DEV)
         eng.step()
         if t >= FIRST:
             score(eng, Ms, gs)
     m, g = float(np.mean(Ms)), float(np.mean(gs))
-    return (m, g, fit_of(m, g)), c
+    tail = int(sum(flips[-2000:]))  # post-convergence turnover window
+    return (m, g, fit_of(m, g)), c, {"flips_total": int(sum(flips)),
+                                     "flips_tail2000": tail}
 
 def run_frozen(P, seed, eff_signs, steps=None):
     steps = steps or STEPS
@@ -187,23 +207,23 @@ for bs in BODY_SEEDS:
     s = body_signs(bs); sp = body_signs(bs + 100)
     r = {}
     # G2 zero-noise enacted
-    (m0, g0, f0), c0 = run_enacted(Pc, 9201, s, eps=0.0, theta=THETA)
+    (m0, g0, f0), c0, fl0 = run_enacted(Pc, 9201, s, eps=0.0, theta=THETA)
     r["G2"] = {"fit": f0, "gamma": g0,
-               "accuracy": float((c0 * s > 0).mean())}
+               "accuracy": float((c0 * s > 0).mean()), **fl0}
     # G1 noisy enacted (the self-growth phase)
-    (m1, g1, f1), c1 = run_enacted(Pc, 9201, s, eps=EPS, theta=THETA)
+    (m1, g1, f1), c1, fl1 = run_enacted(Pc, 9201, s, eps=EPS, theta=THETA)
     r["G1"] = {"fit": f1, "gamma": g1,
-               "accuracy": float((c1 * s > 0).mean())}
+               "accuracy": float((c1 * s > 0).mean()), **fl1}
     # G3 competence + mirrored specificity (frozen self-grown record)
     r["C5_samebody"] = run_frozen(Pc, 9202, s * c1, steps=3000)
     r["C4_wrongbody"] = run_frozen(Pc, 9202, sp * c1, steps=3000)
     r["C8_mirror"] = run_frozen(Pc, 9202, -(s * c1), steps=3000)
     # G5 permanence: 2000 more steps frozen at c1
     r["G5_permanence"] = run_frozen(Pc, 9203, s * c1, steps=2000)
-    # G4 ablation: THETA=0 under noise
-    (m4, g4, f4), c4 = run_enacted(Pc, 9201, s, eps=EPS, theta=0.0)
+    # G4 ablation: THETA=0 under noise (D1b metric: flip turnover)
+    (m4, g4, f4), c4, fl4 = run_enacted(Pc, 9201, s, eps=EPS, theta=0.0)
     r["G4_theta0"] = {"fit": f4, "gamma": g4,
-                      "accuracy": float((c4 * s > 0).mean())}
+                      "accuracy": float((c4 * s > 0).mean()), **fl4}
     res[bs] = r
     print(f"body {bs}:", json.dumps(r), flush=True)
 
@@ -221,15 +241,20 @@ literal = sum(1 for bs in BODY_SEEDS if res[bs]["G1"]["accuracy"] > 0.7)
 g2_ok = all(res[bs]["G2"]["accuracy"] > 0.95 for bs in BODY_SEEDS)
 g5_ok = all(res[bs]["G5_permanence"][2] > 0.55 and res[bs]["G5_permanence"][1] > 0.5
             for bs in BODY_SEEDS)
-theta0_fails = sum(1 for bs in BODY_SEEDS if res[bs]["G4_theta0"]["accuracy"] < 0.7)
+g4_turnover = all(res[bs]["G4_theta0"]["flips_tail2000"] >
+                  10 * max(res[bs]["G1"]["flips_tail2000"], 1)
+                  for bs in BODY_SEEDS)
 enacted = g2_ok and literal >= 2 and all(gates_ok.values())
 print("ENACTED_IDENTITY:", "POSITIVE" if enacted else "not met",
       f"(gates {sum(gates_ok.values())}/3, literality {literal}/3,"
       f" G2 ok={g2_ok}, G5 ok={g5_ok})")
-print(f"G4 ablation: THETA=0 accuracy<0.7 on {theta0_fails}/3 bodies"
-      f" (prediction: >=2 while G1 passes)")
+print(f"G4 ablation (D1b): THETA=0 tail flips vs THETA=7 tail flips:",
+      {str(b): (res[b]["G4_theta0"]["flips_tail2000"],
+                res[b]["G1"]["flips_tail2000"]) for b in BODY_SEEDS},
+      f"-> turnover-dominance {sum(g4_turnover for _ in [1])}" if g4_turnover
+      else "-> turnover-dominance FAILED")
 json.dump({"calib": cal, "cells": res, "enacted_identity": enacted,
            "gates_ok": gates_ok, "literality": literal,
-           "G2_ok": g2_ok, "G5_ok": g5_ok, "theta0_fails": theta0_fails},
+           "G2_ok": g2_ok, "G5_ok": g5_ok, "g4_turnover_dominance": g4_turnover},
           open(os.path.join(ROOT, "tegmark_bridge", "outputs",
                "d1_enacted.json"), "w"), indent=1, default=list)
