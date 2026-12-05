@@ -72,8 +72,12 @@ scope conditions.
 - Gauge/equivalence class: c ~ s and c ~ -s both host form on centrally
   symmetric substrates (antipodal map in SO(4)); identity-carrier =
   record-modulo-gauge. Fourier magnitude/phase analogy (external review).
-- §5.38 (pending): E11 chiral substrate + gamma instrument — does an
-  orientation-sensitive payoff force literal body knowledge?
+- §5.41 E11 chiral substrate + gamma instrument: instrument WORKS
+  (gamma ≈ ±0.9 separates gauge mates) but gauge SURVIVES — flipped
+  record hosts identically on every body. The equivalence class is
+  defined by the payoff functional (M = |mean| is reflection-invariant
+  for any substrate), not by substrate symmetry. Forcing literal body
+  knowledge requires orientation-defined fitness (E12 candidate).
 
 ## §6 What died (nulls table)
 Market dynasties (fixed- and rotated-grid), closed-form glory (E1),
@@ -118,4 +122,4 @@ lane; JSONs under outputs/. Fixed seeds listed per script.
 | out-of-library prediction beats full library | §5.40 | 4/6 targets; fails near-library |
 | out-of-library GEOMETRY recovery | §5.40 NEGATIVE | free latent mixtures non-identifying |
 | body-specific record ~18x | §5.33-5.35 | 3 bodies, counterfactual-probe learning |
-| record = gauge class | §5.35, 5.38 | centrally symmetric substrates |
+| record = gauge class (payoff-relative) | §5.35, 5.41 | ANY substrate with magnitude payoff; chiral substrate does not rescue |

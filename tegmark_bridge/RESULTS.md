@@ -1427,3 +1427,43 @@ identification. Form-level out-of-library recovery (if pursued) needs
 stronger identifiability: more views, structured priors on vertex
 sets, or constraints tying recovered atoms to dynamical basins.
 Logged as mixed result; OL2 kept as open problem, not chased.
+
+## 5.41 E11 chiral substrate + gamma instrument: record specificity survives, GAUGE SURVIVES (payoff-symmetry finding)
+
+e11_chiral_gauge.py. Chiral 600-cell subset (one vertex from each of 19
+antipodal pairs, P disjoint from -P) + direction-sensitive score
+gamma = frac(near P) - frac(near -P). Calibration 3/3 clean; naive open
+C2 M=0.858 gamma=+1.0 (substrate behaves as designed); naive repeller
+C1 foreclosed (0.041-0.044, gamma=0).
+
+Result table (M, gamma): bodies 9401/9402/9403 --
+  C3 adaptive:  0.590,-0.69 | 0.603,+0.70 | 0.653,-0.76  (all < 0.7 gate)
+  C4 wrong-body record: 0.045 | 0.043 | 0.082  (PASS all; gamma ~ 0)
+  C5 same-body record:  0.762,-0.89 | 0.764,+0.89 | 0.802,-0.94 (PASS all)
+  C7 final competence == C5 (audit-adopted separation; passes 3/3)
+  C8 flipped-record probe: 0.764,+0.89 | 0.762,-0.89 | 0.804,+0.94
+  c_learned accuracy vs body: 0.055 | 0.945 | 0.031
+DEV_IDENTITY2: NOT MET (C3 3/3 below gate; same recurring adaptive
+weakness as E10c: final competence passes, learning trajectory misses).
+
+KEY FINDING: record specificity is clean on the chiral substrate
+(C5/C4 ~17x separation), and the gamma instrument works beautifully
+(|gamma| ~ 0.9, sign cleanly separating gauge mates) -- BUT the flipped
+record hosts EQUALLY WELL (dM < 0.005 on every body). Chirality did NOT
+break the gauge. Mechanistic correction to the 5.35/5.37 reading: the
+gauge is NOT (only) a substrate-symmetry artifact. M measures agent-cloud
+CONCENTRATION and is reflection-invariant for ANY substrate:
+M(cloud) = M(-cloud) trivially, because |-mean| = |mean|. The equivalence
+class c ~ s / c ~ -s is defined by the PAYOFF FUNCTIONAL, not the
+substrate's automorphism group. The Fourier analogy sharpens: M is
+magnitude, and no choice of chiral substrate makes a magnitude
+orientation-sensitive.
+
+Design implication (E12 candidate, NOT yet run): to force literal body
+knowledge, the FITNESS must be orientation-defined (e.g. score =
+M * max(gamma, 0), or direct form-atom matching), so the inverted
+record is strictly payoff-better. Until then, "identity-carrier =
+record-modulo-gauge" is the correct bearer claim, and its scope is
+payoff-relative. Third consecutive C3 trajectory miss (0.59-0.71 across
+E10c/E11) with 6/6 C7 final-competence passes: credit assignment, not
+competence, is the adaptive bottleneck.
