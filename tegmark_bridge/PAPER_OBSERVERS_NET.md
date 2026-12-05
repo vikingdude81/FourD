@@ -167,8 +167,16 @@ scope conditions.
     fails. But E2: the record is functionally inert to the bearer
     (fit gap 0.0013–0.0018; W-weighting degrades fit 0.858→0.778).
     Substrate stores; bearer remains unchanged — the L5 wall signature
-    extends to the edge-weight carrier. OPEN next: bearer constituted
-    by co-evolving W_t (steering, not post-hoc readout).
+    extends to the edge-weight carrier.
+  - D7 (§5.54, pre-reg c6b10b2): CLOSED the loop — W_t steers prefs
+    online (κ=1) while development writes W_t. Loop live (0.45);
+    steering AMPLIFIES edge-memory separation (0.058–0.060 vs 0.048
+    steer-off, 3/3, P1 PASS) — the closed loop records BETTER. Yet the
+    enacted bearer record is identical across histories, seeds, AND
+    loop-on/off (hamming 0.0000, 3/3; fit gaps at noise). D7_NULL:
+    bearer-inertness is loop-robust; storage and individuation
+    dissociate cleanly. Substrate-side closure returns at full
+    strength with the D6a storage positive standing.
 
 ## §6 What died (nulls table)
 Market dynasties (fixed- and rotated-grid), closed-form glory (E1),
@@ -219,6 +227,7 @@ lane; JSONs under outputs/. Fixed seeds listed per script.
 | literal body knowledge learnable under orientation-defined payoff | §5.42 | chiral substrate, γ-clamped fitness, one seed/body |
 | history durably stored in substrate EDGE weights while geometry individuation fails | §5.53 | fixed geometry, permanent Hebbian accumulation, 3 bodies, seed-noise control; x99 byte-identical |
 | edge-record inert to bearer competence under strength-weighted readout | §5.53 E2 | one readout form (κ=2 pref scaling) |
+| bearer constituted by co-evolving W_t (closed loop, W steers development online) | §5.54 D7 | loop live 0.45, carrier amplified (P1 PASS 3/3), yet enacted record hamming 0.0000 across history/seed/loop-on-off; x99 replicated |
 | corrected-apparatus substrate routes (fatigue-bearing engine, live drift-gating, perturbation-response) all NULL | §5.50-5.52 | regime with bearer attractor |
 | enacted developmental identity: self-grown + consolidated bearer record | §5.45 | E12-style harness, θ=7, 3 bodies; permanence not acquisition |
 | substrate-side developmental identity NEGATIVE via 4 injection routes | §5.46–5.48, §§5.50–5.52 | regime WITH a bearer attractor; attractor convergence washes path out (route re-tests with corrected apparatus still null; edge-weight carrier STORES history — see §5.53 row — but stays bearer-inert) |

@@ -1906,3 +1906,49 @@ Caveats (pre-registered scope): E2 readout is one chosen form
 (preference-strength scaling); E1's W is an occupancy-statistics record,
 not an attractor-shape record; permanent-accumulation regime (no decay)
 was the chosen damage analogue.
+
+### 5.54 D7: bearer constituted by the co-evolving edge substrate (NULL)
+
+Pre-registration c6b10b2 (d7_w_substrate.py, committed before scoring).
+D6a regime (fixed P0 geometry, 4-NN chord graph 45 edges, permanent
+Hebbian co-activation, no decay, fatigue preserved, bodies 9401-9403,
+SEED 9201) but the loop is CLOSED: prefs fed to the engine every step
+are strength-weighted by the CURRENT edge memory, prefs_t = P0*(1 +
+KAPPA*Wrow_t), KAPPA=1.0 (scale in [1,2]) -- W_t steers development
+while development writes W_t. Arms: A clean steer / B lesion
+[500,1500) 20% steer / C seed-9205 same-history control steer / D,E
+steer=False D6a replicas (attribution). Gates fixed pre-run: G0
+liveliness mean ||prefs-P0||/||P0|| > 0.05; carrier prerequisite as
+D6a E1; G2a record individuation ham(c_A,c_B) > 0.02 and > 2*
+ham(c_A,c_C); G2b functional |fit(c_A;W_A)-fit(c_A;W_B)| > 0.02 and
+> 2x same-history control gap. POSITIVE iff carrier AND (G2a or G2b)
+for >= 2/3.
+
+Result: G0 liv 0.4463 (local) / 0.4477 (x99) -- loop genuinely live.
+Carrier OK 3/3: dW(A,B) = 0.0596/0.0579/0.0602 vs control 0.0216/
+0.0208/0.0234. P1 PASS: steering AMPLIFIES edge-memory separation vs
+steer-off (0.0579-0.0602 vs 0.0480-0.0482, ~24% larger, 3/3) -- the
+closed loop is a better recorder. But bearer channels are dead:
+ham(c_A,c_B) = 0.0000 and ham(c_A,c_C) = 0.0000 (3/3) -- the enacted
+bearer record is identical across histories AND seeds; G2a FAIL 0/3.
+G2b: fit gaps 0.0008/0.0007/0.0009 vs control gaps 0.0008/0.0008/
+0.0009 -- at noise level; FAIL 0/3. Attribution control:
+ham(c_A,c_D) = 0.0000 -- even turning the loop on/off does not move
+the record. -> VERDICT_D7: D7_NULL (carriers+G2 0/3). P2 CONFIRMED:
+D6a bearer-inertness is loop-robust.
+
+Reading: even when the substrate's stored history ACTIVELY steers the
+dynamics (liveliness 0.45), the bearer attractor washes history out of
+the enacted record -- steer-amplified storage (P1) and bearer
+individuation (G2) dissociate cleanly. The substrate-side closure of
+§5.48/§5.50-5.52 returns at full strength WITH the D6a storage result
+standing: the substrate stores better inside the loop, and the bearer
+still does not care. "The bearer is not the thing changed" now holds
+under the strongest substrate-side construction attempted.
+
+Replication: local (5090) + x99 per pre-registered criterion (verdicts
+identical; fits/dW within +/-0.02): bodies 9402/9403 bit-identical,
+body 9401 deviates <= 0.0027 (steer-sensitive loop amplifies float32
+GPU nondeterminism; steer-off arms identical). Artifacts: outputs/
+d7_log.txt (D7_EXIT 0), outputs/d7_x99_log.txt, outputs/
+d7_w_substrate.json.

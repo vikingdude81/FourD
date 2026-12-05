@@ -1,0 +1,6 @@
+== D7 closed-loop edge substrate == edges 45 KAPPA 1.0 STEPS 6000
+body 9401: liv 0.4502 dW 0.0569 ctrl 0.0241 nosteer 0.0480 carrier OK | hamAB 0.0000 hamAC 0.0000 G2a FAIL | fit ownW 0.788 crossW 0.787 ctrlW 0.787 gap 0.0006 ctrlgap 0.0006 G2b FAIL | loop-vs-nosteer ham(cA,cD) 0.0000
+body 9402: liv 0.4461 dW 0.0579 ctrl 0.0208 nosteer 0.0482 carrier OK | hamAB 0.0000 hamAC 0.0000 G2a FAIL | fit ownW 0.788 crossW 0.787 ctrlW 0.787 gap 0.0007 ctrlgap 0.0008 G2b FAIL | loop-vs-nosteer ham(cA,cD) 0.0000
+body 9403: liv 0.4468 dW 0.0602 ctrl 0.0234 nosteer 0.0482 carrier OK | hamAB 0.0000 hamAC 0.0000 G2a FAIL | fit ownW 0.788 crossW 0.787 ctrlW 0.787 gap 0.0009 ctrlgap 0.0009 G2b FAIL | loop-vs-nosteer ham(cA,cD) 0.0000
+G0 liv 0.4477 live | carriers+G2 0/3 -> D7_NULL (edge record survives closed-loop development but does not constitute the bearer)
+ALL_EXIT
