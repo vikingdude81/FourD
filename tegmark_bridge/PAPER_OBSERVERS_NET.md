@@ -202,7 +202,18 @@ scope conditions.
     generic 0.07), informed strategies body-dependent (TV 1.0), yet
     frozen own-pair vs crossed-pair competence did not individuate
     (0.378 vs 0.319, margin 0.059 < 0.08; 2/4 pairs fail).
-    D10_NULL_RELATIONAL. First non-zero bearer-side inter-body
+    D10_NULL_RELATIONAL. Retrospective task-necessity oracle (§5.59)
+    decomposed this aggregate null (escape / weak necessity / lock-in /
+    clean positive), motivating D10b (§5.60, pre-reg e4e3c7d): oracle-
+    gated pairs only (certified argmax flip + advantage >= 0.08),
+    3 learners per body + epsilon-greedy, delta-min matched rewire.
+    FIRST POSITIVE: 5 gated pairs, own 0.4203 vs crossed 0.3089,
+    margin 0.1114 >= 0.08, every pair strictly positive; policy-
+    distance control passes all pairs; efficiency 0.88 of oracle
+    headroom; x99 identical. But matched rewire ratio 0.983 >= 0.80 ->
+    D10B_REL_POSITIVE_DEGREE_MEDIATED: relational identity rides on
+    the coarse weighted-degree distribution, not exact edge placement.
+    First non-zero bearer-side inter-body
     difference in the series (policy_rel_dist 0.44) without functional
     individuation; x99 replication byte-identical.
 
@@ -262,6 +273,7 @@ lane; JSONs under outputs/. Fixed seeds listed per script.
 | carrier certified at full-Laplacian interface | §5.56 D8 | dW 0.0494-0.0499 below 0.05 gate by ~1% (seed-noise collapsed 4x harder — coupling synchronizes); NULL-INTERVENTION, no bearer verdict; relational identity still open |
 | bearer individuation at certified full-Laplacian carrier | §5.57 D9 | P1 PASS 3/3 (dW 0.127, 25x noise margin), yet record hamming 0.0000 across history/seed/loop and cross-fits identical; interface route closed, task-based competence open candidate |
 | task-based relational competence (own vs crossed bearer x substrate) | §5.58 D10 | carrier certified, task obligate, informed strategies body-dependent (TV 1.0); own 0.378 vs crossed 0.319 below locked margin; policy_rel_dist 0.44 = first non-zero bearer delta, no functional individuation; D10_NULL_RELATIONAL, x99 byte-identical |
+| same, with pre-task oracle necessity gating + multi-learner | §5.60 D10b | R1 PASS: 5 oracle-gated pairs, own 0.4203 vs crossed 0.3089 (margin 0.1114), every pair strictly positive, policy-distance control passes, efficiency 0.88; matched delta-min rewire ratio 0.983 -> POSITIVE but DEGREE-MEDIATED (coarse weight distribution, not edge placement); x99 identical |
 | corrected-apparatus substrate routes (fatigue-bearing engine, live drift-gating, perturbation-response) all NULL | §5.50-5.52 | regime with bearer attractor |
 | enacted developmental identity: self-grown + consolidated bearer record | §5.45 | E12-style harness, θ=7, 3 bodies; permanence not acquisition |
 | substrate-side developmental identity NEGATIVE via 4 injection routes | §5.46–5.48, §§5.50–5.52 | regime WITH a bearer attractor; attractor convergence washes path out (route re-tests with corrected apparatus still null; edge-weight carrier STORES history — see §5.53 row — but stays bearer-inert) |
