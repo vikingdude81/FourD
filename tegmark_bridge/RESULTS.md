@@ -2277,3 +2277,45 @@ x99 replication: gate/body/summary lines IDENTICAL. Artifacts
 d10b_log.txt, d10b_relational.json, d10b_artifacts.npz (all W matrices
 and learner biases per C3), d10b_run_stdout.txt, d10b_x99_log.txt.
 
+
+
+## 5.61 D10c: which coarse feature carries the relational competency? DEGREE-PLACEMENT CARRIER (2026-12-05)
+
+Pre-registration `e595d05` before run; zero re-development (C3-clean): loads
+archived D10b artifacts only (WA/WB + frozen learner biases; the 5 gated
+pairs). Deterministic greedy eval reproduces D10b own-scores exactly.
+Three rewire arms, matched denominators, HOLD=0.80 (registered ladder):
+
+- **S delta-min degree-preserving swap (D10b arm reproduced):** mean ratio
+  **0.9827**; per-pair values match D10b stored rew_ratio_match to 4
+  decimals on all five pairs (internal consistency check passed).
+- **E edge-exact weight scramble** (adjacency and global weight multiset
+  held exactly by assertion; per-node weighted-degree placement scrambled,
+  deg_rel_E 0.457-0.583): per-pair min(A,B) ratios **.2133/.043/.0929/
+  .1107/.1192**, mean **0.1158** — collapse on 5/5 pairs.
+- **N null rewire floor** (fresh weights + topology breaks): mean **0.7091**
+  < 0.80 — instrument floor sensitive.
+
+Verdict **D10C_DEGREE_PLACEMENT_CARRIER**: frozen learned competency
+survives wholesale substitution of edge identities when weighted degrees
+are preserved (0.98), but collapses to ~12% when the *same* adjacency and
+*same* weight pool are re-placed onto different nodes (0.12). The stored
+developmental information rides the per-node weighted-degree placement —
+not adjacency, not the weight multiset, not the spectrum. Note E is more
+destructive than N despite N also breaking adjacency and the multiset:
+the sensitive coordinate is specifically where weight sits per node.
+Descriptive: spectral rel-dist ranks N (0.113-0.414) above E (0.058-0.175)
+while competence damage ranks opposite — spectral distance is a poor
+summary of task-relevant substrate state.
+
+Convergence with D7: D7 showed the trained readout could only extract
+row-sum weighted degree; D10c shows the substrate-side competency itself
+lives in weighted-degree placement. Two sides of one coin: degree is
+simultaneously what the bearer learned to read and where the developed
+substrate stores the task. Sharpened claim for the Bearer Theory 2.0
+synthesis: developmental incorporation in this regime is a
+degree-placement code, and the bearer individuation effect (D10b own >
+crossed) is the bearer's fit to that code.
+
+x99 replication: SUMMARY byte-identical (`d10c_x99_log.txt`).
+Artifacts: outputs/d10c_carrier.json, d10c_log.txt, d10c_x99_log.txt.

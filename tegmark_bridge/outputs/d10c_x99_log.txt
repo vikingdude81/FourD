@@ -1,0 +1,8 @@
+D10C gated pairs: ['9802', '9805', '9806', '9807', '9810']
+pair {"seed": 9802, "own_A": 0.4356, "own_B": 0.4702, "ratio_S_A": 0.9876, "ratio_E_A": 0.3747, "ratio_E_B": 0.2133, "ratio_N_A": 0.7275, "deg_rel_E": 0.4894, "spec_S": 0.0585, "spec_E": 0.175, "spec_N": 0.4113}
+pair {"seed": 9805, "own_A": 0.499, "own_B": 0.4346, "ratio_S_A": 1.0, "ratio_E_A": 0.043, "ratio_E_B": 0.4038, "ratio_N_A": 0.6261, "deg_rel_E": 0.4852, "spec_S": 0.089, "spec_E": 0.1427, "spec_N": 0.4144}
+pair {"seed": 9806, "own_A": 0.3992, "own_B": 0.4474, "ratio_S_A": 0.9234, "ratio_E_A": 1.012, "ratio_E_B": 0.0929, "ratio_N_A": 0.2239, "deg_rel_E": 0.5374, "spec_S": 0.0862, "spec_E": 0.1267, "spec_N": 0.1383}
+pair {"seed": 9807, "own_A": 0.3222, "own_B": 0.4444, "ratio_S_A": 1.0028, "ratio_E_A": 0.1107, "ratio_E_B": 0.8333, "ratio_N_A": 0.9947, "deg_rel_E": 0.5834, "spec_S": 0.0796, "spec_E": 0.0583, "spec_N": 0.3828}
+pair {"seed": 9810, "own_A": 0.362, "own_B": 0.3917, "ratio_S_A": 0.9996, "ratio_E_A": 0.21, "ratio_E_B": 0.1192, "ratio_N_A": 0.9732, "deg_rel_E": 0.4569, "spec_S": 0.0087, "spec_E": 0.0851, "spec_N": 0.1127}
+SUMMARY {"n": 5, "mean_ratio_S": 0.9827, "mean_ratio_E": 0.1158, "mean_ratio_N": 0.7091, "hold": 0.8, "verdict": "D10C_DEGREE_PLACEMENT_CARRIER"}
+D10C_EXIT 0
