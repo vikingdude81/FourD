@@ -66,7 +66,7 @@ Outputs: tegmark_bridge/outputs/d6_round.json (+ d6b_*/d6c_* finals npz).
 """
 import sys, os, json
 import numpy as np
-ROOT = r"C:\Users\akbon\OneDrive\Documents\GitHub\FourD"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT); sys.path.insert(0, os.path.join(ROOT, "tegmark_bridge"))
 sys.path.insert(0, os.path.join(ROOT, "vfd_bridge"))
 import torch
