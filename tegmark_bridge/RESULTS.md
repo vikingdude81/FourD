@@ -1387,3 +1387,43 @@ per-step capacity. The Law's confirmed domain therefore stays NARROWER
 than "competitive-selection dynamics": currently only FourD-class
 fatigue-steered engines. No third variant chased — two negative variants
 with identical gates recorded as scope narrowing, not gate movement.
+
+## 5.40 Out-of-library disclosure: OL1 PASS 4/6 (prediction), OL2 FAIL 0/6 (geometry)
+
+disclosure_outoflibrary.py (targets del2_1, del2_2, del1_s5, rand16,
+rand24, dodeca17 -- none in the 8-member library; library = full600,
+anti12, del1_s1..s4, dodeca20, dodeca19). Surrogate observer: cone-
+mixture forward model, free geometry (19 free unit 4-vectors + per-
+vertex amplitudes + concentration), Adam 1200 on KL over views G1-G3,
+scored on withheld G4. Baseline: best library member with same fit
+(only alpha/kappa free).
+
+OL1 (free reconstruction predicts withheld G4 better than best library
+member): PASS 4/6 at the pre-registered 4/6 gate.
+  del2_1:  tv 0.021 vs 0.665  (32x better; library totally misled)
+  del2_2:  tv 0.428 vs 0.451  (marginal)
+  rand16:  tv 0.333 vs 0.520
+  rand24:  tv 0.164 vs 0.216
+  FAIL del1_s5: 0.412 vs 0.135 -- library del1_s3 near-matches target
+  FAIL dodeca17: 0.193 vs 0.103
+  Pattern: the two failures are targets NEAR the library (library
+  member nearly IS the target); wins are where no library member
+  resembles the target. Genuine out-of-library predictive discovery:
+  the observer constructs a non-library model that predicts a
+  withheld interface better than any library member it was given.
+
+OL2 (reconstructed VERTEX SET close to true target geometry, Chamfer):
+FAIL 0/6. Free-geometry reconstructions fit the cone-histogram
+distributions (cham_recon 0.51-0.62) without recovering the actual
+point set; library baselines score cham ~0.005-0.01 when a library
+member nearly equals the target (subset artifact inflates library
+side, noted honestly, but recon side is clearly non-identifying).
+
+Interpretation: interface-level disclosure and form-level disclosure
+are SEPARATE capacities. A surrogate can beat every library model at
+predicting a withheld observation while remaining blind to the true
+generating geometry -- latent-mixture freedom buys prediction without
+identification. Form-level out-of-library recovery (if pursued) needs
+stronger identifiability: more views, structured priors on vertex
+sets, or constraints tying recovered atoms to dynamical basins.
+Logged as mixed result; OL2 kept as open problem, not chased.
