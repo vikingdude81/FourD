@@ -1944,7 +1944,9 @@ individuation (G2) dissociate cleanly. The substrate-side closure of
 §5.48/§5.50-5.52 returns at full strength WITH the D6a storage result
 standing: the substrate stores better inside the loop, and the bearer
 still does not care. "The bearer is not the thing changed" now holds
-under the strongest substrate-side construction attempted.
+under the strongest substrate-side construction attempted (scoped by
+§5.55: the steering readout is row-sum weighted degree; full-matrix
+coupling untested).
 
 Replication: local (5090) + x99 per pre-registered criterion (verdicts
 identical; fits/dW within +/-0.02): bodies 9402/9403 bit-identical,
@@ -1952,3 +1954,52 @@ body 9401 deviates <= 0.0027 (steer-sensitive loop amplifies float32
 GPU nondeterminism; steer-off arms identical). Artifacts: outputs/
 d7_log.txt (D7_EXIT 0), outputs/d7_x99_log.txt, outputs/
 d7_w_substrate.json.
+
+### 5.55 External audit of the D-series packet: four adopted scope corrections (2026-12-05)
+
+ChatGPT reviewed the committed review packet (D_SERIES_FINDINGS.md,
+commit 340e4af), RESULTS through §5.54, and the d6_round.py /
+d7_w_substrate.py implementations plus raw d7_w_substrate.json
+(shared chat, link redacted; no simulations rerun, repo untouched).
+Triage against committed artifacts — four corrections ADOPTED, no
+verdicts changed:
+
+1. D7 READOUT INTERFACE (code-verified). The closed loop reduces the
+   edge matrix to weighted degree before steering: d7_w_substrate.py
+   lines 165-166 `nrm = Wmat.sum(1); Pt = P0*(1+KAPPA*nrm)`. Two
+   substrates with identical weighted degree but different edge
+   structure are indistinguishable to the bearer. D7_NULL is therefore
+   a null for the TESTED ROW-SUM READOUT, not for substrates whose
+   dynamics depend on the full edge matrix. The §5.54 phrase "the
+   strongest substrate-side construction attempted" is scoped
+   accordingly: an interface-preserving construction (full L(W)
+   coupling) has not been attempted.
+2. D6a GEOMETRY (code-verified). D6a arms call run_dev_fatigue without
+   a geometry freeze, so edge weights accumulated while nodes could
+   drift and be added. The storage result is independently and cleanly
+   supported by D7's genuinely fixed geometry (45 edges, 19 nodes,
+   no drift channel).
+3. D6b WORDING (log-verified). d_resp/ctrl = 14.8x/11.3x/10.1x
+   (0.0133/0.0124/0.0121 vs ctrl 0.0009/0.0011/0.0012, outputs/
+   d6_log.txt lines 29-31). History IS weakly readable from
+   perturbation response; only the 0.05 effect-size gate failed.
+   "Degeneracy stands" = below-gate, NOT exact equivalence.
+4. CONVERGENCE DESIGN CONDITION (interpretive, applies to all bearer
+   gates). The bearer rule is fit-to-body-sign: under both arms the
+   enacted record is designed to converge to c -> s. Bearer-
+   individuation gates (G2a/G2b in D7; analogous gates in D2/D3/D5)
+   are therefore structurally blind to developmental differences that
+   do not affect sign recovery. All bearer-side nulls are scoped to
+   "history visible to a sign-recovery task". A three-way information
+   taxonomy separates body identity (D1: demonstrated), historical
+   identity (D6a/D7 storage: demonstrated), and RELATIONAL identity
+   (open): competency requiring the particular developed connectivity.
+
+Open route named by the audit (NOT yet pre-registered, so NOT run):
+D8 candidate — relational substrate whose full connectivity enters
+state evolution, x_dot = -L(W_t) x + F(x_t, b_t) with L = diag(W1) - W,
+plus a task whose solution depends on the particular edge structure.
+This reopens the substrate line only via a NEW pre-registration with a
+different intervention class (interface-preserving coupling), not a
+re-run of D7. Also outstanding from the prior audit: the first-moment
+novelty-force decomposition for the Law of Absence remains untested.
