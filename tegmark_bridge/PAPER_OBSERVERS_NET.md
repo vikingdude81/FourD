@@ -56,7 +56,13 @@ scope conditions.
 - §5.32: identification 8/8; withheld-interface prediction 25–500×.
 - Scope (§5.37): out-of-INTERFACE, not out-of-library. D3 multi-observer
   null for separated libraries (scope condition).
-- §5.40 (pending): out-of-library reconstruction (OL1/OL2).
+- §5.40 out-of-LIBRARY: PASS for prediction (OL1 4/6 at gate; del2_1
+  predicted 32x better than any library model; failures only where a
+  library member nearly matches the target) but FAIL for geometry
+  recovery (OL2 0/6): the surrogate beats every library model on a
+  withheld interface while remaining blind to the true point set.
+  Interface-level and form-level disclosure are separate capacities;
+  form-level recovery needs identifiability structure (open problem).
 
 ## §5 Bearers: body, record, gauge
 - E9/E9b nulls: scalar body knobs cannot foreclose structural escape.
@@ -109,5 +115,7 @@ lane; JSONs under outputs/. Fixed seeds listed per script.
 | does NOT extend to generic capacity competition | §5.39 | two foreign variants, all strengths |
 | form identifiable from partial views | §5.32 | 8-form library |
 | withheld interface predicted | §5.32 | 4 grids |
+| out-of-library prediction beats full library | §5.40 | 4/6 targets; fails near-library |
+| out-of-library GEOMETRY recovery | §5.40 NEGATIVE | free latent mixtures non-identifying |
 | body-specific record ~18x | §5.33-5.35 | 3 bodies, counterfactual-probe learning |
 | record = gauge class | §5.35, 5.38 | centrally symmetric substrates |
