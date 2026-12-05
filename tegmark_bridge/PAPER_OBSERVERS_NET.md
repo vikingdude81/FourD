@@ -99,11 +99,15 @@ scope conditions.
 - D1 (§5.45) ENACTED_IDENTITY POSITIVE 3/3: the hill-climber is removed;
   each slot grows its own value from proprioceptive success (eligibility
   trace) and COMMITS at a consolidation threshold (θ=7). Frozen record:
-  own-body fit 0.839–0.848, wrong-body 0.000, gauge-mirror −c 0.000
-  (orientation-defined payoff from E12). Threshold ablation: the
-  threshold is load-bearing for PERMANENCE, not acquisition — 2000
-  threshold-off steps churn 33,198 flips vs 293 committed; Θ =
-  permanence, not acquisition.
+  own-body fit 0.858 (γ=+1.0), wrong-body valid fitness ≤0.0018,
+  gauge-mirror −c valid fitness 0.000 (γ=−1.0; raw competence retained,
+  killed only by the orientation payoff clamp — E12 disclosure).
+  Threshold ablation: the threshold is load-bearing for PERMANENCE, not
+  acquisition — threshold-off churns 190 flips per body in the final
+  2000 steps (total 1050–1140) vs 0 tail flips (total 64) committed;
+  Θ = permanence, not acquisition. (Numbers corrected 2026-12-05 after
+  share audit: earlier draft values were transcription errors; verdict
+  unchanged, margins stronger.)
 - D2 (§5.46) substrate-side NEGATIVE: substrate develops in-lifetime
   (use-driven node drift, far-field addition, consolidation freeze);
   bearer-lesion histories leave final node-set displacement

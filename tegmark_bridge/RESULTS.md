@@ -1572,20 +1572,34 @@ history -- proprioception (per-agent antipodal-side read), eligibility trace
 learner, no counterfactual probes, no access to hidden body signs s, under
 the E12 orientation payoff?
 
+CORRECTION 2026-12-05 (ChatGPT share audit, adopted): the G3/G5/G4 numbers in
+the first version of this section (0.839-0.848, gamma 0.97-0.99, churn
+33,198 vs 293, G5 0.816-0.835) were transcription errors from pre-run notes;
+they do not appear in any D1 output file. The values below are re-stated
+from the authoritative outputs/d1_enacted.json == outputs/d1b_log.txt
+(byte-consistent with each other). Verdict POSITIVE 3/3 unchanged; all gates
+pass by wider margins than originally written.
+
 ENACTED_IDENTITY POSITIVE 3/3 bodies:
-- G2 zero-noise: accuracy(c vs s) = 1.000 x3.
-- G1 eps=0.15 perceptual noise: accuracy 1.000 / 0.984 / 1.000.
-- G3 frozen self-grown record: same-body fit 0.839-0.848, gamma 0.97-0.99;
-  wrong-body record fit 0.000; gauge-mirror (-c) fit 0.000.
-  Specificity and literality survive with the record grown by the system itself.
+- G2 zero-noise: accuracy(c vs s) = 1.000 x3; record-probe fit 0.8579,
+  gamma 1.000.
+- G1 eps=0.15 perceptual noise: accuracy 1.000 / 0.984 / 1.000; fit 0.8580,
+  gamma 1.000.
+- G3 frozen self-grown record: same-body (C5) fit 0.8579, gamma +1.0;
+  wrong-body (C4) valid fitness M*max(gamma,0) <= 0.0018 (raw M 0.047-0.058,
+  gamma ~0); gauge-mirror (C8) M 0.8555 with gamma = -1.0 -> valid fitness
+  0.000 exactly. Note: the mirror record retains FULL raw competence; only
+  the payoff clamp max(gamma,0) kills it. Specificity/literality claims are
+  therefore payoff-relative, as E11 disclosed.
 - G5 permanence (record frozen, no adaptation pressure, 2000 steps):
-  fit 0.816-0.835, gamma > 0.9 -- consolidated change persists in structure.
+  fit 0.8578, gamma 1.0 -- consolidated change persists in structure.
 - G4 ablation (prediction FALSIFIED then re-specified as turnover, disclosed):
   Theta=0 accuracy stayed 1.0 (threshold not needed for accuracy under
-  15% noise) but tail-window flip churn: Theta=0 = 33,198 flips vs
-  Theta=7 = 293 flips (>100x). The consolidation threshold is load-bearing
-  for PERMANENCE (non-reversibility of committed record changes), not for
-  acquisition. Without it the record never consolidates -- it tracks.
+  15% noise) but tail-window (last 2000 steps) flip churn: Theta=0 = 190
+  flips/body (total 1050-1140) vs Theta=7 = 0 tail flips (total 64).
+  The consolidation threshold is load-bearing for PERMANENCE
+  (non-reversibility of committed record changes), not for acquisition.
+  Without it the record never consolidates -- it tracks.
 
 Mechanism: q_i,t ~ c_i*s_i (own response to own record); the committed-flip
 rule makes each wrong-signed slot self-correcting (post-flip reads
@@ -1649,6 +1663,19 @@ running; if displacement stays <0.05 with open plasticity, substrate
 individuation requires history in the BODY/CLOUD, not in the bearer
 path alone.
 
+SCOPE QUALIFICATION 2026-12-05 (ChatGPT share audit, verified by code):
+D2/D2b call Dev.to_torch(eng) at the TOP of every timestep (line 128),
+which executes `eng.fatigue = torch.zeros(...)` (line 107) -- the
+engine's per-agent x per-node fatigue history is erased every step.
+The D2/D2b substrate therefore developed on a FATIGUE-MEMORYLESS
+engine. The null is scoped: node-substrate history injection fails in
+the memoryless-engine regime; it has NOT been tested with the engine's
+native fatigue memory preserved throughout development. (Cross-link:
+D5 §5.49 separately shows fatigue history alone does not copy the Law
+into foreign engines -- so neither tested route individuates, but the
+combination "fatigue-bearing engine + developing node substrate" is
+untested and remains open.)
+
 ## 5.47 D4 ordered spectral gating (2026-12-05) — NULL-convergence; gating leaves no substrate fingerprint
 
 Pre-registration: `d4_ordered_gating.py` commit `6281d66` (rewritten onto the
@@ -1680,6 +1707,22 @@ therefore NOT a substrate-side memory channel in this harness; together with
 D2/D2b (bearer-path history) the substrate channel now fails for both tested
 history-injection routes. Remaining body-side candidate: D3 permanentized
 fatigue (acts on engine dynamics, not on bearer-path or gate order).
+
+STRONGER SCOPE QUALIFICATION 2026-12-05 (ChatGPT share audit, verified by
+code + math): the D4 gate was likely a NO-OP INTERVENTION, not merely
+washed out. Post-convergence the drive eff = c_i * s_i = 1 for all i (acc
+1.000 from ~step 360, and both gate windows open at >=600). Every graph
+Laplacian satisfies Lc @ 1 = 0, hence (Lc + I)^-1 @ 1 = 1: the constant
+mode is a fixed point of the gate. So gating a converged drive cannot
+change it at all — byte-identical arms including the ungated arm are the
+expected outcome of a vacuous intervention, not evidence about substrate
+memory. What D4 actually establishes: (i) reproduction of D2's attractor
+convergence (P1 disp = 0 for ALL arms); (ii) the specific late-window
+spectral gate is identity on the converged drive. The gate-order question
+stays OPEN pending a pre-convergence-gated arm (window opening before the
+bearer commits) plus an in-run measurement of ||eff_gated - eff|| > 0.
+If such a run still gives disp < 0.05, the convergence explanation is
+confirmed with the intervention verified active.
 
 ## 5.48 D3 permanentized body-side fatigue (2026-12-05) — NULL-convergence; D-series substrate channel closed
 
@@ -1721,6 +1764,17 @@ not a memory. Substrate-side individuation, if achievable at all, requires
 dynamics without such a bearer-determined attractor — e.g. the competitive
 engines of §5.39, whose missing ingredient now has a negative constraint:
 permanent body damage is NOT sufficient when a bearer attractor exists.
+
+CLOSURE AMENDMENT 2026-12-05 (share audit): the closure stands for the
+routes with verified-active interventions — D2b (open plasticity), D3
+(permanent gain damage), and the D5 foreign-engine transfer. Two route
+negatives are re-scoped per their sections: D2 ran on a fatigue-memoryless
+engine (§5.46 qualification) and D4's gate was identity on the converged
+drive (§5.47 qualification). OPEN substrate-side routes, untested: (i)
+developing substrate on a fatigue-bearing engine, (ii) pre-convergence
+gating with verified drive change, (iii) history written into EDGE weights
+(co-evolving W_t) rather than node positions, (iv) identity readout via
+response-to-novel-perturbation rather than final-geometry displacement.
 
 ## 5.49 D5 missing-ingredient test: per-agent permanent fatigue does NOT transfer the Law (MECHANISM_NOT_CONFIRMED; competitive line CLOSED)
 
