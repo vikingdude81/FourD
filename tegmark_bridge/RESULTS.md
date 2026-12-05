@@ -1680,3 +1680,44 @@ therefore NOT a substrate-side memory channel in this harness; together with
 D2/D2b (bearer-path history) the substrate channel now fails for both tested
 history-injection routes. Remaining body-side candidate: D3 permanentized
 fatigue (acts on engine dynamics, not on bearer-path or gate order).
+
+## 5.48 D3 permanentized body-side fatigue (2026-12-05) — NULL-convergence; D-series substrate channel closed
+
+Pre-registration: `d3_permanent_fatigue.py` commit `85e4d65` (amended before
+commit: primary regime switched to plastic SIGMA=inf after the smoke run
+re-hit the D2 timing confound — frozen SIGMA=1500 consolidates ~step 220,
+before damage at 500). Run `proc_cd652a8ac430`, `D3_EXIT 0`; log
+`outputs/d3_log.txt`, json `outputs/d3_fatigue.json`.
+
+Design: history written into the BODY itself — at step 500 a fixed 20% agent
+subset permanently drops to gain g_i = 0.25 (engine drive scaled by g; never
+recovers). Primary regime plastic (never freezes). H1 clean vs H2 damaged,
+same body/engine seeds; probes on fresh engines (g=1) test what development
+left in P and c.
+
+Results (all 3 bodies, accA = accB = 1.000 — enacted bearer re-converges
+through body damage):
+- P1 SUBSTRATE-MEMORY: 0/3. disp 0.0080-0.0081 (< 0.05 gate). Permanent
+  damage leaves a small residual trace (order of D2b's 0.0177) but no
+  individuation.
+- P2 SUBSTRATE-SPECIFIC HOSTING: 0/3. cross_pen = 0.0019 (gate 0.05).
+  Substrates built under different body histories host each other's bearer
+  equally well.
+- P3 bearer-locality control: 3/3 (T2 fit 0.858).
+- Timing control: frozen-regime disp = 0.0000 exactly (damage arrives after
+  consolidation and cannot move the substrate).
+
+D-SERIES CLOSURE (D0 §5.44, D1 §5.45, D2/D2b §5.46, D4 §5.47, D3 §5.48):
+substrate-side developmental identity FAILED for every history-injection
+route tested in this harness family — bearer-path history (D2), maximal
+plasticity/no consolidation (D2b), gate order (D4), and permanent body-side
+damage (D3). Common mechanism: attractor convergence — the bearer endpoint
+(c*signs fixed point) determines the terminal cloud configuration, and use-
+drift drives P to the same attractor node set regardless of path; residual
+path differences (0.008-0.018) stay an order of magnitude below individuation
+scale. Developmental identity in this regime is carried by the BEARER RECORD
+(D1 positive, 3/3; D2 P2/P3 positive); the substrate is a convergent organ,
+not a memory. Substrate-side individuation, if achievable at all, requires
+dynamics without such a bearer-determined attractor — e.g. the competitive
+engines of §5.39, whose missing ingredient now has a negative constraint:
+permanent body damage is NOT sufficient when a bearer attractor exists.
