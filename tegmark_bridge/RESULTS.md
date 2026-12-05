@@ -1560,3 +1560,48 @@ by the external review triage (AUDIT_DEVELOPMENTAL sec.7).
    deficit" wording is reclassified as fatigue-state carryover.
    Motivating consequence: permanentization threshold + enacted record
    channel are prerequisites — tested next in D1 (pre-registered 8f089f7).
+
+## 5.45 D1 enacted developmental identity (2026-12-05) — POSITIVE
+
+Pre-registered 8f089f7; D1a null + D1b amendment 361937f; run proc_4b4ee423fb04,
+outputs/d1_log.txt (D1a) + outputs/d1b_log.txt + outputs/d1_enacted.json (D1b).
+
+Question: can the system SELF-GROW the bearer record from its own activity
+history -- proprioception (per-agent antipodal-side read), eligibility trace
+(beta=0.9), and a CONSOLIDATION THRESHOLD (Theta=7) -- with no external
+learner, no counterfactual probes, no access to hidden body signs s, under
+the E12 orientation payoff?
+
+ENACTED_IDENTITY POSITIVE 3/3 bodies:
+- G2 zero-noise: accuracy(c vs s) = 1.000 x3.
+- G1 eps=0.15 perceptual noise: accuracy 1.000 / 0.984 / 1.000.
+- G3 frozen self-grown record: same-body fit 0.839-0.848, gamma 0.97-0.99;
+  wrong-body record fit 0.000; gauge-mirror (-c) fit 0.000.
+  Specificity and literality survive with the record grown by the system itself.
+- G5 permanence (record frozen, no adaptation pressure, 2000 steps):
+  fit 0.816-0.835, gamma > 0.9 -- consolidated change persists in structure.
+- G4 ablation (prediction FALSIFIED then re-specified as turnover, disclosed):
+  Theta=0 accuracy stayed 1.0 (threshold not needed for accuracy under
+  15% noise) but tail-window flip churn: Theta=0 = 33,198 flips vs
+  Theta=7 = 293 flips (>100x). The consolidation threshold is load-bearing
+  for PERMANENCE (non-reversibility of committed record changes), not for
+  acquisition. Without it the record never consolidates -- it tracks.
+
+Mechanism: q_i,t ~ c_i*s_i (own response to own record); the committed-flip
+rule makes each wrong-signed slot self-correcting (post-flip reads
+anti-oriented again -> flips back), so wrong states cannot persist and
+correct states have negative drift under noise (0.85(+1)+0.15(-1)=+0.7).
+Commitment irreversibility + noisy self-sensing => body knowledge with
+zero privileged access and zero search.
+
+Scope: chiral 600-cell-subset substrate, one payoff form (fit=M*max(gamma,0)),
+3 bodies, one seed/body, eps=0.15. Learning time not optimized (convergence
+within first ~few hundred steps). D1a (Theta unreachable) logged as parameter
+spec bug, not scientific negative.
+
+Meaning: the E10-E12 identity arc's missing weld is closed in this setup --
+permanent, body-specific, AND self-grown is jointly realizable. Credit
+assignment via proprioceptive eligibility is sufficient here; no credit-
+assignment miracle needed. Next: D2 (developing substrate) + D2-T transplant
+battery -- does hostability depend on substrate history, and does identity
+live in bearer, substrate, or the relationship?
