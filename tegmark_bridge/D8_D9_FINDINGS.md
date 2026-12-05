@@ -6,9 +6,14 @@ All numbers below are copied from committed raw artifacts:
 `outputs/d8_log.txt` + `outputs/d8_laplacian.json` (FourD 4703fd3),
 `outputs/d9_log.txt` + `outputs/d9_history_certify.json` (FourD d502f18).
 RESULTS §§5.56–5.57. Pre-registrations: D8 `043d091`, D9 `5964091`
-(gates and verdict tables committed before scoring). x99 replications of
-both runs: relaunched after venv dependency fixes; results to be appended
-to this packet when they land.
+(gates and verdict tables committed before scoring). x99 (X99-TF-Q,
+E5-2686 v4, CPU torch 2.15.0) replications of BOTH runs are CONFIRMED:
+D8 x99 -> identical verdict D8_NULL-INTERVENTION, P1 0/3, dW
+0.0488-0.0489 vs local 0.0494-0.0499 (max dev 0.0011); D9 x99 ->
+identical verdict D9_NULL, P1 3/3, dW 0.1259-0.1262 vs local
+0.1267-0.1271, all bearer hammings 0.0000 identical, cross-fits dev
+0.0004; seed-noise controls somewhat higher on x99 (0.009-0.011), within
+the pre-registered ±0.02 tolerance; carrier/noise ratio still ~13x.
 
 ## What §5.55 (your prior review) asked for
 

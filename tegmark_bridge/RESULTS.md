@@ -2024,7 +2024,10 @@ dW(A,B) = 0.0494/0.0497/0.0499, missing the pre-registered 0.05 threshold by
 dW_ctrl = 0.0053/0.0050/0.0047). Pre-registered verdict:
 **D8_NULL-INTERVENTION - carrier not certified, no bearer verdict issued.**
 The relational-identity question at the full-matrix interface remains open;
-this run does NOT reconfirm D7_NULL.
+this run does NOT reconfirm D7_NULL. x99 REPLICATION CONFIRMED
+(`outputs/d8_x99_log.txt`): identical verdict D8_NULL-INTERVENTION,
+P1 0/3, dW = 0.0488-0.0490 vs local 0.0494-0.0499 (max dev 0.0011 <<
+tolerance 0.02); bearer gates all zero on x99 as here.
 
 Mechanistic observation (not gated, from the same verified log): full
 Laplacian coupling COMPRESSES both channels of W-divergence - history
@@ -2094,9 +2097,13 @@ fit-to-body-signs, and the bearer rule converges c->s by design (§5.55
 (2) the packet-review "decisive experiment" (a task whose solution
 depends on the particular connections) is not yet built — it requires a
 bearer measure not reducible to sign recovery; named as candidate only,
-not pre-registered; (3) x99 replication pending (logs
-`outputs/d8_x99_log.txt`, `outputs/d9_x99_log.txt`; x99 torchvenv needed
-matplotlib + scipy added to the import chain).
+not pre-registered; (3) x99 REPLICATION CONFIRMED
+(`outputs/d9_x99_log.txt`): P1 3/3, dW = 0.1259-0.1262 vs local
+0.1267-0.1271 (max dev 0.0011); all bearer hammings 0.0000 identical;
+cross-fits 0.8520 vs 0.8524 (dev 0.0004); seed-noise control somewhat
+higher on x99 (0.0096-0.0108 vs 0.0047-0.0053, within tolerance; carrier
+ratio still ~13x there); identical verdict D9_NULL. x99 torchvenv needed
+matplotlib + scipy + scikit-learn/pandas added to the import chain.
 
 Interface-line closure per pre-registered clause: the full-coupling
 interface route is CLOSED (D8 near-miss + D9 certified null). Any further
