@@ -180,6 +180,13 @@ scope conditions.
     the steering readout is row-sum weighted degree, so this is a null
     for degree-mediated interfaces, not for full L(W)-coupled
     substrates (open D8 candidate).
+  - D8 (§5.56, pre-reg 043d091): tested the full-matrix interface —
+    prefs coupled through Lhat(W_t) instead of row sums, plus a
+    degree-preserving-rewiring specificity control. Carrier gate
+    FAILED at ~1% (dW 0.0494-0.0499 vs 0.05; seed-noise collapsed
+    ~4x harder, Laplacian coupling acting as consensus synchronizer).
+    D8_NULL-INTERVENTION: no bearer verdict issued; relational
+    identity at the full interface remains OPEN, not reconfirmed-null.
 
 ## §6 What died (nulls table)
 Market dynasties (fixed- and rotated-grid), closed-form glory (E1),
@@ -231,6 +238,7 @@ lane; JSONs under outputs/. Fixed seeds listed per script.
 | history durably stored in substrate EDGE weights while geometry individuation fails | §5.53 | fixed geometry, permanent Hebbian accumulation, 3 bodies, seed-noise control; x99 byte-identical |
 | edge-record inert to bearer competence under strength-weighted readout | §5.53 E2 | one readout form (κ=2 pref scaling) |
 | bearer constituted by co-evolving W_t (closed loop, W steers development online) | §5.54 D7 | loop live 0.45, carrier amplified (P1 PASS 3/3), yet enacted record hamming 0.0000 across history/seed/loop-on-off; x99 replicated; null scoped to row-sum readout (§5.55) — full L(W) coupling open |
+| carrier certified at full-Laplacian interface | §5.56 D8 | dW 0.0494-0.0499 below 0.05 gate by ~1% (seed-noise collapsed 4x harder — coupling synchronizes); NULL-INTERVENTION, no bearer verdict; relational identity still open |
 | corrected-apparatus substrate routes (fatigue-bearing engine, live drift-gating, perturbation-response) all NULL | §5.50-5.52 | regime with bearer attractor |
 | enacted developmental identity: self-grown + consolidated bearer record | §5.45 | E12-style harness, θ=7, 3 bodies; permanence not acquisition |
 | substrate-side developmental identity NEGATIVE via 4 injection routes | §5.46–5.48, §§5.50–5.52 | regime WITH a bearer attractor; attractor convergence washes path out (route re-tests with corrected apparatus still null; edge-weight carrier STORES history — see §5.53 row — but stays bearer-inert) |

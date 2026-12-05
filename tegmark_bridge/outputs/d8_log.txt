@@ -1,0 +1,7 @@
+== D8 full-Laplacian interface == edges 45 LAM 0.5 STEPS 6000
+body 9401: liv 0.1122 dW 0.0494 ctrl 0.0053 rew 0.1857 | hamAB 0.0000 hamAC 0.0000 hamAD 0.0000 | lap fit AA 0.8503 AB 0.8503 AC 0.8503 AW 0.8489 | diag AA 0.7844 AB 0.7848 | P1 False G2a False G2b False S1 False
+body 9402: liv 0.1120 dW 0.0497 ctrl 0.0050 rew 0.1856 | hamAB 0.0000 hamAC 0.0000 hamAD 0.0000 | lap fit AA 0.8503 AB 0.8503 AC 0.8503 AW 0.8489 | diag AA 0.7845 AB 0.7847 | P1 False G2a False G2b False S1 False
+body 9403: liv 0.1121 dW 0.0499 ctrl 0.0047 rew 0.1858 | hamAB 0.0000 hamAC 0.0000 hamAD 0.0000 | lap fit AA 0.8503 AB 0.8503 AC 0.8503 AW 0.8489 | diag AA 0.7845 AB 0.7847 | P1 False G2a False G2b False S1 False
+G0 True P1 0/3 G2a 0/3 G2b 0/3 S1 0/3 -> D8_NULL-INTERVENTION (carrier failed under full coupling, no verdict)
+WROTE C:\Users\akbon\OneDrive\Documents\GitHub\FourD\tegmark_bridge\outputs\d8_laplacian.json
+D8_EXIT 0

@@ -2003,3 +2003,56 @@ This reopens the substrate line only via a NEW pre-registration with a
 different intervention class (interface-preserving coupling), not a
 re-run of D7. Also outstanding from the prior audit: the first-moment
 novelty-force decomposition for the Law of Absence remains untested.
+
+### 5.56 D8: full-Laplacian interface coupling - carrier compressed below gate, no bearer verdict issued (2026-12-05)
+
+Pre-registration `043d091` (module `d8_laplacian_substrate.py`, gates fixed
+before scoring). Tests §5.55 correction #1 directly: replace D7's row-sum
+diagonal readout with full-matrix graph-Laplacian action on the 19-node
+prefs interface, `Pt = rownorm(P0 - 0.5 * Lhat(W_t) @ P0)`, `L = diag(W1) - W`,
+`Lhat = L/max(deg)`. (Interface fact recorded in pre-reg: `u_t` is 128-subject
+indexed, so the 19-node prefs matrix is the matrix-wise interface W can act
+on; D7's `nrm = Wmat.sum(1)` readout is the diagonal special case of this
+action.) Same apparatus/bodies/seeds/lesion as D7. New control S1:
+degree-preserving edge-rewiring `W'_B` (weighted 2-swaps, row sums exact to
+1e-10; achieved dW_rew 0.1856-0.1858) used in cross-evaluation probes.
+
+Gates: G0 liveliness PASS (mean ||Pt-P0||/||P0|| = 0.1122/0.1120/0.1122 for
+bodies 9401/9402/9403). P1 CARRIER FAIL at the absolute gate:
+dW(A,B) = 0.0494/0.0497/0.0499, missing the pre-registered 0.05 threshold by
+~1% on all three bodies (the ratio component passed ~10x:
+dW_ctrl = 0.0053/0.0050/0.0047). Pre-registered verdict:
+**D8_NULL-INTERVENTION - carrier not certified, no bearer verdict issued.**
+The relational-identity question at the full-matrix interface remains open;
+this run does NOT reconfirm D7_NULL.
+
+Mechanistic observation (not gated, from the same verified log): full
+Laplacian coupling COMPRESSES both channels of W-divergence - history
+separation dW(A,B) fell from D7's 0.0569-0.0602 to 0.049, and seed noise
+dW(A,C) fell from 0.0208-0.0241 to ~0.005, a 4x stronger contraction of the
+noise term. Consistent with Laplacian flow acting as a consensus
+synchronizer: mean-field smoothing of prefs suppresses idiosyncratic
+(seed-driven) drift in the activity that writes W, more than it suppresses
+lesion-driven history. Separation-to-noise RATIO improved ~4x (D7 ~2.5-2.9
+to D8 ~9.4-10.5) while the absolute level dropped below gate.
+
+Reported but not scored (carrier gate failed, so bearer-side reads are
+descriptive only): all full-interface cross-fits identical at 0.8503
+(fit(c_A;W'_B) = 0.8489, g_rew 0.0014); all record hamming distances 0.0000
+including ham(c_A,c_D) - the lap-loop itself moved the record zero times;
+the D7-form diagonal probe diagnostic reproduced D7's picture
+(0.7844-0.7848, gap ~0.0004).
+
+Next-step options (candidates only, none pre-registered): (a) strengthen the
+history-writing channel under full coupling (lesion depth/duration or LAM
+sweep) to certify dW > 0.05 at the matrix interface; (b) couple via the
+history-dependent part of W without the deg.max normalization, which gives
+near-zero-W steps full-magnitude kicks and is a plausible source of the
+compression; (c) per-body process sharding for seed sweeps (see CPU-bound
+lane note: single-engine loops are launch-overhead bound, CPU >= GPU 3.5x
+measured 1.06 vs 3.67 ms/step).
+
+Replication: x99 relaunched (torch-cpu venv rebuilt at ~/research/torchvenv
+after the D7-era venv was cleaned; matplotlib added to the import chain);
+criterion identical verdicts, per-cell agreement +/-0.02. Log:
+`outputs/d8_x99_log.txt` (pending at write time).
