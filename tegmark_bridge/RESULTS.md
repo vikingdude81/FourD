@@ -1648,3 +1648,35 @@ nothing. Timing control D2b (SIGMA=inf, plasticity open throughout)
 running; if displacement stays <0.05 with open plasticity, substrate
 individuation requires history in the BODY/CLOUD, not in the bearer
 path alone.
+
+## 5.47 D4 ordered spectral gating (2026-12-05) — NULL-convergence; gating leaves no substrate fingerprint
+
+Pre-registration: `d4_ordered_gating.py` commit `6281d66` (rewritten onto the
+exact D2 SignEngine harness before commit; first draft's wrong-engine imports
+caught at compile/smoke). Run `proc_696c78223f6a`, `D4_EXIT 0`; log
+`outputs/d4_log.txt`, json `outputs/d4_ordered.json`.
+
+Design: gate = Laplacian low-pass (Lc+I)^-1 on bearer drive via the
+nearest-preference graph, recomputed each step. Plastic regime (SIGMA=inf,
+never freezes). Arms: none | gates [600,1000)+[2400,3400) | gates
+[600,1600)+[3000,3400) — same 1400-step budget, slot sizes swapped in time.
+Frozen control (SIGMA=1500) on both order arms.
+
+Results (all 3 bodies 9401-9403, engine seed 9201):
+- P1 ORDER-ON-PLASTIC: 0/3. Δfit = 0.0000 and node-set disp = 0.0000 for
+  every body; all three plastic arms give identical acc 1.000 / fit 0.819 /
+  19 nodes.
+- P3 FROZEN CONTROL: 3/3 PASS (Δfit = 0.0000; frozen fit 0.842-0.843).
+- Verdict per pre-registration: NULL-convergence.
+
+Stronger than expected: the two ORDER arms are not merely within tolerance —
+they are exactly indistinguishable, and additionally identical to the UNGATED
+arm (plastic fit 0.819 in all arms). Gate placement within the converged
+phase leaves zero detectable trace on the final substrate. Mechanism is the
+same attractor convergence as D2: bearer endpoint (c*signs fixed point)
+pulls the agent cloud to the same configuration regardless of path, so use-
+drift drives P to the same attractor node set. Ordered spectral gating is
+therefore NOT a substrate-side memory channel in this harness; together with
+D2/D2b (bearer-path history) the substrate channel now fails for both tested
+history-injection routes. Remaining body-side candidate: D3 permanentized
+fatigue (acts on engine dynamics, not on bearer-path or gate order).

@@ -1,0 +1,22 @@
+body 9401 plastic none               acc 1.000 fit 0.819 nodes 19
+body 9401 plastic early400_late1000  acc 1.000 fit 0.819 nodes 19
+body 9401 plastic early1000_late400  acc 1.000 fit 0.819 nodes 19
+body 9401 frozen  early400_late1000  acc 1.000 fit 0.843 nodes 19
+body 9401 frozen  early1000_late400  acc 1.000 fit 0.843 nodes 19
+body 9401: Δfit plastic 0.0000 disp 0.0000 | frozen Δfit 0.0000
+body 9402 plastic none               acc 1.000 fit 0.819 nodes 19
+body 9402 plastic early400_late1000  acc 1.000 fit 0.819 nodes 19
+body 9402 plastic early1000_late400  acc 1.000 fit 0.819 nodes 19
+body 9402 frozen  early400_late1000  acc 1.000 fit 0.842 nodes 19
+body 9402 frozen  early1000_late400  acc 1.000 fit 0.842 nodes 19
+body 9402: Δfit plastic 0.0000 disp 0.0000 | frozen Δfit 0.0000
+body 9403 plastic none               acc 1.000 fit 0.819 nodes 19
+body 9403 plastic early400_late1000  acc 1.000 fit 0.819 nodes 19
+body 9403 plastic early1000_late400  acc 1.000 fit 0.819 nodes 19
+body 9403 frozen  early400_late1000  acc 1.000 fit 0.843 nodes 19
+body 9403 frozen  early1000_late400  acc 1.000 fit 0.843 nodes 19
+body 9403: Δfit plastic 0.0000 disp 0.0000 | frozen Δfit 0.0000
+P1 ORDER-ON-PLASTIC: 0/3 bodies (Δfit>=0.02; need >=2/3)
+P3 FROZEN CONTROL: 3/3 bodies (Δfit<=0.01; need 3/3)
+D4_ORDERED_GATING NULL-convergence
+D4_EXIT 0
