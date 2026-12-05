@@ -1,0 +1,7 @@
+== D9 carrier-certify (LAM 0.35, lesion 35% [400,1900)) == edges 45 LAM 0.35 STEPS 6000
+body 9401: liv 0.0770 dW 0.1267 ctrl 0.0053 rew 0.1814 | hamAB 0.0000 hamAC 0.0000 hamAD 0.0000 | lap fit AA 0.8524 AB 0.8524 AC 0.8524 AW 0.8513 | diag AA 0.7844 AB 0.7847 | P1 True G2a False G2b False S1 False
+body 9402: liv 0.0768 dW 0.1269 ctrl 0.0047 rew 0.1824 | hamAB 0.0000 hamAC 0.0000 hamAD 0.0000 | lap fit AA 0.8524 AB 0.8524 AC 0.8524 AW 0.8513 | diag AA 0.7845 AB 0.7847 | P1 True G2a False G2b False S1 False
+body 9403: liv 0.0768 dW 0.1271 ctrl 0.0048 rew 0.1823 | hamAB 0.0000 hamAC 0.0000 hamAD 0.0000 | lap fit AA 0.8524 AB 0.8524 AC 0.8524 AW 0.8513 | diag AA 0.7844 AB 0.7847 | P1 True G2a False G2b False S1 False
+G0 True P1 3/3 G2a 0/3 G2b 0/3 S1 0/3 -> D9_NULL (bearer-inertness robust to full-matrix interface)
+WROTE C:\Users\akbon\OneDrive\Documents\GitHub\FourD\tegmark_bridge\outputs\d9_history_certify.json
+D9_EXIT 0

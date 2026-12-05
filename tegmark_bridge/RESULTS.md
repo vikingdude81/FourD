@@ -2056,3 +2056,49 @@ Replication: x99 relaunched (torch-cpu venv rebuilt at ~/research/torchvenv
 after the D7-era venv was cleaned; matplotlib added to the import chain);
 criterion identical verdicts, per-cell agreement +/-0.02. Log:
 `outputs/d8_x99_log.txt` (pending at write time).
+
+### 5.57 D9: certified carrier at the full-Laplacian interface - bearer null is interface-robust (2026-12-05)
+
+Pre-registration `5964091` (`d9_history_certify.py`). Exactly two deltas
+from D8, both implied by the §5.56 synchronizer mechanism: lesion
+strengthened to 35% eff-flip on [400,1900), and coupling gain lowered
+LAM 0.5 -> 0.35. Gates, probes, S1 control and verdict table identical to
+D8. Pre-committed closure clause: if P1 fails again, the full-coupling
+interface route closes with two near-misses and no tuning retries.
+
+P1 CARRIER CERTIFIED 3/3: dW(A,B) = 0.1267/0.1269/0.1271 (2.5x the 0.05
+absolute gate) with dW_ctrl = 0.0047-0.0053, i.e. separation-to-noise
+ratio 24-27x — the strongest carrier signal ever measured in the D
+series (D7's best ratio was ~2.9x). G0 PASS (liv 0.0768-0.0770). S1
+rewiring control live (dW_rew 0.1814-0.1824).
+
+Bearer gates SCORED (not descriptive — carrier certified):
+ham(c_A,c_B) = ham(c_A,c_C) = ham(c_A,c_D) = 0.0000 on all three bodies;
+all full-interface cross-fits identical at 0.8524 (including fit(c_A;W_B)
+and fit(c_A;W_C)); fit(c_A;W'_B) = 0.8513 (g_rew 0.0011 << 0.02);
+diagonal-form diagnostic reproduces D7 (0.7844-0.7845 / 0.7847).
+
+Verdict: **D9_NULL (bearer-inertness robust to full-matrix interface).**
+With the carrier certified at 25x noise margin at the full-matrix
+interface, the enacted bearer record remains identical across history,
+seed, and loop-on/off. Strength contrast with §5.54: D7's null rested on
+a degree readout with ratio ~2.5-2.9x; D9's null holds with full L(W)
+coupling and a 25x margin. This is the strongest realization to date of
+the packet-review closing claim: something can be changed by its
+history, retain it, and act through it, without those particular changes
+being necessary to its identity.
+
+Scope conditions on this null: (1) the competence measure is still
+fit-to-body-signs, and the bearer rule converges c->s by design (§5.55
+#4) — D9 does NOT close a TASK-based relational-identity demonstration;
+(2) the packet-review "decisive experiment" (a task whose solution
+depends on the particular connections) is not yet built — it requires a
+bearer measure not reducible to sign recovery; named as candidate only,
+not pre-registered; (3) x99 replication pending (logs
+`outputs/d8_x99_log.txt`, `outputs/d9_x99_log.txt`; x99 torchvenv needed
+matplotlib + scipy added to the import chain).
+
+Interface-line closure per pre-registered clause: the full-coupling
+interface route is CLOSED (D8 near-miss + D9 certified null). Any further
+relational-identity attempt requires a NEW intervention class —
+task-based competence — not further interface tuning.
