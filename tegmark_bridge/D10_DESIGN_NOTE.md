@@ -212,3 +212,56 @@ P2 degree-preserving rewiring collapses competence (rewire_survive false)
    -> connectivity, not degree statistics, is the bearer's world.
 P3 policies trained on different bodies differ measurably
    (policy_rel_dist mean > 0.2) -- unlike D9's all-zero bearer deltas.
+
+
+PRE-REGISTRATION — D10b (locked 2026-12-05, before scored run)
+Fork of D10 with exactly three registered deltas (module
+d10b_relational_task.py), each mandated by the §5.59 retrospective
+oracle diagnosis. Smoke calibration at reduced scales (D10B_DEV<=1200,
+D10B_EPISODES<=120, D10B_EVAL_EP<=5) NEVER scored.
+
+Scored defaults (locked): DEV=2000, EP=100, EPISODES=300, EVAL_EP=10,
+seeds [9801..9810] (fixed candidate list, no post-hoc seed changes).
+Geometry/development/lesion/task identical to D10 pre-reg (N=24,
+W0_P=0.15, ETA=1/max-wdeg(W0), x_{t+1}=0.80*(x_t-ETA*L(W_t)x_t)+e_a
+clip +/-5, BETA_H=2e-4, DECAY_W=5e-4, W<=4, critical-period ring
+lesion U[0.3,3.0] at t=0.4*DEV, goal-support cull <2 @0.01).
+
+B1 PRE-TASK ORACLE GATE (decisive instrument): before any bearer
+training, enumerate all 23 permitted stationary injection actions on
+each developed substrate by deterministic replay (identical instrument
+to §5.59 retro; analytic form J_W(a)=e_r^T(I-A)^{-1}e_a verified equal).
+Pair enters R1 iff (i) argmax action FLIPPED between bodies and
+(ii) oracle_adv = [J_A(argmaxA)+J_B(argmaxB)-J_A(argmaxB)-J_B(argmaxA)]/2
+>= GATE_ADV = 0.08. Requires n_gated >= 3 else verdict
+D10B_INSUFFICIENT_GATED_PAIRS (honest recording, no seed shopping).
+
+B2 LEARNERS: bias-only softmax REINFORCE as D10 (lr=0.2), plus
+epsilon-greedy behaviour mixture eps=0.25 during training (escape of
+§5.59 shared-action lock-in); THREE learners per body (learner seeds
+seed+41..43 / seed+51..53) + one same-substrate independent control
+learner on A (seed+61). Evaluation frozen greedy argmax(b), averaged
+over the 3 learners per body.
+
+B3 REWIRE: delta=min(w1,w2) two-swap (weighted degrees preserved
+exactly, assert in code). Rewire ratio MATCHED: mean(body-A learner
+score on rewired A) / mean(same body-A learner scores on own A).
+REWIRED_SURVIVE threshold 0.80 (ratio >= 0.80 -> degree-mediated).
+
+DECISIVE R1 (gated pairs only): mean(own) - mean(crossed) >=
+R1_MARGIN = 0.08 AND every gated pair strictly own > crossed.
+Support: own_beats_untr (own > untrained + 0.02); policy-distance
+control pol_control_pass: policy_dist_cross (mean rel-dist over the 9
+A-vs-B learner pairs) > policy_dist_same (3 same-body A pairs) per
+gated pair; realization efficiency eff = margin/oracle_adv reported.
+Carrier/Z1/Z1b/Z2 gates as D10 (task-obligate foreclosures on gated
+set). Verdict ladder: CARRIER_FAIL / TASK_NOT_OBLIGATE /
+INSUFFICIENT_GATED_PAIRS / NULL_RELATIONAL / REL_POSITIVE_DEGREE_
+MEDIATED (if rewire survives) / RELATIONAL_POSITIVE.
+
+Predictions: P1 (relational identity): gated pairs show certified
+own>crossed and mean margin >= 0.08. P2 (attribution): matched rewire
+ratio < 0.80 (competence is configuration-specific, not degree).
+P3 (policy control): cross-body policy separation > same-substrate
+learning-noise control. Artifacts: all W0/WA/WB and learner biases
+archived (npz) per C3.
