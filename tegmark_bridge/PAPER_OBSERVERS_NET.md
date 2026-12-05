@@ -146,6 +146,29 @@ scope conditions.
   STEERED engines; generalization UNCONFIRMED, and the missing-
   ingredient hypothesis itself is now NOT CONFIRMED — what FourD
   additionally uses remains unidentified.
+- D6 round (§§5.50–5.53, pre-reg 22b90f1) re-opens the audit-flagged
+  routes with corrected apparatus and splits the question:
+  - D4b (§5.50): gating the bearer drive is vacuous at ANY window —
+    the enacted bearer re-converges eff≡+1 in <20 steps. Gating the
+    SUBSTRATE DRIFT field (measurably live, ||ΔV||≈0.27–0.31) still
+    gives Δfit 0.0000, disp 0.0000: order does not individuate.
+  - D6c (§5.51): developing substrate ON the fatigue-bearing engine
+    (D2's apparatus bug fixed): disp 0.0097–0.0098 — fatigue memory
+    does not rescue substrate individuation.
+  - D6b (§5.52): perturbation-response readout (novel body,
+    fixed-record plastic probes): response differences 0.012–0.013
+    pass the seed-noise floor ~10× but fail the 0.05 resolution gate —
+    developmental degeneracy stands at this apparatus.
+  - D6a (§5.53) POSITIVE, first substrate-side retention: with
+    geometry fixed, permanent Hebbian EDGE-weight co-activation gives
+    dW(history) 0.0795–0.0830 vs seed-noise control 0.0199–0.0239
+    (3.3–4.0× > 2× gate), 3/3 bodies, byte-identical x99 replication.
+    History CAN live in connectivity while geometry individuation
+    fails. But E2: the record is functionally inert to the bearer
+    (fit gap 0.0013–0.0018; W-weighting degrades fit 0.858→0.778).
+    Substrate stores; bearer remains unchanged — the L5 wall signature
+    extends to the edge-weight carrier. OPEN next: bearer constituted
+    by co-evolving W_t (steering, not post-hoc readout).
 
 ## §6 What died (nulls table)
 Market dynasties (fixed- and rotated-grid), closed-form glory (E1),
@@ -194,5 +217,8 @@ lane; JSONs under outputs/. Fixed seeds listed per script.
 | body-specific record ~18x | §5.33-5.35 | 3 bodies, counterfactual-probe learning |
 | record = gauge class (payoff-relative) | §5.35, 5.41 | ANY substrate with magnitude payoff; chiral substrate does not rescue |
 | literal body knowledge learnable under orientation-defined payoff | §5.42 | chiral substrate, γ-clamped fitness, one seed/body |
+| history durably stored in substrate EDGE weights while geometry individuation fails | §5.53 | fixed geometry, permanent Hebbian accumulation, 3 bodies, seed-noise control; x99 byte-identical |
+| edge-record inert to bearer competence under strength-weighted readout | §5.53 E2 | one readout form (κ=2 pref scaling) |
+| corrected-apparatus substrate routes (fatigue-bearing engine, live drift-gating, perturbation-response) all NULL | §5.50-5.52 | regime with bearer attractor |
 | enacted developmental identity: self-grown + consolidated bearer record | §5.45 | E12-style harness, θ=7, 3 bodies; permanence not acquisition |
-| substrate-side developmental identity NEGATIVE via 4 injection routes | §5.46–5.48 | regime WITH a bearer attractor; attractor convergence washes path out |
+| substrate-side developmental identity NEGATIVE via 4 injection routes | §5.46–5.48, §§5.50–5.52 | regime WITH a bearer attractor; attractor convergence washes path out (route re-tests with corrected apparatus still null; edge-weight carrier STORES history — see §5.53 row — but stays bearer-inert) |

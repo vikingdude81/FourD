@@ -1,0 +1,41 @@
+== D4b pre-convergence gating ==
+body 9401 plast none               acc 1.000 fit 0.819 liveΔ 0.000
+body 9401 plast early400_late1000  acc 1.000 fit 0.819 liveΔ 0.268
+body 9401 plast early1000_late400  acc 1.000 fit 0.819 liveΔ 0.311
+body 9401 frozen early400_late1000  acc 1.000 fit 0.843
+body 9401 frozen early1000_late400  acc 1.000 fit 0.843
+body 9401: LIV True Δfit 0.0000 disp 0.0000 frzΔ 0.0000
+body 9402 plast none               acc 1.000 fit 0.819 liveΔ 0.000
+body 9402 plast early400_late1000  acc 1.000 fit 0.819 liveΔ 0.269
+body 9402 plast early1000_late400  acc 1.000 fit 0.819 liveΔ 0.312
+body 9402 frozen early400_late1000  acc 1.000 fit 0.842
+body 9402 frozen early1000_late400  acc 1.000 fit 0.842
+body 9402: LIV True Δfit 0.0000 disp 0.0000 frzΔ 0.0000
+body 9403 plast none               acc 1.000 fit 0.819 liveΔ 0.000
+body 9403 plast early400_late1000  acc 1.000 fit 0.819 liveΔ 0.269
+body 9403 plast early1000_late400  acc 1.000 fit 0.819 liveΔ 0.312
+body 9403 frozen early400_late1000  acc 1.000 fit 0.843
+body 9403 frozen early1000_late400  acc 1.000 fit 0.843
+body 9403: LIV True Δfit 0.0000 disp 0.0000 frzΔ 0.0000
+P1 0/3 (Δfit>=0.02)  P3 3/3 (frzΔfit<=0.01)  -> D4b_ORDERED_GATING NULL-convergence
+
+== D6c developing substrate, fatigue preserved ==
+body 9401: disp 0.0097 accA 1.000 accB 1.000 fitA 0.843 fitB 0.813 nodes 19/19 recAgree 1.000
+body 9402: disp 0.0097 accA 1.000 accB 1.000 fitA 0.843 fitB 0.813 nodes 19/19 recAgree 1.000
+body 9403: disp 0.0098 accA 1.000 accB 1.000 fitA 0.843 fitB 0.813 nodes 19/19 recAgree 1.000
+P1 0/3 (disp>0.05 & accs>0.95) -> D6c_SUBSTRATE_MEMORY NULL-convergence
+
+== D6b perturbation-response (developmental degeneracy) ==
+body 9401: r0 0.0097 resp 0.0133 ctrl 0.0009 degenerate | adaptive resp 0.0154
+body 9402: r0 0.0097 resp 0.0124 ctrl 0.0011 degenerate | adaptive resp 0.0139
+body 9403: r0 0.0098 resp 0.0121 ctrl 0.0012 degenerate | adaptive resp 0.0167
+R1 0/3 -> D6b_DEGENERACY_STANDS (history not readable from perturbation response)
+
+== D6a edge-weight history ==
+edge graph: 45 undirected edges over 19 nodes
+body 9401: dW 0.0795 ctrl 0.0239 -> E1 PASS | fit ownW 0.778 crossW 0.780 plain 0.858 E2gap 0.0013 FAIL
+body 9402: dW 0.0830 ctrl 0.0224 -> E1 PASS | fit ownW 0.778 crossW 0.780 plain 0.858 E2gap 0.0018 FAIL
+body 9403: dW 0.0804 ctrl 0.0199 -> E1 PASS | fit ownW 0.778 crossW 0.780 plain 0.858 E2gap 0.0017 FAIL
+E1 3/3 -> D6a_EDGE_MEMORY POSITIVE | E2 0/3
+
+ALL_EXIT

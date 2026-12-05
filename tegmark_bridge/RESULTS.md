@@ -1828,3 +1828,81 @@ No further competitive-engine variants will be run.
 
 Artifacts: outputs/d5_log.txt (local, D5_EXIT 0), outputs/
 d5_x99_log.txt (X99 lane, bit-identical), outputs/d5_fatigue_channel.json.
+
+### 5.50-5.53 D6 round: the four audit-open substrate routes (2026-12-05)
+
+Pre-registration 22b90f1 (d6_round.py, committed before scoring; smoke
+amendments disclosed in header: eff-gating proven vacuous pre-run, and
+arm-name KeyError fix with no scores lost). Harness as D-series: 600-cell
+P0 19-node, bearer rule BETA=0.9 THETA=7 EPS=0.15, bodies 9401-9403,
+SEED 9201. Local (5090) + x99 (A2): logs byte-identical (outputs/
+d6_log.txt, outputs/d6_x99_log.txt; different GPU architectures, the
+pipelines are float64-numpy-dominated so replication is exact anyway).
+
+5.50 D4b -- DRIFT-FIELD GATING: ORDER OF GATING WINDOWS, LIVE INTERVENTION
+(NULL-convergence; and a mechanistic strengthening of the §5.47 amendment)
+Pre-run smoke finding: gating the bearer DRIVE (D4's H=(Lc+I)^-1 on eff)
+is vacuous at ANY window, not just post-convergence windows -- the D1
+bearer rule re-converges eff=+1 in <20 steps (BETA=0.9/THETA=7: a
+persistently-misaligned agent's e crosses -THETA at ~step 5; smoke at
+t=50 showed eff already identically +1 and gate diff exactly 0). So D4b
+gates the SUBSTRATE DRIFT field: per-node drift V_j = centroid_j - P_j
+propagated through (Ln+I)^-1, Ln = Laplacian of the 4-NN chord graph of
+current node positions; windows A [600,1000)+[2400,3400) vs B
+[600,1600)+[3000,3400), identical 1400-step budget, order swapped.
+Liveliness instrumented INSIDE the run: mean ||Vg-V||_F = 0.268 (A) /
+0.311 (B) across bodies -- a genuinely active intervention (D4's was
+silently ~0). Result: plastic |fitA-fitB| = 0.0000 for 3/3 bodies (fits
+0.819 all arms), terminal disp(A,B) = 0.0000, frozen control 0.0000.
+P1 0/3, P3 3/3 -> D4b_ORDERED_GATING NULL-convergence. With a live gate,
+gate ORDER still does not individuate: plastic drift dynamics re-converge
+to the occupied-centroid attractor regardless of when spectral gating is
+applied. Route (ii) closed with verified intervention.
+
+5.51 D6c -- DEVELOPING SUBSTRATE ON THE FATIGUE-BEARING ENGINE (NULL)
+D2 verbatim except eng.fatigue preserved (resized only on node-count
+change) -- closes the audit gap that D2/D2b developed substrates on a
+fatigue-MEMORYLESS engine. Frozen SIGMA=1500, history A clean / B
+bearer-lesion [500,1500) 20%. disp(P_A,P_B) = 0.0097/0.0097/0.0098 (gate
+0.05), both acc 1.000, record agreement 1.000, nodes 19/19 both. ->
+D6c_SUBSTRATE_MEMORY NULL-convergence. Native per-agent x per-subject
+fatigue memory does NOT rescue substrate-side individuation. Route (i)
+closed with the audit's corrected apparatus.
+
+5.52 D6b -- DEVELOPMENTAL DEGENERACY PROBE (degeneracy STANDS)
+Readout-by-response on the D6c finals: novel body s2=body_signs(9501),
+fixed-record plastic perturbation (no bearer adaptation, ETA=0.01, 2000
+steps, seed 9203; control second A-branch run seed 9204). Response disp
+0.0133/0.0124/0.0121 vs noise floor 0.0009/0.0011/0.0012 and baseline
+r0 0.0097-0.0098: response differences exceed the floor ~10x but fail
+the 0.05 resolution gate; bearer-adaptive variant 0.0154/0.0139/0.0167
+same story. R1 0/3 -> D6b_DEGENERACY_STANDS. Near-identical terminal
+geometries are also near-identical in perturbation response: no
+degeneracy to resolve at this apparatus. Route (iv) closed as tested.
+
+5.53 D6a -- HISTORY WRITTEN INTO EDGE WEIGHTS (POSITIVE: first
+substrate-side history retention; but functionally inert)
+Geometry FIXED P0 by construction; memory on the 4-NN chord graph over
+the 19 nodes (45 undirected edges); permanent Hebbian co-activation W[i,
+j] += co_i*co_j/N^2, NO decay; history A clean / B lesion [500,1500) 20%.
+E1 EDGE-MEMORY: normalized dW(A,B) = 0.0795/0.0830/0.0804 vs same-
+history seed-noise control dW = 0.0239/0.0224/0.0199 -> separation ratio
+3.3-4.0x > 2x gate, accs 1.000 -> E1 PASS 3/3, D6a_EDGE_MEMORY
+POSITIVE. Developmental history IS durably written into substrate
+connectivity even when terminal geometry individuation fails (§5.46,
+D6c): the injection route D2-D5 never touched works.
+E2 FUNCTIONAL READOUT (bearer relevance): strength-weighted prefs
+Pw = P0*(1+2*rowL1(W)) -> |fit(c_A,W_A) - fit(c_A,W_B)| = 0.0013/
+0.0018/0.0017 (gate 0.02) -> E2 FAIL 0/3; weighting by W also DEGRADES
+own fit (0.778 vs 0.858 plain). The edge record exists but does not
+feed back into bearer competence under this readout form.
+Combined reading: connectivity can STORE history independently of
+geometry (a substrate-side record), while the bearer remains the
+unchanged party -- "the bearer is not the thing changed" extends to the
+edge-weight carrier. Whether a bearer could be CONSTITUTED by W_t
+(co-evolving W steering subsequent development, not post-hoc readout)
+is the natural next pre-registration, not yet run.
+Caveats (pre-registered scope): E2 readout is one chosen form
+(preference-strength scaling); E1's W is an occupancy-statistics record,
+not an attractor-shape record; permanent-accumulation regime (no decay)
+was the chosen damage analogue.
