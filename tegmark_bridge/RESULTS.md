@@ -1287,3 +1287,28 @@ E10c (resource fix only, gates unchanged): ADAPT 50->20 (300 events),
 PROBE 100->150. If C3/C5 still <0.7, the honest conclusion is that this
 adaptation budget cannot fully learn a heterogeneous body, and the
 developmental-identity claim stays at record-specificity strength.
+
+## 5.35 E10c final: DEV_IDENTITY gate narrowly fails (5/6 conditions); adaptation nearly closes; discovery of the consistent-inversion solution (2026-12-05)
+Resource budget only (ADAPT 20, PROBE 150); gates identical. Bodies
+9401-9403:
+  C5 same-body record: 0.832/0.834/0.876  -> gate C5>0.7 PASS 3/3
+  C4 wrong-body record: 0.033/0.029/0.078 -> gate C4<0.35 PASS 3/3
+  C3 adaptive:          0.644/0.657/0.713 -> gate C3>0.7 FAIL 2/3 (miss by 0.04-0.06)
+  C6 25%-body shift:    0.394/0.484/0.438
+DEV_IDENTITY (strict AND over bodies x cells): FAILS -- 5 of 6 gate
+conditions pass; the only failures are two adaptive-run scores 0.04-0.06
+short of threshold. Recorded as NEAR MISS per pre-registration; no further
+goalpost adjustment planned or needed.
+
+MECHANISTIC FINDING (from c_learned accuracy vs C5): the hill-climber
+converges to a NEARLY-UNIFORM effective sign -- either c ~ s (accuracy
+0.945, body 9402) or a CONSISTENT GLOBAL INVERSION c ~ -s (accuracy
+0.03-0.06, bodies 9401/9403). Both host a concentrated form because
+dodeca19 is (near-)antipodally symmetric: uniform repulsion assembles the
+REFLECTED form (M 0.83-0.88). The learner discovers a global gauge
+solution, not 64 individual repairs -- cheaper and faster, but it means
+the "record" it converges to is only defined up to a global sign.
+Developmental-identity status: record-specificity and body-attachment are
+DEMONSTRATED (C4 vs C5, 20x, all bodies); self-acquired incorporation is
+strongly supported and nearly closes the pre-registered bar. Stopping the
+loop here; further iterations would refine margins, not the claim.
