@@ -41,7 +41,7 @@ from universality_test import UniversalEngine
 from d1_autopsy import make_engine
 
 DEV = "cuda:0" if torch.cuda.is_available() else "cpu"
-N, STEPS, FIRST, ADAPT, PROBE = 128, 6000, 1000, 50, 100
+N, STEPS, FIRST, ADAPT, PROBE = 128, 6000, 1000, 20, 150  # E10c: resource budget only (ADAPT 50->20, PROBE 100->150); gates unchanged
 
 # --- engine subclass with per-agent drive signs, built by source surgery so
 #     the equations stay IDENTICAL to the shipped engine (fidelity rule). ---
@@ -145,7 +145,7 @@ print("CALIB:", json.dumps(cal))
 ok = all(v["C2_open_naive"] > 0.7 and v["C1_repel_naive"] < 0.30 for v in cal.values())
 if not ok:
     print("CALIBRATION FAIL: naive open/repeller contrast not achieved -> logged null")
-    json.dump({"calib": cal}, open(os.path.join(ROOT, "tegmark_bridge", "outputs", "e10b_body_signs.json"), "w"), indent=1)
+    json.dump({"calib": cal}, open(os.path.join(ROOT, "tegmark_bridge", "outputs", "e10c_body_signs.json"), "w"), indent=1)
     sys.exit(2)
 
 res = {}
@@ -172,4 +172,4 @@ for bs in BODY_SEEDS:
 dv = all(res[bs]["C5"] > 0.7 and res[bs]["C4"] < 0.35 and res[bs]["C3"] > 0.7 for bs in BODY_SEEDS)
 print("DEV_IDENTITY:", "POSITIVE" if dv else "not met")
 json.dump({"calib": cal, "cells": res, "dev_identity": dv},
-          open(os.path.join(ROOT, "tegmark_bridge", "outputs", "e10b_body_signs.json"), "w"), indent=1)
+          open(os.path.join(ROOT, "tegmark_bridge", "outputs", "e10c_body_signs.json"), "w"), indent=1)
