@@ -2178,3 +2178,59 @@ this task-route configuration is likewise recorded null. Any
 continuation (lesion-certified action-level body dependence,
 multi-learner averaging, non-stationary policy class) requires a NEW
 pre-registration (D10b candidate — not pre-registered).
+
+## 5.59 D10 retrospective oracle: why the null decomposes (2026-12-05, diagnostic not a rescore)
+
+External review (ChatGPT share, archived in vault; token redacted)
+flagged four instrument issues; all verified against committed code:
+(A) the D10 rewire moves whole edge weights (w1 onto one new pair, w2
+onto the other), so weighted degrees of two nodes shift by w2-w1 when
+w1 != w2 — the docstring's exact-preservation claim is wrong; the
+delta=min(w1,w2) swap (as in D9) is the fix. (B) rew_ratio divided a
+single bearer's rewired score by both bearers' own-mean; recomputed
+matched (own_rewired / own[0] per pair): 0.0709 / 0.9979 / 0.9234 /
+0.9034, mean 0.7239 — the aggregate 0.894 'rewiring survives'
+conclusion is not secure. (C) informed oracle is a 3-step-lookahead
+non-stationary solver, not the learner's stationary action class.
+(D) policy_rel_dist lacked a same-substrate learning-noise control.
+
+Zero-training retrospective on archived substrates/policies
+(d10_oracle_retro.json): exhaustive enumeration of all 23 permitted
+stationary injection actions on each archived WA/WB, plus the linear
+closed form J_W(a) = e_r^T (I - A)^-1 e_a, A = 0.8(I - eta L(W)).
+Analytic and enumerated rankings agree exactly (min corr 1.0 on all
+pairs). Pair-by-pair decomposition of the aggregate null:
+- 9801: NO action flip (argmax 23 on both bodies), G_oracle = 0.0,
+  oracle_adv = 0.0 — the lesion reconfigured connectivity without
+  changing task optimality; the task admits a shared-action escape;
+  observed -0.024 own-minus-crossed is pure learner noise (piB regret
+  0.0546).
+- 9802: flip (2 vs 11), G_oracle = 0.106, oracle_adv = 0.2396;
+  learners near-oracle (regrets 0.034 / 0.053); realized 0.4294 vs
+  0.2044 — clean relational positive, matching the oracle prediction.
+- 9804: flip (10 vs 4) but G_oracle = 0.0138, oracle_adv = 0.0361 —
+  both learners played their per-body oracle action with ZERO regret
+  and still could not exceed the margin: task-side weak necessity,
+  not learner failure.
+- 9805: flip (5 vs 7), oracle_adv = 0.1053 (> 0.08 margin) but
+  piB locked onto the shared action 5 (regret 0.0323) — learner-side
+  exploration failure; the exact tie was lock-in, not absence of
+  signal.
+Reviewer's policy-distance control PASSES: cross-body policy distance
+0.52 / 0.48 / 0.57 / 0.20 vs same-body independent-learner control
+0.21 / 0.18 / 0.20 / 0.13 — substrate-induced policy separation
+exceeds ordinary learning variability on all 4 pairs; P3 stands with
+the control in place.
+
+Net reading: D10_NULL_RELATIONAL stands unmodified, but the aggregate
+null decomposes into 1 structural-escape pair + 1 weak-necessity pair
++ 1 learner lock-in pair + 1 clean positive pair. The task-necessity
+oracle (analytic or enumerated) is adopted as the graph-native
+calibration analogue of Constitutive GPT's information-bound
+calibration: any D10b must PRE-TASK gate each pair on certified
+argmax flip and oracle_adv >= pre-registered margin, use multiple
+learners per body with exploration adequate to escape shared-action
+lock-in, and use the delta-min degree-preserving rewire with matched
+ratios. L5 audit-path query from the reviewer resolved: corrected
+receipts live at harmonic-field-consciousness root AUDIT_NOV2026.md
+and paper/l5_*.md (not probes/results/).
