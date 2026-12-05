@@ -340,7 +340,7 @@ for bs in BODY_SEEDS:
         fit2 = probe_pair(unit(P2), c2, s, PROBE_SEED)[2]
         r[f"frz_{name}"] = {"acc": acc2, "fit": fit2, "nodes": len(P2)}
         print(f"body {bs} frozen {name:18s} acc {acc2:.3f} fit {fit2:.3f}", flush=True)
-    r["frz_d_fit"] = abs(r["frz_early400_late1000"]["fit"] - r["frz_early1400_late400"]["fit"])
+    r["frz_d_fit"] = abs(r["frz_early400_late1000"]["fit"] - r["frz_early1000_late400"]["fit"])
     res["d4b"][bs] = r
     print(f"body {bs}: LIV {liv_ok} Δfit {d_ord:.4f} disp {d_disp:.4f} frzΔ {r['frz_d_fit']:.4f}", flush=True)
 liv_all = all(res["d4b"][b]["liv_ok"] for b in BODY_SEEDS)
