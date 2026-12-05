@@ -152,3 +152,30 @@ Net position: identity-carrier claim now runs record-modulo-gauge
 orientation-defined payoff, E12). The Law of Absence remains scoped
 and its missing-ingredient question (history-bearing per-pair rival
 removal) open.
+
+---
+
+## Addendum 2026-12-05b — D0/D1 complete (RESULTS §5.44-§5.45)
+
+D0 (re-analysis, zero sims): old lesion/path suites support path-dependent
+STATE differentiation (F=1795/1796 incl. lesion response) but their
+"recovery" signal is fatigue elasticity at lesion offset (t=2998-3000,
+9/10). No instrument in those suites could detect constitutive change;
+prior persistent-deficit wording reclassified.
+
+D1 (enacted developmental identity): POSITIVE 3/3 bodies. The bearer
+record is now self-grown (proprioception + eligibility trace +
+consolidation threshold; no external learner/probes/hidden-body access)
+with literal body knowledge (acc 1.00/0.98/1.00 under 15% noise),
+specificity (wrong-body 0.0, gauge-mirror 0.0), and permanence (frozen
+record holds 2000 steps). D1a logged as parameter spec bug (threshold
+beyond trace saturation). G4 ablation: threshold load-bearing for
+permanence, not acquisition (33,198 vs 293 post-convergence flips).
+
+Revised net position: the developmental gap between the two bearer
+formalisms (audit §5.43) is closed on the RECORD channel. Open now:
+(1) D2 developing substrate — does hostability depend on substrate
+history; (2) D2-T transplant battery T1-T5 — does identity reside in
+bearer, substrate, or the relationship; (3) D4 ordered spectral gating
+on the adaptive substrate; (4) D3 permanentized fatigue as the §5.39
+missing-ingredient candidate for competitive engines.
