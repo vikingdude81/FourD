@@ -1721,3 +1721,56 @@ not a memory. Substrate-side individuation, if achievable at all, requires
 dynamics without such a bearer-determined attractor — e.g. the competitive
 engines of §5.39, whose missing ingredient now has a negative constraint:
 permanent body damage is NOT sufficient when a bearer attractor exists.
+
+## 5.49 D5 missing-ingredient test: per-agent permanent fatigue does NOT transfer the Law (MECHANISM_NOT_CONFIRMED; competitive line CLOSED)
+
+Pre-registration bba1d6c (protocol + gates before scoring). §5.39 named
+"per-agent x per-subject fatigue memory with first-arrival steering
+(history-bearing rival removal)" as the candidate missing ingredient
+explaining why foreign competitive engines are gap-blind. D5 adds that
+channel to the variant-D density-discount engine, code verbatim except
+the fatigue-state arm, identical apparatus (600-cell full vs del1_s3
+d3=103, 24-cone grid, N=128, STEPS=3000, FIRST=500, DT/GAMMA/SIG as
+5.39, seeds 9201-9203) and IDENTICAL gates (LAW_COPIED iff
+M(full)<0.30 and M(del1_s3)>0.70; NOPREF>0.7 delimits).
+
+Arms (beta in {2,10,50} unless noted), full-M / del1-M / dM:
+  global_ema (b10, variant-D reproduction): 0.014/0.015/+0.001
+  global_perm (permanence alone, collective): 0.025/0.027/+0.002,
+    0.024/0.029/+0.005, 0.021/0.026/+0.005
+  agent_trans (per-agent, no history): 0.079/0.078/-0.001 x3 beta
+  agent_perm (the named candidate): 0.088/0.092/+0.004,
+    0.082/0.083/+0.002, 0.085/0.085/-0.000
+NOPREF M=0.085 at every arm (delimitation clean). All 10 arms
+LAW_NOT_COPIED.
+
+P1 controls (global_ema, agent_trans not-copied) PASS; P2 permanence-
+alone not-copied PASS; P3 agent_perm COPIED at >=1 beta FAIL ->
+VERDICT_D5: MECHANISM_NOT_CONFIRMED. agent_perm does raise M(full) to
+noise-floor level (0.085-0.088 vs 0.014 for the shared-rho arms) —
+per-agent history does change the dynamics qualitatively (agents no
+longer anti-concentrate) — but produces no gap cascade: dM at most
++0.004, two orders of magnitude below what would be needed to reach
+the 0.70 del1 gate.
+
+CROSS-MACHINE REPLICATION: run executed independently on X99 Linux
+(alex-bone-X99, numpy 2.5.5, venv py3.12) — bit-identical M to three
+decimals in every cell, identical verdicts (outputs/d5_x99_log.txt).
+D5 is pure-numpy deterministic (RandomState) so the replication is a
+true portability check, not a resample.
+
+Scope consequence (pre-registered goalpost discipline, commit
+bba1d6c: LAST competitive-engine experiment either way): the missing-
+ingredient hypothesis is logged NOT CONFIRMED. The named channel is
+not sufficient — a two-step history channel inside a static-nearest-
+vertex competitive engine does not reproduce FourD's del1 cascade.
+What FourD additionally uses remains unidentified (candidates that
+remain: co-evolving preference geometry / substrate development under
+fatigue, per-agent fatigue coupling to basin structure, first-arrival
+steering with actual basin reassignment). The Law's confirmed domain
+stays FOURD-CLASS FATIGUE-STEERED engines; generalization to
+competitive selection in general remains UNCONFIRMED, not refuted.
+No further competitive-engine variants will be run.
+
+Artifacts: outputs/d5_log.txt (local, D5_EXIT 0), outputs/
+d5_x99_log.txt (X99 lane, bit-identical), outputs/d5_fatigue_channel.json.

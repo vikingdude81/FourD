@@ -1,0 +1,25 @@
+global_ema_b10: full M=0.014 del1 M=0.015 dM=+0.001 nopref M=0.085
+global_perm_b2: full M=0.025 del1 M=0.027 dM=+0.002 nopref M=0.085
+global_perm_b10: full M=0.024 del1 M=0.029 dM=+0.005 nopref M=0.085
+global_perm_b50: full M=0.021 del1 M=0.026 dM=+0.005 nopref M=0.085
+agent_trans_b2: full M=0.079 del1 M=0.078 dM=-0.001 nopref M=0.085
+agent_trans_b10: full M=0.079 del1 M=0.078 dM=-0.001 nopref M=0.085
+agent_trans_b50: full M=0.079 del1 M=0.078 dM=-0.001 nopref M=0.085
+agent_perm_b2: full M=0.088 del1 M=0.092 dM=+0.004 nopref M=0.085
+agent_perm_b10: full M=0.082 del1 M=0.083 dM=+0.002 nopref M=0.085
+agent_perm_b50: full M=0.085 del1 M=0.085 dM=-0.000 nopref M=0.085
+VERDICT global_ema_b10: LAW_NOT_COPIED
+VERDICT global_perm_b2: LAW_NOT_COPIED
+VERDICT global_perm_b10: LAW_NOT_COPIED
+VERDICT global_perm_b50: LAW_NOT_COPIED
+VERDICT agent_trans_b2: LAW_NOT_COPIED
+VERDICT agent_trans_b10: LAW_NOT_COPIED
+VERDICT agent_trans_b50: LAW_NOT_COPIED
+VERDICT agent_perm_b2: LAW_NOT_COPIED
+VERDICT agent_perm_b10: LAW_NOT_COPIED
+VERDICT agent_perm_b50: LAW_NOT_COPIED
+P1 controls not-copied: PASS
+P2 permanence-alone not-copied: PASS
+P3 per-agent-permanent COPIED at >=1 beta: FAIL
+VERDICT_D5: MECHANISM_NOT_CONFIRMED
+D5_EXIT 0
