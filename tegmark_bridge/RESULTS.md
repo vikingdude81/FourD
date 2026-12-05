@@ -1264,3 +1264,26 @@ E10b (pre-registered below in script header): same cells, C4 correctly
 wired, paired-probe hill-climb (common random numbers, same policy, less
 measurement noise). Verdict stands as PARTIAL pending E10b; original null
 preserved.
+
+## 5.34 E10b: record-specificity discrimination CLEAN; gate still fails on learning budget (2026-12-05)
+Same pre-registered gates; only the two diagnosed bugs fixed (C4 wiring,
+paired probes). Bodies 9401-9403:
+  C1 naive foreclosed: 0.030/0.029/0.029
+  C2 open control:     0.936 all
+  C4 WRONG-body record: 0.029/0.078/0.029  (gate C4<0.35: PASS all)
+  C5 SAME-body record:  0.586/0.569/0.586  (gate C5>0.7: FAIL)
+  C3 adaptive:          0.408/0.378/0.349  (gate C3>0.7: FAIL)
+  C6 25%-body shift:    0.266/0.278/0.179
+  learned accuracy:     81%/20%/81%
+DEV_IDENTITY: gate NOT MET. But the identity-discrimination core is now
+demonstrated: the SAME bearer record gives M~0.58 on the body it was
+learned on and M~0.03 (naive level) on a different body -- a 20x
+separation by record-body match alone; records are body-attached objects,
+not generic strategies (C6 further degrades under 25% body change).
+Remaining failure is a LEARNING-BUDGET limit: random single-flip hill-
+climb with 120 adaptation events plateaus at 20-81% body accuracy, capping
+C5 at ~0.58 (24 mismatched agents drop M 0.94->0.58).
+E10c (resource fix only, gates unchanged): ADAPT 50->20 (300 events),
+PROBE 100->150. If C3/C5 still <0.7, the honest conclusion is that this
+adaptation budget cannot fully learn a heterogeneous body, and the
+developmental-identity claim stays at record-specificity strength.
