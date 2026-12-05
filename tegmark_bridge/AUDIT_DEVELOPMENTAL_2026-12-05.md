@@ -177,3 +177,57 @@ Candidate integration experiments (pre-register before running):
 Scope discipline: the root foreclosure null (outputs/foreclosure/) must be
 logged in RESULTS as §5.43 before any D-series is run, so the D-series
 pre-registration honestly cites a prior null at the same question.
+
+## 7. Addendum — external audit cross-reference (ChatGPT share 6b13a010, 2026-12-04)
+
+The user shared an external retrospective review (ChatGPT, working from repo
+state at commit 4fa61b5 — before this internal audit was pushed). Its claims
+were triaged against ground truth per standing audit policy:
+
+CONFIRMED (verified in outputs/ this turn):
+- Path dependence at identical FINAL fatigue_rate=0.30: clarity_at_lesion
+  ANOVA F=1795, p=1.9e-29; means ramp_up 0.109 | direct 0.241 | ramp_down
+  0.296 (`outputs/hysteresis_test/path_dependence_summary.csv`).
+- 70% of lesion runs never recovered within the window
+  (`frac_never_recovered: 0.7`, 6000 steps, lesion at t=3000, fr=0.217).
+- Additional ground-truth detail ChatGPT did not note: t_recovery ANOVA is
+  NaN — recovery *time* was never measurable in that suite; "transient vs
+  persistent" must be re-established with proper instruments, not assumed.
+- b_t loop, 600-cell Laplacian 9 families / 36-mode filter cancellation,
+  ordered-architecture inventory: match this audit's findings (independent
+  confirmation).
+
+GENUINELY NEW (adopted into the queue):
+- **Transplant battery for the D2 substrate lane** — five cells that locate
+  where developmental information resides:
+  T1 reset bearer / keep developed substrate ("is history in the substrate?"),
+  T2 reset substrate / keep bearer ("can bearer carry it alone?"),
+  T3 exchange bearers between developed bodies, T4 exchange developed
+  substrates ("does identity travel with organization?"),
+  T5 exchange both ("is identity the RELATIONSHIP?").
+  T5 is the relationship-carrier test — none of my original D-cells covered it.
+- **Ordered spectral gating (D4)**: apply the same spectral constraint
+  (VFD filter H(lambda)=7-lambda/2 style) in different TEMPORAL ORDERS to
+  test whether development becomes history-dependent. ChatGPT's own caveat is
+  load-bearing and correct: fixed linear filters of the same Laplacian
+  COMMUTE, so order dependence can only emerge through interaction with
+  evolving dynamics / nonlinearity / adaptive substrate — i.e., D4 is only
+  well-posed on top of D2. Fold D4 into D2 as its order-sensitivity probe.
+- **Taxonomy adopted**: structural development / developmental individuation /
+  constitutive development (acquired organization changes what future events
+  ARE for the system). Maps: D2 = structural, D1 = individuation, D1+D2
+  coupled = constitutive.
+- **Retrospective re-analysis lane (D0, zero new simulations)**: re-examine
+  the hysteresis/criticality lesion data with E12-grade instruments to split
+  "persistent deficit" into genuine developmental change vs geometric
+  trapping vs original measurement limitation.
+- **Physical-substrate extension (§7 of the review)**: implementing
+  developmental plasticity in a real adaptive circuit/oscillator network.
+  Note for feasibility: this stack already has the hardware lanes
+  (breadboard-sim evolved champions + KiCad bridge, xiao ESP32 lab) — a
+  use-dependent consolidation element in an evolved circuit is buildable
+  here; long-term, post-D-series.
+
+Corrected D-series queue: D0 (re-analysis) -> D1 (enacted record) ->
+D2 (developing substrate) -> D2-T (transplant battery incl. relationship
+carrier cell) -> D4 (ordered spectral gating on the adaptive substrate).
