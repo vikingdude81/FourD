@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "C:\Users\akbon\OneDrive\Documents\GitHub\FourD\tegmark_bridge\d2_developing_substrate.py", line 227, in <module>
+    dA, cA, fA, accA = run_dev(P0, SEED, s, lesion=False)
+                       ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\akbon\OneDrive\Documents\GitHub\FourD\tegmark_bridge\d2_developing_substrate.py", line 176, in run_dev
+    cen = eng.u_t.double()[m.cpu()].mean(0).cpu().numpy()
+                           ^^^^^
+AttributeError: 'numpy.ndarray' object has no attribute 'cpu'
+D2_EXIT 1

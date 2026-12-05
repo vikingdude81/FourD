@@ -115,39 +115,13 @@ def side_of(eng, P):
     near = idx % len(P)
     return q, near
 
-def update_substrate(eng, d, q, near):
-    # drift (use refines nodes), except frozen
-    for j in range(len(d.P)):
-        m = (q == 1) & (near == j)
-        if m.any() and not d.frozen[j]:
-            cen = eng.u_t.double()[m.cpu()].mean(0).cpu().numpy()
-            d.P[j] = (1 - ETA) * d.P[j] + ETA * cen
-            d.P[j] /= np.linalg.norm(d.P[j]) + 1e-12
-            d.use[j] += int(m.sum())
-            if d.use[j] > SIGMA:
-                d.frozen[j] = True
-    # addition rule
-    dist = 1.0 - np.abs(eng.u_t.double().cpu().numpy() @ d.P.T)  # chord-ish
-    far = (dist.min(1) > DMIN)
-    if far.sum() >= K:
-        d.farrun += 1
-    else:
-        d.farrun = 0
-    if d.farrun >= W and len(d.P) < CAP:
-        cen = eng.u_t.double()[torch.tensor(far, device=DEV)].mean(0).cpu().numpy()
-        cen /= np.linalg.norm(cen) + 1e-12
-        d.P = np.r_[d.P, cen[None, :]]
-        d.use = np.r_[d.use, [0.0]]
-        d.frozen = np.r_[d.frozen, [False]]
-        d.farrun = 0
-
-def run_dev(P_init_dev: Dev, seed, signs, lesion=False):
+def run_dev(P_init: np.ndarray, seed, signs, lesion=False):
     eng = SignEngine(N=N, device=DEV, steps=STEPS, manifold="s3",
                      topology="random", fatigue_type="gradual")
     torch.manual_seed(seed)
     rng = np.random.RandomState(seed + 7)
     c = np.ones(N); e = np.zeros(N)
-    d = Dev(); d.P = P_init_dev.copy()
+    d = Dev(); d.P = P_init.copy()
     Ms, gs, accs = [], [], []
     farrun = 0
     for t in range(1, STEPS + 1):
@@ -167,13 +141,13 @@ def run_dev(P_init_dev: Dev, seed, signs, lesion=False):
         eng.step()
         # substrate development (post-step view)
         q2, near2 = side_of(eng, d.P)
-        # drift/add on the substrate channel
         dist = 1.0 - np.abs(eng.u_t.double().cpu().numpy() @ d.P.T)
         far = (dist.min(1) > DMIN)
         for j in range(len(d.P)):
             m = (q2 == 1) & (near2 == j)
             if m.any() and not d.frozen[j]:
-                cen = eng.u_t.double()[m.cpu()].mean(0).cpu().numpy()
+                cen = eng.u_t.double()[torch.tensor(m, dtype=torch.bool,
+                          device=DEV)].mean(0).cpu().numpy()
                 d.P[j] = (1 - ETA) * d.P[j] + ETA * cen
                 d.P[j] /= np.linalg.norm(d.P[j]) + 1e-12
                 d.use[j] += int(m.sum())
