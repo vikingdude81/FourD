@@ -42,9 +42,13 @@ scope conditions.
   minimal absence (one removed vertex) hosts form: del1 M=0.936 vs
   full600 M=0.083.
 - §5.31 independent engines: gap-blind in alignment dynamics
-  (M(full)=M(del1) at every K). Mechanism: rival removal in competitive
-  selection.
-- §5.39 (pending): foreign capacity-limited WTA engine — the scope test.
+  (M(full)=M(del1) at every K).
+- §5.39 foreign competitive-selection variants (capacity WTA, density
+  discount): also gap-blind, no cascade at any strength. Confirmed
+  domain narrowed to FourD-class fatigue-steered (history-bearing rival
+  removal) engines; the mechanism hypothesis "competitive selection in
+  general" is UNCONFIRMED, and the missing ingredient is an open
+  research question (candidate: per-agent x per-subject fatigue memory).
 - Statement form: "absence hosts form" = geometry × competitive-selection
   dynamics; never geometry + arbitrary dynamics.
 
@@ -100,8 +104,9 @@ lane; JSONs under outputs/. Fixed seeds listed per script.
 ## Pre-verified claims table (for reviewers)
 | claim | evidence | scope |
 |--|--|--|
-| single absence organizes competitive dynamics | §5.11-5.25, 5.39 | S^3, this engine family |
+| single absence organizes competitive dynamics | §5.11-5.25, 5.39 | S^3, FourD-class fatigue-steered engines ONLY |
 | does NOT extend to alignment dynamics | §5.31 | tested K range, two engines |
+| does NOT extend to generic capacity competition | §5.39 | two foreign variants, all strengths |
 | form identifiable from partial views | §5.32 | 8-form library |
 | withheld interface predicted | §5.32 | 4 grids |
 | body-specific record ~18x | §5.33-5.35 | 3 bodies, counterfactual-probe learning |
