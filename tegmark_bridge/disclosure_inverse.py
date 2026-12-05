@@ -74,6 +74,7 @@ def view(P, grid_idx, seed):
     for t in range(1, STEPS):
         eng.step()
     B = eng.hist_macro_basin[:, FIRST:]
+    B = B.cpu().numpy() if hasattr(B, "cpu") else np.asarray(B)
     p = np.bincount(B.reshape(-1), minlength=24).astype(np.float64)
     return p / p.sum()
 

@@ -77,7 +77,7 @@ def run_engine(kind, P, K, seed):
         drive = couple.copy()
         if P is not None:
             drive = drive + GAMMA * pref_pull(U, P)
-        U = U + DT * drive + tangent_noise(U, SIG, rng)
+        U = U + DT * (drive + tangent_noise(U, SIG, rng))
         U /= np.linalg.norm(U, axis=1)[:, None]
         if t >= FIRST:
             Ms.append(np.linalg.norm(U.mean(0)))
