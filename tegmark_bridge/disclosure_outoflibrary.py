@@ -103,14 +103,12 @@ def fit(Q0, obs3, free_q, steps=1200):
     obs = torch.tensor(np.stack(obs3), dtype=torch.float64, device=DEV)
     cones = torch.tensor(np.stack(GRID_MC[:3]), dtype=torch.float64, device=DEV)
     opt = torch.optim.Adam([alpha, kappa] + ([Q] if free_q else []), lr=0.05)
+    obs_safe = (obs + 1e-6); obs_safe = obs_safe / obs_safe.sum(-1, keepdim=True)
     for it in range(steps):
-        if free_q:
-            Qn = Q / Q.norm(dim=1, keepdim=True)
-        else:
-            Qn = Q / Q.norm(dim=1, keepdim=True)
+        Qn = Q / Q.norm(dim=1, keepdim=True)
         logits = kappa.clamp(0.1, 60) * (cones @ Qn.T) + alpha
         lp = torch.log_softmax(logits, dim=-1)
-        loss = torch.nn.functional.kl_div(lp, obs, log_target=False, reduction="batchmean")
+        loss = (obs_safe * (obs_safe.log() - lp)).sum(-1).mean()
         opt.zero_grad(); loss.backward(); opt.step()
     with torch.no_grad():
         Qn = Q / Q.norm(dim=1, keepdim=True)
