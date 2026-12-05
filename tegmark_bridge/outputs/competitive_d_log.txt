@@ -1,0 +1,10 @@
+BETA=2 full: M=0.018 share=0.073 ent=3.09
+BETA=2 del1_s3: M=0.019 share=0.075 ent=3.09
+BETA=2 nopref: M=0.085 share=0.084 ent=3.08
+BETA=10 full: M=0.014 share=0.074 ent=3.09
+BETA=10 del1_s3: M=0.015 share=0.074 ent=3.08
+BETA=10 nopref: M=0.085 share=0.084 ent=3.08
+BETA=50 full: M=0.014 share=0.072 ent=3.08
+BETA=50 del1_s3: M=0.013 share=0.074 ent=3.09
+BETA=50 nopref: M=0.085 share=0.084 ent=3.08
+VERDICTS_D: {"b2": "LAW_NOT_COPIED", "b10": "LAW_NOT_COPIED", "b50": "LAW_NOT_COPIED"}

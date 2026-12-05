@@ -1,0 +1,13 @@
+q=1.0 full: M=0.072 share=0.107 ent=3.00
+q=1.0 del1_s3: M=0.072 share=0.107 ent=3.00
+q=1.0 nopref: M=0.085 share=0.084 ent=3.08
+q=0.6 full: M=0.077 share=0.106 ent=3.02
+q=0.6 del1_s3: M=0.078 share=0.106 ent=3.02
+q=0.6 nopref: M=0.085 share=0.084 ent=3.08
+q=0.35 full: M=0.067 share=0.086 ent=3.04
+q=0.35 del1_s3: M=0.067 share=0.086 ent=3.04
+q=0.35 nopref: M=0.085 share=0.084 ent=3.08
+q=0.15 full: M=0.069 share=0.093 ent=3.05
+q=0.15 del1_s3: M=0.068 share=0.093 ent=3.05
+q=0.15 nopref: M=0.085 share=0.084 ent=3.08
+VERDICTS: {"q1.0": "LAW_NOT_COPIED", "q0.6": "LAW_NOT_COPIED", "q0.35": "LAW_NOT_COPIED", "q0.15": "LAW_NOT_COPIED"}

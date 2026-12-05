@@ -1,0 +1,7 @@
+del2_1: tv_recon=0.0210 vs lib(dodeca20)=0.6650 | cham_recon=0.511 vs cham_lib=0.508
+del2_2: tv_recon=0.4281 vs lib(del1_s3)=0.4511 | cham_recon=0.564 vs cham_lib=0.008
+del1_s5: tv_recon=0.4118 vs lib(del1_s3)=0.1352 | cham_recon=0.568 vs cham_lib=0.005
+rand16: tv_recon=0.3327 vs lib(full)=0.5204 | cham_recon=0.622 vs cham_lib=0.442
+rand24: tv_recon=0.1640 vs lib(del1_s4)=0.2155 | cham_recon=0.606 vs cham_lib=0.417
+dodeca17: tv_recon=0.1930 vs lib(del1_s4)=0.1031 | cham_recon=0.555 vs cham_lib=0.520
+OL1 recon-beats-library: 4/6 (gate 4/6) | OL2 geometry-recovered: 0/6 (gate 4/6)
