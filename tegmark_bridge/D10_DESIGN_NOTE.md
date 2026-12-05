@@ -265,3 +265,40 @@ ratio < 0.80 (competence is configuration-specific, not degree).
 P3 (policy control): cross-body policy separation > same-substrate
 learning-noise control. Artifacts: all W0/WA/WB and learner biases
 archived (npz) per C3.
+
+---
+PRE-REGISTRATION - D10c rewire-carrier discriminator (locked 2026-12-05, before scored run)
+
+ZERO re-development (C3-compliant): loads archived D10b artifacts only
+(d10b_artifacts.npz WA/WB + frozen learner biases; d10b_relational.json
+gate_pass pairs). ETA/TARGET re-derived exactly as D10b; evaluation is
+deterministic greedy replay (identical to D10b evaluate; own-score
+denominators reproduce D10b values). Gated pairs: the 5 from D10b
+(9802, 9805, 9806, 9807, 9810). EVAL_EP = 10, EP = 100 (unchanged).
+
+Three rewire arms per pair, matched own-score denominators, HOLD = 0.80:
+  S delta-min degree-preserving swap (D10b arm, rng seed+81, body A only;
+    reproduced as internal consistency check - must match d10b
+    rew_ratio_match to 4 decimals; mismatch => run invalid).
+  E EDGE-EXACT WEIGHT SCRAMBLE: pairwise weight swaps between existing
+    edges (rng seed+91 body A, seed+92 body B); adjacency and global
+    weight multiset held exactly (asserted); per-node weighted-degree
+    placement scrambled (report deg_rel_E). Ratio_E = min(ratio_E_A,
+    ratio_E_B) per pair.
+  N NULL rewire: as many random delta-free 2-swaps with fresh weights
+    U[wmin,wmax] as the edge count (rng seed+101, body A); breaks
+    degrees, multiset, adjacency (instrument floor).
+
+Descriptive (not decision): spectral rel-dist per arm (max eigenvalue
+shift / max abs lambda).
+
+VERDICT LADDER (registered, in order):
+  mean ratio_N >= 0.80  -> D10C_INSTRUMENT_NULL (floor not sensitive)
+  ratio_S >= 0.80 and ratio_E >= 0.80 -> D10C_ADJACENCY_INSENSITIVE_BOTH_HOLD
+  ratio_S >= 0.80 and ratio_E < 0.80  -> D10C_DEGREE_PLACEMENT_CARRIER
+    (competency rides weighted-degree PLACEMENT, not adjacency, not the
+     weight pool)
+  ratio_S < 0.80 -> D10C_S_ARM_REPRODUCED_AS_NULL (contradicts D10b;
+    investigate before any claim)
+
+D10C_LIMIT smoke mode never scored. No seed/pair selection changes.
