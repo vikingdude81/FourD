@@ -1467,3 +1467,43 @@ record-modulo-gauge" is the correct bearer claim, and its scope is
 payoff-relative. Third consecutive C3 trajectory miss (0.59-0.71 across
 E10c/E11) with 6/6 C7 final-competence passes: credit assignment, not
 competence, is the adaptive bottleneck.
+
+## 5.42 E12 orientation-defined fitness: DEV_IDENTITY3 POSITIVE (literal body knowledge)
+
+e12_orientation_fitness.py (pre-registered 8fa6531). Same chiral
+substrate as E11; the PAYOFF is changed: fitness = M * max(gamma, 0),
+used inside the hillclimber's paired probes. The inverted gauge-mate
+(gamma ~ -0.9) is now payoff-ineligible by construction; the hidden
+body s still must be inferred from probes only.
+
+Calibration 3/3 clean (open fit=0.858, repeller-naive fit=0.0).
+Per body (M, gamma, fit):
+  C3 trajectory:  0.443 | 0.423 | 0.357 (fit; reported, does not cap)
+  C4 wrong-body:  fit 0.0016 | 0.0 | 0.0017   (gate <0.15 PASS all)
+  C5 same-body:   0.805,+0.94,0.754 | 0.764,+0.89,0.681 | 0.764,+0.89,0.681 (PASS)
+  C7 competence:  fit 0.754 | 0.681 | 0.681 (PASS all)
+  C8 gauge probe: fit 0.0 (gamma flips to -0.94/-0.89, clamped) (PASS all)
+  C9 c_learned accuracy vs body s: 0.969 | 0.945 | 0.945 (gate >0.7, 3/3)
+DEV_IDENTITY3 POSITIVE: per-body gates 3/3 + literality 3/3.
+
+Contrast with E11 (M-only fitness): identical harness, accuracy was
+0.055 | 0.945 | 0.031 (two bodies chose the inverted gauge). Changing
+ONLY the payoff functional flipped selection to the literal record on
+those bodies while C5/C7 competence levels stayed the same (0.76-0.80).
+
+Interpretation:
+1. Literal body knowledge is LEARNABLE when the payoff is
+   orientation-sensitive; record-modulo-gauge is confirmed as a
+   property of the payoff functional, not a limit of bearer identity.
+   The E10/E11 gauge is now fully explained and its escape demonstrated.
+2. Bearer design-law correspondence strengthens: what a bearer
+   incorporates is selected by what the system's success criterion
+   measures. Identity claims must name the payoff.
+3. C3 trajectory fitness (0.36-0.44) still lags final competence --
+   the recurring credit-assignment weakness persists even on the
+   correct solution path; competence, not trajectory, carries these
+   verdicts (consistent with 5.41).
+Caveats: one engine seed per body (9201/9202/9203) as in E10/E11; the
+orientation signal is available to the learner THROUGH fitness (by
+design -- body remains hidden); single fitness form tested (max(gamma,0)
+clamp); hyperspherical-harmonic variants untested.

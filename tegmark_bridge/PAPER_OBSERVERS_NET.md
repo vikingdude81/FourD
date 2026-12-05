@@ -35,7 +35,7 @@ scope conditions.
 ## §2 Apparatus
 - Engine, substrates, grids, noise floor 1/sqrt(N)=0.088, seeds.
 - Order parameters: M, occupancy share, entropy; NEW: orientation-
-  sensitive gauge score gamma (rank-3/chiral instrument) — §5.38.
+  sensitive gauge score gamma (rank-3/chiral instrument) — §5.41.
 
 ## §3 The Law of Absence and its scope
 - E7/E8: closed forms die; single deletions equivalent under rotations;
