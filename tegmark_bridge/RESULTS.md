@@ -1312,3 +1312,17 @@ Developmental-identity status: record-specificity and body-attachment are
 DEMONSTRATED (C4 vs C5, 20x, all bodies); self-acquired incorporation is
 strongly supported and nearly closes the pre-registered bar. Stopping the
 loop here; further iterations would refine margins, not the claim.
+
+## 5.36 AUDIT NOTE (external, ChatGPT review of PROGRAM_STATUS_FULL b71144d, 2026-12-05)
+External review verifies E10c means: correct-record 0.847 vs wrong-record
+0.047 (18x). Frames E10 as direction-positive evidence for the Bearer
+Theory design-law prediction (bearer-specific non-transferability under
+foreclosed structural escape + adaptive bearer). Adopted wording:
+PARTIALLY CONFIRMED, direction positive (DEV_IDENTITY near-miss caps it).
+Review independently highlights the gauge/equivalence-class finding: the
+acquired record determines the body only up to global inversion
+(c ~ s or c ~ -s both host form on near-antipodally-symmetric substrates).
+Identity-carrier = record-modulo-gauge. Decisive follow-up = open
+question 3: asymmetric substrate where inversion is not a solution,
+forcing per-agent body knowledge. Review text arrived truncated at
+section 3; balance of the review pending.
