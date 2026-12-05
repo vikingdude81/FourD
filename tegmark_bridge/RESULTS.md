@@ -1326,3 +1326,36 @@ Identity-carrier = record-modulo-gauge. Decisive follow-up = open
 question 3: asymmetric substrate where inversion is not a solution,
 forcing per-agent body knowledge. Review text arrived truncated at
 section 3; balance of the review pending.
+
+## 5.37 AUDIT ADOPTION (full ChatGPT review of b71144d recovered + Fourier/gauge follow-up, 2026-12-05)
+Full review sections 1-7 recovered via share link. Verdict: no claim
+overturned; four qualifications ADOPTED:
+1. GATE COUNT CORRECTION: strict per-body accounting = 9 checks (3 gates
+   x 3 bodies). E10c: C5 3/3 + C4 3/3 + C3 1/3 = 7/9 pass. The "5/6"
+   per-cell wording in 5.35 UNDERCOUNTED passes; corrected here. Verdict
+   unchanged: near miss (2 failures: C3 on bodies 9401, 9402).
+2. C3/C5 CONFOUND: C3 scores the learning trajectory (early low-M window
+   drags the mean); C5 scores the frozen end record. Protocol v2 must
+   pre-register learning performance and final acquired competence
+   separately. NOTE: this partially explains why C3 (0.64-0.71) trails
+   C5 (0.83+) -- C5 evaluates exactly the record C3's learner produced.
+3. INCORPORATION SCOPE: E10 adaptation uses simulator-assisted
+   counterfactual probes, not enacted-only outcomes. Bearer-claim wording
+   must say "counterfactual-probe incorporation", not "enacted
+   experience".
+4. DISCLOSURE SCOPE (strongest correction): the "unseen-form probe"
+   del1_s4 WAS in the candidate library; 5.32's achievement is model
+   IDENTIFICATION + out-of-INTERFACE prediction, not out-of-library
+   discovery. Library stage table adopted: hidden-member ID DEMONSTRATED;
+   unseen-interface DEMONSTRATED; multi-observer NOT demonstrated;
+   out-of-library reconstruction OPEN; unknown-family inference OPEN.
+GAUGE/EQUIVALENCE-CLASS follow-up (review + Fourier-magnitude/phase
+analogy): M(-u)=M(u) -- our order parameter is orientation-blind by
+construction, hence both c~s and c~-s satisfy the objective. Two concrete
+next experiments adopted: (a) E11 asymmetric (chiral) substrate where
+inversion is NOT a symmetry solution + direction-sensitive scoring, to
+force per-agent body knowledge; (b) hyperspherical-harmonic measurement
+on S3 as a richer instrument than 24-cone occupancy or M alone (would
+separate concentration, orientation, antipodal symmetry).
+Priority for next phase per review: equivalence-class characterization,
+independent competitive-engine validation, out-of-library disclosure.
