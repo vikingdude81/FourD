@@ -1605,3 +1605,46 @@ assignment via proprioceptive eligibility is sufficient here; no credit-
 assignment miracle needed. Next: D2 (developing substrate) + D2-T transplant
 battery -- does hostability depend on substrate history, and does identity
 live in bearer, substrate, or the relationship?
+
+## 5.46 D2 developing substrate + transplant cells (2026-12-05) — substrate-side NEGATIVE, bearer-local identity confirmed
+
+Pre-registered cd82e97; D2a crash (numpy mask into torch index; logged
+d2a_crash_log.txt, fix 516098d); full run proc_3c7ba02366ca,
+outputs/d2_log.txt + d2_substrate.json. NOTE: an interim report quoted
+numbers before the log was read and was retracted in-session; nothing
+unverified was ever committed.
+
+Substrate channel developmental (use-drift eta=0.002, consolidation
+freeze SIGMA=1500 uses, far-field addition K=16/W=250/cap24) under the
+D1 self-grown bearer; histories A (clean) vs B (transient 20%
+bearer-lesion window steps 500-1500, later overwritten by D1 rule).
+
+Verified results (3/3 bodies):
+- Bearer re-convergence: acc_A = acc_B = 1.000 (D1 rule robust to lesion).
+- P1 SUBSTRATE-MEMORY 0/3: final node-set displacement 0.0097-0.0098,
+  5x below the 0.05 gate. Histories A/B converge to nearly identical
+  substrates.
+- P2 3/3 PASS: developed bearer works on FRESH substrate (fit 0.858,
+  gamma 1.0) -- body knowledge is substrate-agnostic as pre-registered.
+- P3 3/3 PASS: substrate swaps cost ~0.02 fit.
+- P4 relationship/pair-specificity 0/3: pre-registered NULL confirmed;
+  own-pair and cross-pair spreads both 0.02. No identity term in the
+  bearer-substrate RELATIONSHIP in this design.
+- T1 fresh bearer on developed substrate: fit 0.0 (naive half/half
+  record gives gamma=0; consistent with E12 calibration).
+
+Mechanism: consolidation freeze fired at ~step 220 (128 agents / 19 nodes
+~ 6.7 uses/step, SIGMA=1500) -- BEFORE the lesion window (500-1500).
+The permanentization threshold acted as a FIREWALL against substrate
+individuation: early-committed structure is protected from later
+history. And pre-freeze drift is history-nonspecific anyway: both
+histories drive the cloud toward the same converged bearer solution
+(c=s unique fixed point), so use-driven drift attracts to the same
+node positions regardless of path.
+
+Net: in this harness developmental identity is BEARER-LOCAL. The record
+channel (D1) carries identity; the substrate channel individuates
+nothing. Timing control D2b (SIGMA=inf, plasticity open throughout)
+running; if displacement stays <0.05 with open plasticity, substrate
+individuation requires history in the BODY/CLOUD, not in the bearer
+path alone.
