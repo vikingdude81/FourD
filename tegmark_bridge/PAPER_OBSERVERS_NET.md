@@ -1,0 +1,108 @@
+# The Observer's Net: forms, bearers, and the measurement of absent structure
+**Paper skeleton — FourD experimental program. Draft v0, 2026-12-05. Not for distribution until §§5.36–5.39 verdicts land.**
+
+## Abstract (draft)
+We present a controlled computational program for asking whether specific
+mathematical forms exert causal power over generic dynamical systems. On a
+single substrate (128 agents on S^3, fixed measuring grids, rotation-
+invariant order parameters) we obtain four separable results: (1) removal
+of a single vertex from the closed 600-cell graph converts a diffuse
+steady state into a concentrated one — an *absence* that organizes —
+while the effect is shown to be specific to competitive-selection
+dynamics and absent in alignment dynamics (Kuramoto/Vicsek), yielding a
+precisely scoped "Law of Absence"; (2) an observer with partial views of
+an unknown system can identify its form and predict a withheld measuring
+interface 25–500× better than baseline; (3) an adaptive agent embedded in
+a heterogeneous body acquires a body-specific record whose loss collapses
+organization by ~18×, evidence for bearer-mediated developmental
+identity; (4) the acquired record is defined only up to a global gauge,
+and an orientation-sensitive instrument distinguishes the gauge mates.
+All claims carry pre-registered gates, reported nulls, and instrument-
+scope conditions.
+
+## §1 Introduction — the measurable question
+- Reformulate mathematical Platonism / MUH as an experimental question:
+  do specific mathematical structures have causal power over dynamics,
+  measured as basin concentration above a noise floor? (PROGRAM_STATUS §1)
+- Methodological laws (our methodological contribution):
+  (L1) grid-rotation rule — any single-grid claim provisional;
+  (L2) invariant-reporting rule — report rotation-invariant order
+      parameters; occupancy is grid × form, never form alone;
+  (L3) two-sided pre-registration; nulls and deaths are results;
+  (L4) no universality claim beyond tested substrate AND engine class.
+  Five documented collapses (§5.22, 5.23, 5.29a, 5.30 + E7/E8) motivate L1–L2.
+
+## §2 Apparatus
+- Engine, substrates, grids, noise floor 1/sqrt(N)=0.088, seeds.
+- Order parameters: M, occupancy share, entropy; NEW: orientation-
+  sensitive gauge score gamma (rank-3/chiral instrument) — §5.38.
+
+## §3 The Law of Absence and its scope
+- E7/E8: closed forms die; single deletions equivalent under rotations;
+  minimal absence (one removed vertex) hosts form: del1 M=0.936 vs
+  full600 M=0.083.
+- §5.31 independent engines: gap-blind in alignment dynamics
+  (M(full)=M(del1) at every K). Mechanism: rival removal in competitive
+  selection.
+- §5.39 (pending): foreign capacity-limited WTA engine — the scope test.
+- Statement form: "absence hosts form" = geometry × competitive-selection
+  dynamics; never geometry + arbitrary dynamics.
+
+## §4 Disclosure: observing the unobserved
+- §5.32: identification 8/8; withheld-interface prediction 25–500×.
+- Scope (§5.37): out-of-INTERFACE, not out-of-library. D3 multi-observer
+  null for separated libraries (scope condition).
+- §5.40 (pending): out-of-library reconstruction (OL1/OL2).
+
+## §5 Bearers: body, record, gauge
+- E9/E9b nulls: scalar body knobs cannot foreclose structural escape.
+- E10 arc: heterogeneous body forecloses by construction; record
+  specificity 18–20× (C5 vs C4); DEV_IDENTITY near-miss (7/9 gates, §5.37);
+  C3-trajectory vs C7-final-competence separation.
+- Gauge/equivalence class: c ~ s and c ~ -s both host form on centrally
+  symmetric substrates (antipodal map in SO(4)); identity-carrier =
+  record-modulo-gauge. Fourier magnitude/phase analogy (external review).
+- §5.38 (pending): E11 chiral substrate + gamma instrument — does an
+  orientation-sensitive payoff force literal body knowledge?
+
+## §6 What died (nulls table)
+Market dynasties (fixed- and rotated-grid), closed-form glory (E1),
+E9/E9b body knobs, B1 transplant, D3 multi-observer, alignment-engine
+Law extension, xi-gap detector claim (adjacent program). Each with the
+gate that killed it.
+
+## §7 Related work
+- Structural graph control / network synchronizability (removal of
+  hubs vs our single-vertex absence in competitive dynamics).
+- Curator/Kuramoto literature for the negative result's neighborhood.
+- Embodied/developmental robotics identity measures; information-
+  geometric observation (interface prediction as experiment design).
+
+## §8 Discussion — the net
+Four independently gated lanes (form, observation, bearer, instrument)
+now interlock: what a system can host depends on its geometry and
+dynamics class; what an observer can know depends on interfaces; what a
+bearer persists through depends on acquired records up to gauge.
+No metaphysical claims: §"What this is NOT" carried verbatim from
+PROGRAM_STATUS_FULL.
+
+## Figures
+F1 apparatus + M time series (full vs del1). F2 Law scope table across
+engine classes. F3 disclosure pipeline + withheld-G4 prediction.
+F4 E10 arc table (E10/E10b/E10c) + record-transplant bars. F5 gauge
+diagram (c=s vs c=-s on symmetric vs chiral substrate, gamma separates).
+F6 nulls timeline.
+
+## Reproduction
+Repo vikingdude81/FourD (private), tegmark_bridge/: one command per
+lane; JSONs under outputs/. Fixed seeds listed per script.
+
+## Pre-verified claims table (for reviewers)
+| claim | evidence | scope |
+|--|--|--|
+| single absence organizes competitive dynamics | §5.11-5.25, 5.39 | S^3, this engine family |
+| does NOT extend to alignment dynamics | §5.31 | tested K range, two engines |
+| form identifiable from partial views | §5.32 | 8-form library |
+| withheld interface predicted | §5.32 | 4 grids |
+| body-specific record ~18x | §5.33-5.35 | 3 bodies, counterfactual-probe learning |
+| record = gauge class | §5.35, 5.38 | centrally symmetric substrates |
