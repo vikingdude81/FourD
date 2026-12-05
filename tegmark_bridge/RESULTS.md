@@ -1175,3 +1175,34 @@ Consequences:
   ticker-to-vector assignment across DIFFERENT windows (randomize P rows
   against each other), or use a random-window control. Parked per
   external recommendation; no new market run launched.
+
+## 5.31 Independent engines: Law of Absence does NOT copy into alignment dynamics (2026-12-05)
+Script independent_engine_law.py (pre-registered; one noise-scaling bug
+caught and fixed, first invalid run logged in git cccd91b). Kuramoto-like
+(mean-field) and Vicsek-like (top-8 alignment) engines, N=128 on S3, K scan
+{0,0.1,0.5,1.0}, substrates full600 / del1_s3 / nopref, seeds 9201-9203,
+identical 24-cone measurement, noise floor 0.088. JSON
+outputs/independent_engine_law.json.
+
+VERDICTS: Kuramoto K>=0.1 DELIMITED (nopref self-orders: M=0.936 at K=0.1,
+0.998-0.999 at K>=0.5 - coupling itself breaks the symmetry, preference
+geometry non-load-bearing). K=0 LAW_NOT_COPIED. Vicsek: LAW_NOT_COPIED at
+all K (never self-orders with this noise level; M<=0.167 everywhere).
+
+KEY OBSERVATION: in BOTH engines M(full) = M(del1_s3) identically at every
+K (0.072/0.072 at K=0 ... 0.998/0.998 at K=0.5). The gap changes NOTHING in
+alignment dynamics. Mechanistic reading: the absence mechanism proven in
+E7/E8/Q8 works by RIVAL REMOVAL inside winner-take-all competition
+(fatigue/activity dynamics create one dominant basin; the gap removes the
+rival that would cancel it). Alignment coupling has no competitive
+selection, so a single missing vertex is a small local perturbation, not a
+phase change. Basin shares confirm: no closure-vs-absence contrast anywhere.
+
+SCOPE RESULT (not a refutation): the Law of Absence, in its
+basin-concentration form, is a property of geometry paired with
+COMPETITIVE-SELECTION dynamics, not of geometry paired with arbitrary
+dynamics. The measured triple is sharpened: structure x ENGINE-CLASS x
+grid - engine class is load-bearing for the law itself.
+NEXT (new pre-registration, not goalpost move): a foreign engine with an
+independent formulation of competitive selection (replicator/softmax
+winner-take-all on S3) is the correct next universality test.
