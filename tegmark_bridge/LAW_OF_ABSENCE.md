@@ -436,11 +436,14 @@ and are NOT to be re-litigated or silently re-interpreted:
     E5).
 9. "The Law of Absence applies universally" — SCOPED-REFUTED for
    alignment-coupling dynamics (§5.31: Kuramoto/Vicsek, gap effect zero at
-   every K; M(full)=M(del1) identically). Remaining open domain: other
-   COMPETITIVE-SELECTION engine classes (independent formulations, e.g.
-   replicator/softmax) — the mechanism is rival-removal inside
-   winner-take-all selection, so that is where the universality test
-   belongs. Never a law claim beyond tested substrates AND engine class.
+   every K; M(full)=M(del1) identically) AND for generic capacity-based
+   competitive selection (§5.39: WTA-capacity and density-discount
+   variants, M(full)=M(del1) identical at every strength; no cascade).
+   Confirmed domain currently: FourD-class fatigue-steered engines
+   (per-agent x per-subject history-bearing rival removal). The
+   competitive-selection generalization is UNCONFIRMED, not refuted —
+   what extra ingredient the cascade needs is unidentified. Never a law
+   claim beyond tested substrates AND engine class.
 
 **The three-space separation (now formal).** Structure/dynamics
 X_{t+1}=F_P(X_t,ξ_t); observation y_t=O_G(X_t); invariant measurement

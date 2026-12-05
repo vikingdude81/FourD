@@ -1359,3 +1359,31 @@ on S3 as a richer instrument than 24-cone occupancy or M alone (would
 separate concentration, orientation, antipodal symmetry).
 Priority for next phase per review: equivalence-class characterization,
 independent competitive-engine validation, out-of-library disclosure.
+
+## 5.39 Foreign competitive-selection engines: variants C and D both LAW_NOT_COPIED (scope narrowed)
+
+Two foreign engines with capacity-based rival removal (no FourD dynamics
+code), same apparatus/grid/seeds as 5.31, gates identical.
+
+Variant C (capacity-limited softmax WTA attractor; top-q claimants keep
+basin, losers displaced to next-best; q in {1.0,0.6,0.35,0.15}):
+all LAW_NOT_COPIED. Diagnostic: M(full)=M(del1_s3) IDENTICAL within
+noise at every q (0.072/0.072, 0.077/0.078, 0.067/0.067, 0.069/0.068),
+and NO macroscopic concentration on either substrate (M at/below noise
+floor 0.088). NOPREF gate clean (0.085).
+
+Variant D (density-discounted attraction, cumulative occupancy EMA;
+BETA in {2,10,50}): all LAW_NOT_COPIED; M even LOWER (0.013-0.019) —
+crowd-discount actively anti-concentrates.
+
+Mechanistic reading: the del1 absence cascade in FourD is NOT captured
+by generic competitive selection. A plain nearest-vertex attractor field
+scatters agents diffusely (M=0.072 on full600 ≈ FourD's diffuse 0.083)
+but the single-vertex deletion never breaks the symmetry in these
+engines. What FourD's del1 concentration additionally requires is
+unidentified; leading candidate is the per-agent x per-subject fatigue
+memory with first-arrival steering (rival removal with HISTORY), not
+per-step capacity. The Law's confirmed domain therefore stays NARROWER
+than "competitive-selection dynamics": currently only FourD-class
+fatigue-steered engines. No third variant chased — two negative variants
+with identical gates recorded as scope narrowing, not gate movement.
