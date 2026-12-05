@@ -164,3 +164,51 @@ training; own/crossed bearer×substrate transplant matrix with frozen
 learning at evaluation; untrained-bearer baseline; construction-order
 extension kept separate) is consistent with items 1–5 above and is
 adopted as the pre-registration skeleton.
+
+---
+
+## PRE-REGISTRATION — D10 (locked 2026-12-05, before scored run)
+
+Module: `tegmark_bridge/d10_relational_task.py`. Smoke runs used reduced
+scales (DEV<=1200, EPISODES<=120, EVAL_EP<=5) and were NEVER scored.
+Scored run uses registered defaults: DEV=2000, EP=100, EPISODES=300,
+EVAL_EP=10, SEEDS=[9801,9802,9803,9804,9805] (locked; no seed changes
+after calibration). Cull rule (pre-task, structural): a pair is dropped
+iff goal node has <2 W0-support edges at density threshold 0.01.
+
+Design (as calibrated, locked):
+- C1: raw L(W), single fixed ETA = 1/max weighted-degree(W0) per pair.
+- C2: x_{t+1} = 0.80*(x_t - ETA*L(W_t)x_t) + e_a; clip +-5.
+- Development: shared drives, Hebbian BETA_H=2e-4, leak DECAY_W=5e-4,
+  clip W<=4. Body B gets ONE critical-period goal-region lesion at
+  t=0.4*DEV: every support edge of target and its 1-hop ring rescaled
+  by U[0.3, 3.0]. Body C = clean control with independent drives.
+- Task: stationary signal injection, target injection forbidden;
+  reward = energy at target. Learner class locked: softmax bandit over
+  stationary single-injection actions, outcome access only (never W),
+  lr=0.2, frozen at evaluation. Informed = full-W greedy (horizon 3),
+  generic = fixed/round-robin/greedy-without-lookahead baselines.
+- Decisive: frozen own-pair vs crossed-pair competency matrix;
+  degree-preserving rewire control; independent same-substrate learner
+  replication; untrained baseline.
+
+Locked thresholds:
+- Carrier: dW>=0.05 AND dW>=2.0*dW_ctrl AND min liveliness>0.05 (all pairs).
+- Z1: mean informed competency >= 0.12. Z1b: mean generic <= 0.55*informed.
+- Z2: mean informed-action-distribution TV across pair >= 0.15.
+- Pair eligibility for R1: min(informed)>=0.10 AND tv>=0.15; >=2 eligible required.
+- R1: mean(own)-mean(crossed) >= 0.08 AND per-pair own-sum > crossed-sum.
+- Rewire: survive iff C(rewired) >= 0.80*C(own).
+- Indep replication: |indep_own - own| <= 0.10 per eligible pair.
+- own_beats_untr: mean own > mean untrained + 0.02.
+
+Verdict ladder (locked): CARRIER_FAIL -> TASK_NOT_OBLIGATE ->
+NULL_RELATIONAL -> REL_POSITIVE_DEGREE_MEDIATED (if rewire survives) ->
+REL_POSITIVE_NO_REPLICATION -> RELATIONAL_POSITIVE.
+
+Predictions (pre-registered, not gates):
+P1 bearer competence is substrate-specific: own > crossed (R1).
+P2 degree-preserving rewiring collapses competence (rewire_survive false)
+   -> connectivity, not degree statistics, is the bearer's world.
+P3 policies trained on different bodies differ measurably
+   (policy_rel_dist mean > 0.2) -- unlike D9's all-zero bearer deltas.
