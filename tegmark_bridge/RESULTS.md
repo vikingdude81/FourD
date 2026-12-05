@@ -1507,3 +1507,24 @@ Caveats: one engine seed per body (9201/9202/9203) as in E10/E11; the
 orientation signal is available to the learner THROUGH fitness (by
 design -- body remains hidden); single fitness form tested (max(gamma,0)
 clamp); hyperspherical-harmonic variants untested.
+
+## 5.43 Developmental-architecture audit + buried foreclosure null logged (2026-12-05)
+
+Full-repo audit requested by user (plasticity / history-incorporation / spectral
+selection / bearer coupling, cross-referenced vs E8-E12): see
+`AUDIT_DEVELOPMENTAL_2026-12-05.md`. Headline: two disjoint bearer formalisms
+(root enacted b_t loop with competency metrics vs bridge permanent c record)
+each lack exactly the other's ingredients; every history channel in the repo
+carries an always-on recovery/decay term — no permanentization exists anywhere;
+substrate edges/spectra have never coupled dynamically (RESULTS L291 flags the
+open upgrade path).
+
+Newly logged prior null: `fourd_foreclosure.py` (Q6 cell: structural route
+foreclosed via pref-scale 0.15 + bearer_weight 2.5, identity seeded into b_0
+sustained only by the incorporation loop) was already run —
+`outputs/foreclosure/result.json`, 6 seeds: div_wrong 0.0036±0.0007 vs falsifier
+div_fals 0.0035 — no non-transferability. Mechanistic reading: b_t is 8-dim and
+decays (≈25-step horizon); it cannot carry a 128-agent body identity. This null
+plus E10c/E12 positives delimit the Q6 cell: foreclosure must be applied at the
+c-channel's dimension and permanence, with an enacted growth rule. No new
+simulations run in this section.
