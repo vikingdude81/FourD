@@ -104,17 +104,18 @@ def fit(Q0, obs3, free_q, steps=1200):
     cones = torch.tensor(np.stack(GRID_MC[:3]), dtype=torch.float64, device=DEV)
     opt = torch.optim.Adam([alpha, kappa] + ([Q] if free_q else []), lr=0.05)
     obs_safe = (obs + 1e-6); obs_safe = obs_safe / obs_safe.sum(-1, keepdim=True)
+    def lp_cones(Qn, cones_t):
+        m = kappa.clamp(0.1, 60) * (cones_t @ Qn.T) + alpha  # (V,24,nQ)
+        return torch.log_softmax(torch.logsumexp(m, dim=-1), dim=-1)
     for it in range(steps):
         Qn = Q / Q.norm(dim=1, keepdim=True)
-        logits = kappa.clamp(0.1, 60) * (cones @ Qn.T) + alpha
-        lp = torch.log_softmax(logits, dim=-1)
-        loss = (obs_safe * (obs_safe.log() - lp)).sum(-1).mean()
+        loss = (obs_safe * (obs_safe.log() - lp_cones(Qn, cones))).sum(-1).mean()
         opt.zero_grad(); loss.backward(); opt.step()
     with torch.no_grad():
         Qn = Q / Q.norm(dim=1, keepdim=True)
         c4 = torch.tensor(GRID_MC[3], dtype=torch.float64, device=DEV)
-        logits = kappa.clamp(0.1, 60) * (c4 @ Qn.T) + alpha
-        p4 = torch.softmax(logits, dim=-1).cpu().numpy()
+        m4 = kappa.clamp(0.1, 60) * (c4 @ Qn.T) + alpha
+        p4 = torch.softmax(torch.logsumexp(m4, dim=-1), dim=-1).cpu().numpy()
     return p4, (Q / Q.norm(dim=1, keepdim=True)).cpu().numpy()
 
 def chamfer(A, B):
