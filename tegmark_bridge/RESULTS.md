@@ -1235,3 +1235,32 @@ READING: the observation lane now has a POSITIVE result to match its five
 collapses: not only can grids hide forms (E8/Q7c), grids can DISCLOSE
 forms, and form-knowledge transfers across measuring interfaces.
 Three-space separation (P, X, G) gains its inverse-direction evidence.
+
+## 5.33 E10 heterogeneous-body foreclosure: partial positive, gate failed, one wiring bug (2026-12-05)
+Script e10_body_signs.py (pre-registered). Body s_i = fixed +-1 (half -1)
+per-agent drive signs; bearer record c_i; effective drive = c_i*s_i.
+CALIB PASS 3/3 seeds: open naive M=0.936 vs repeller naive M=0.029 --
+heterogeneous body forecloses the structural route BY CONSTRUCTION.
+
+CELLS (bodies 9401-9403): C5 same-body transplant M = 0.586/0.569/0.571;
+C3 adaptive hill-climb M = 0.41/0.38/0.34 (learned accuracy 81/19/80%);
+C6 25%-body-shift M = 0.27/0.28/0.16 (record is body-specific: partial
+body change destroys much of the recovery). DEV_IDENTITY gate NOT MET
+(C5 < 0.7 all bodies).
+
+TWO DIAGNOSED CAUSES:
+1. C4 WIRING BUG: passed signs = sp*c_wrong (wrong-body bearer scored
+   against ITS OWN training body, effective ~+1 -> artifact M 0.55-0.64).
+   Pre-registered intent (docstring) was s*c_wrong. Discriminating C4-vs-C5
+   comparison was never actually run. Bug fix, not goalpost move.
+2. LEARNING BUDGET: hill-climb probes are unpaired sequential runs; probe
+   noise swamps single-flip signal (one flip changes M by ~0.005 vs probe
+   noise). Accuracy plateau caps C5 at ~0.58.
+
+HONEST POSITIVE KERNEL: body-specific record restores form 0.03 -> 0.58
+where no generic record can; C6 shows the record is body-attached. That is
+record SPECIFICITY evidence without yet meeting the incorporation gate.
+E10b (pre-registered below in script header): same cells, C4 correctly
+wired, paired-probe hill-climb (common random numbers, same policy, less
+measurement noise). Verdict stands as PARTIAL pending E10b; original null
+preserved.
