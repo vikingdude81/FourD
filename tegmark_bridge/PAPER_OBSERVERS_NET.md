@@ -78,6 +78,14 @@ scope conditions.
   defined by the payoff functional (M = |mean| is reflection-invariant
   for any substrate), not by substrate symmetry. Forcing literal body
   knowledge requires orientation-defined fitness (E12 candidate).
+- §5.42 E12 orientation-defined fitness (fit = M·max(γ,0)):
+  DEV_IDENTITY3 POSITIVE — gates 3/3, literality 3/3 (learned c matches
+  hidden body at 0.945–0.969). Identical harness to E11, only the
+  payoff changed; inverted-record competence now scores fit = 0.
+  Literal body knowledge is learnable when success is
+  orientation-sensitive; record-modulo-gauge is a payoff-property,
+  not an identity limit. Trajectory (C3 fit 0.36–0.44) still lags
+  frozen competence (0.68–0.75).
 
 ## §6 What died (nulls table)
 Market dynasties (fixed- and rotated-grid), closed-form glory (E1),
@@ -123,3 +131,4 @@ lane; JSONs under outputs/. Fixed seeds listed per script.
 | out-of-library GEOMETRY recovery | §5.40 NEGATIVE | free latent mixtures non-identifying |
 | body-specific record ~18x | §5.33-5.35 | 3 bodies, counterfactual-probe learning |
 | record = gauge class (payoff-relative) | §5.35, 5.41 | ANY substrate with magnitude payoff; chiral substrate does not rescue |
+| literal body knowledge learnable under orientation-defined payoff | §5.42 | chiral substrate, γ-clamped fitness, one seed/body |

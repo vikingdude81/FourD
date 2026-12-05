@@ -112,3 +112,43 @@ Five prior collapses showed observation frames *hiding* forms. We ran the invers
 - Not a market-prediction program. The market results are negative (demotion), kept as the honest audit record.
 - Not consciousness/bearer metaphysics. E10 is a measurable record-specificity experiment; Bearer Theory remains a separate document whose predictions this program tests, not a conclusion of it.
 - Every positive claim has: pre-registration, seed lists, noise floor, a rotated-frame re-audit, and a named failure mode. If a reviewer finds a claim violating any of these, it should be demoted — that is how §5.30 and §5.31 happened, by our own hand.
+
+---
+
+## STATUS ADDENDUM (later, 2026-12-05): queue from this document all closed
+
+Experiments added since the original description, all pre-registered
+(gates in file docstrings) with logs+JSON in tegmark_bridge/outputs/:
+
+1. §5.39 Foreign competitive-selection engines (variants C:
+   capacity-limited WTA; D: density-discounted rival removal):
+   both LAW_NOT_COPIED, M(full)=M(del1) identical at every strength.
+   Law of Absence domain narrowed to FourD-class fatigue-steered
+   engines; competitive-selection generalization UNCONFIRMED.
+2. §5.40 Out-of-library disclosure: OL1 prediction PASS 4/6 (del2_1
+   predicted 32x better than best library model), OL2 geometry
+   recovery FAIL 0/6. Interface-level and form-level disclosure are
+   separate capacities.
+3. §5.41 E11 chiral substrate + gamma instrument: instrument works
+   (gamma ~ ±0.9) but gauge SURVIVED under M-payoff. The c~s / c~-s
+   equivalence class is a property of the PAYOFF functional
+   (M = |mean| is reflection-invariant), not of substrate symmetry.
+4. §5.42 E12 orientation-defined fitness (fit = M*max(gamma,0)):
+   DEV_IDENTITY3 POSITIVE. Gates 3/3 bodies, literality 3/3 (learned
+   record matches hidden body at 0.945-0.969 accuracy; inverted gauge
+   mate scores fit=0). Changing ONLY the payoff flipped selection from
+   gauge-equivalent (E11: 0.055/0.945/0.031) to literal (E12:
+   0.969/0.945/0.945) with unchanged competence levels.
+   Recurring pattern: frozen final competence passes (6/6 in E10c-
+   E12), learning trajectory lags (credit-assignment bottleneck).
+
+Paper scaffolding: PAPER_OBSERVERS_NET.md (claims-vs-scope table,
+negative rows included) and LEMMA_degeneracy_notes.md. Bearer Theory
+insertion queue: K-M updated with E12 correction (see
+harmonic-field-consciousness/paper/bearer_theory_proposed_insertions_fourd.md).
+
+Net position: identity-carrier claim now runs record-modulo-gauge
+(under magnitude payoff, E10c/E11) -> literal body knowledge (under
+orientation-defined payoff, E12). The Law of Absence remains scoped
+and its missing-ingredient question (history-bearing per-pair rival
+removal) open.
