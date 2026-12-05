@@ -195,12 +195,25 @@ scope conditions.
     packet-review closing claim realized with a certified carrier.
     Interface route CLOSED per pre-registered clause; task-based
     relational competence remains the open candidate.
+  - D10 (§5.58, pre-reg 7287048): task-based bearer x substrate
+    transplant — softmax-bandit learner trained on graph-native signal
+    injection (outcome access only) against developed-vs-lesioned
+    substrates. Carrier certified, task obligate (informed 0.40 vs
+    generic 0.07), informed strategies body-dependent (TV 1.0), yet
+    frozen own-pair vs crossed-pair competence did not individuate
+    (0.378 vs 0.319, margin 0.059 < 0.08; 2/4 pairs fail).
+    D10_NULL_RELATIONAL. First non-zero bearer-side inter-body
+    difference in the series (policy_rel_dist 0.44) without functional
+    individuation; x99 replication byte-identical.
 
 ## §6 What died (nulls table)
 Market dynasties (fixed- and rotated-grid), closed-form glory (E1),
 E9/E9b body knobs, B1 transplant, D3 multi-observer, alignment-engine
 Law extension, missing-ingredient transfer D5 (§5.49: per-agent
 permanent fatigue does not copy the Law into competitive engines),
+task-based relational
+competence configuration D10 (§5.58: stationary-action task class does
+not reliably make developed connectivity bearer-load-bearing),
 xi-gap detector claim (adjacent program). Each with the gate that
 killed it.
 
@@ -248,6 +261,7 @@ lane; JSONs under outputs/. Fixed seeds listed per script.
 | bearer constituted by co-evolving W_t (closed loop, W steers development online) | §5.54 D7 | loop live 0.45, carrier amplified (P1 PASS 3/3), yet enacted record hamming 0.0000 across history/seed/loop-on-off; x99 replicated; null scoped to row-sum readout (§5.55) — full L(W) coupling open |
 | carrier certified at full-Laplacian interface | §5.56 D8 | dW 0.0494-0.0499 below 0.05 gate by ~1% (seed-noise collapsed 4x harder — coupling synchronizes); NULL-INTERVENTION, no bearer verdict; relational identity still open |
 | bearer individuation at certified full-Laplacian carrier | §5.57 D9 | P1 PASS 3/3 (dW 0.127, 25x noise margin), yet record hamming 0.0000 across history/seed/loop and cross-fits identical; interface route closed, task-based competence open candidate |
+| task-based relational competence (own vs crossed bearer x substrate) | §5.58 D10 | carrier certified, task obligate, informed strategies body-dependent (TV 1.0); own 0.378 vs crossed 0.319 below locked margin; policy_rel_dist 0.44 = first non-zero bearer delta, no functional individuation; D10_NULL_RELATIONAL, x99 byte-identical |
 | corrected-apparatus substrate routes (fatigue-bearing engine, live drift-gating, perturbation-response) all NULL | §5.50-5.52 | regime with bearer attractor |
 | enacted developmental identity: self-grown + consolidated bearer record | §5.45 | E12-style harness, θ=7, 3 bodies; permanence not acquisition |
 | substrate-side developmental identity NEGATIVE via 4 injection routes | §5.46–5.48, §§5.50–5.52 | regime WITH a bearer attractor; attractor convergence washes path out (route re-tests with corrected apparatus still null; edge-weight carrier STORES history — see §5.53 row — but stays bearer-inert) |

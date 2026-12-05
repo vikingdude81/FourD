@@ -2109,3 +2109,72 @@ Interface-line closure per pre-registered clause: the full-coupling
 interface route is CLOSED (D8 near-miss + D9 certified null). Any further
 relational-identity attempt requires a NEW intervention class —
 task-based competence — not further interface tuning.
+
+
+## 5.58 D10: task-based bearer x substrate transplant — D10_NULL_RELATIONAL (2026-12-05)
+
+D10 is the pre-registered task-based relational test the D9 closure
+clause required: a bearer measure NOT reducible to sign recovery.
+Pre-registration: git `7287048` (module `tegmark_bridge/d10_relational_task.py`
++ locked thresholds/verdict ladder in `D10_DESIGN_NOTE.md`). Smoke runs
+(reduced DEV/EPISODES) were never scored; scored run uses registered
+defaults DEV=2000, EPISODES=300, EVAL_EP=10, SEEDS 9801-9805.
+
+Design: graph-native control task. Substrate W_t evolves by shared
+drives with Hebbian+leak dynamics (BETA_H=2e-4, DECAY_W=5e-4, W<=4);
+body B receives one critical-period goal-region lesion at t=0.4*DEV
+(target node and its 1-hop support ring: every support edge rescaled
+by U[0.3,3.0]); body C = clean control, independent drives. Signal
+injection task x_{t+1}=0.80(x_t - ETA*L(W_t)x_t)+e_a with target
+injection forbidden; reward = energy at the goal node. Learner class:
+softmax bandit over STATIONARY single-injection actions with OUTCOME
+access only (never edge weights), frozen at evaluation. Decisive
+measurement: frozen own-pair vs crossed-pair bearer x substrate
+competency matrix; degree-preserving rewire control; independent
+same-substrate replication; untrained baseline. Structural cull rule
+(pre-task): goal node with <2 W0-support edges — pair 9803 culled.
+
+Carrier stage PASSES: dW = 0.0690/0.2266/0.0521/0.1148 vs seed-noise
+dW_ctrl = 0.0100/0.0099/0.0064/0.0108 (ratios 6.9x/22.9x/8.1x/10.6x);
+liveliness 0.2537-0.2700 all bodies. Task is obligate: informed mean
+competency 0.3994 vs generic baselines 0.0670 (fixed 0.0823,
+round-robin 0.0831, greedy-no-lookahead 0.0357 — all far below);
+untrained 0.0249-0.0762. Z2: informed-action TV across pair = 1.0
+all pairs — informed strategies are body-dependent.
+
+DECISIVE R1 FAILS: own-pair mean 0.3783 vs crossed-pair mean 0.3191,
+margin 0.0592 < locked 0.08; per-pair own>crossed fails on 2/4
+eligible pairs (pair sums, from logged own/crossed values):
+9801 0.5499 vs 0.5987 (reversal: piB underlearned on its own body,
+own 0.1618 vs informed 0.2164, while scoring 0.3823 crossed on A);
+9802 0.8587 vs 0.4087 (clean 2.1x relational positive);
+9804 0.6946 vs 0.6225 (mild positive);
+9805 0.9229 vs 0.9229 (exact tie — lesion did not change which
+stationary action is optimal despite informed-histogram divergence).
+Verdict: D10_NULL_RELATIONAL.
+
+Prediction outcomes (pre-registered): P1 (own>crossed) FAILS at the
+locked margin. P2 (rewiring collapses competence) FAILS — mean rewire
+ratio 0.894 >= 0.80 survives (per-pair ratios 0.100/0.986/1.302/0.977:
+only 9801 collapsed; learned stationary-action value is largely
+preserved under degree-preserving rewiring on this task). P3 HOLDS:
+bearer policies trained on different bodies differ measurably — mean
+policy_rel_dist 0.4416 (range 0.1966-0.5683) — the first non-zero
+bearer-side inter-body difference in the D-series (contrast D9
+hamming 0.0000), but policy individuation did NOT translate into
+functional individuation of frozen competence.
+
+x99 REPLICATION: byte-identical — `outputs/d10_x99_log.txt` diff vs
+local stdout over all body/eligible/SUMMARY lines: zero differences;
+identical verdict D10_NULL_RELATIONAL.
+
+Scope: null at the tested configuration. Action-level body-dependence
+of the OPTIMAL stationary policy was not enforced by the lesion (9805
+tie), and single-learner variance (9801) is material at 4 pairs. The
+result does not refute relational identity; it shows the tested
+stationary-action task class does not reliably make developed
+connectivity bearer-load-bearing. Interface route closed (5.57);
+this task-route configuration is likewise recorded null. Any
+continuation (lesion-certified action-level body dependence,
+multi-learner averaging, non-stationary policy class) requires a NEW
+pre-registration (D10b candidate — not pre-registered).
