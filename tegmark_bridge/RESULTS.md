@@ -1528,3 +1528,35 @@ decays (≈25-step horizon); it cannot carry a 128-agent body identity. This nul
 plus E10c/E12 positives delimit the Q6 cell: foreclosure must be applied at the
 c-channel's dimension and permanence, with an enacted growth rule. No new
 simulations run in this section.
+
+## 5.44 D0 retrospective re-analysis of the lesion/path-dependence suites (2026-12-05)
+
+Zero-new-simulation re-scoring of `outputs/hysteresis_test/` and
+`outputs/criticality_sweep/` with explicit recovery-time accounting, prompted
+by the external review triage (AUDIT_DEVELOPMENTAL sec.7).
+
+1. Path dependence reproduced from raw per-seed data (n=30):
+   clarity_at_lesion ANOVA F=1795.5 (2,27) — direct 0.2415, ramp_up 0.1089,
+   ramp_down 0.2956 — and NEW: d_immediate ANOVA F=1796.1 (2,27)
+   (direct -0.0704, ramp_up -0.0230, ramp_down -0.0465). The lesion RESPONSE
+   is as path-dependent as the pre-lesion state. Direction: bodies ramped UP
+   into fatigue are damaged LEAST by an identical lesion; bodies held flat
+   at final fatigue are damaged MOST. Consistent with something built
+   during the ramp being lesion-protected, and with floor effects in the
+   ramp_down arm; the old scalar clarity metric cannot separate these.
+2. Recovery-time accounting (the NaN the review missed): in the permanence
+   suite all 10/10 lesion runs "recover", but t_recovery = 2998-3000 for 9/10
+   seeds — i.e. exactly at lesion OFFSET. Recovery there is fatigue elasticity
+   at lesion end, not spontaneous repair. The criticality sweep at the same
+   nominal fr≈0.217 (steps=1800, lesion peak inside the known transition
+   band 0.18-0.27) instead reports frac_never_recovered=0.7. The two suites
+   disagree because "recovery" was defined against different baselines and
+   windows; neither suite logged a bearer-channel or structure instrument.
+3. Verdict (reclassification, not refutation): the old lesion/path data
+   support (a) strongly path-dependent STATE differentiation and (b) elastic
+   transient lesions. They contain NO evidence of constitutive permanent
+   developmental change, because no instrument existed that could detect one
+   (scalar clarity + no consolidation state logged). All prior "persistent
+   deficit" wording is reclassified as fatigue-state carryover.
+   Motivating consequence: permanentization threshold + enacted record
+   channel are prerequisites — tested next in D1 (pre-registered 8f089f7).
