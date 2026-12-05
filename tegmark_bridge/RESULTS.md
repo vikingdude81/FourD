@@ -1206,3 +1206,32 @@ grid - engine class is load-bearing for the law itself.
 NEXT (new pre-registration, not goalpost move): a foreign engine with an
 independent formulation of competitive selection (replicator/softmax
 winner-take-all on S3) is the correct next universality test.
+
+## 5.32 Disclosure: withheld forms identified and NEW interfaces predicted (2026-12-05)
+Script disclosure_inverse.py (pre-registered D1-D3). 8-substrate library
+(full600, anti12, del1_s1-s4 incl. unseen-form probe del1_s4, dodeca20,
+dodeca19); four fixed grids G1-G4 (identity + prespecified rotations);
+observations on G1-G3 (seed 9201); G4 withheld; inference by model-based
+simulation of every candidate with DIFFERENT seed (9202 -> cross-seed
+generalization, not run-matching). JSON outputs/disclosure_inverse.json.
+
+RESULTS (TV = total variation on 24-bin occupancy views):
+  D1 IDENTIFICATION: 8/8 exact-label correct (gate 6/8). PASS.
+     Margins: del-family 1.3-2.5; dodeca 0.30; closed forms 0.043.
+  D2 HELD-OUT PREDICTION: mean TV(pred, true G4) 0.0015-0.017 vs
+     library-mean baseline 0.36-0.79 -> 25-500x better (gate 2x). PASS.
+  D3 MULTIPLE OBSERVERS: FALSE/8 -> NULL. A single grid view already
+     identifies this library perfectly (id1 = id3 for all 8); extra
+     observers add nothing when library forms are well-separated.
+     Multiple-observer value should only appear for confusable libraries
+     (open question; the margin structure above shows why).
+del1_s4 probe (form never targeted before): identified as itself and its
+withheld G4 view predicted at TV 0.0015 -- the best held-out score in the
+set. The inverse problem (E8 forward direction) is solvable in this
+regime: interface views carry enough information to reconstruct the
+withheld generating form AND extrapolate to a never-observed interface.
+
+READING: the observation lane now has a POSITIVE result to match its five
+collapses: not only can grids hide forms (E8/Q7c), grids can DISCLOSE
+forms, and form-knowledge transfers across measuring interfaces.
+Three-space separation (P, X, G) gains its inverse-direction evidence.
