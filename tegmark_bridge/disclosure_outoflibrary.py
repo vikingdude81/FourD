@@ -116,7 +116,7 @@ def fit(Q0, obs3, free_q, steps=1200):
         c4 = torch.tensor(GRID_MC[3], dtype=torch.float64, device=DEV)
         m4 = kappa.clamp(0.1, 60) * (c4 @ Qn.T) + alpha
         p4 = torch.softmax(torch.logsumexp(m4, dim=-1), dim=-1).cpu().numpy()
-    return p4, (Q / Q.norm(dim=1, keepdim=True)).cpu().numpy()
+        return p4, Qn.cpu().numpy()
 
 def chamfer(A, B):
     def one(X, Y):
