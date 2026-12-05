@@ -434,8 +434,13 @@ and are NOT to be re-litigated or silently re-interpreted:
     tested knobs (E9/E9b 5.28 logged nulls: no scalar gain or noise
     body forecloses the form; third bearer-independence null with B1,
     E5).
-9. "The Law of Absence applies universally" — OPEN HYPOTHESIS. Never a
-   law claim beyond tested substrates and engine conditions.
+9. "The Law of Absence applies universally" — SCOPED-REFUTED for
+   alignment-coupling dynamics (§5.31: Kuramoto/Vicsek, gap effect zero at
+   every K; M(full)=M(del1) identically). Remaining open domain: other
+   COMPETITIVE-SELECTION engine classes (independent formulations, e.g.
+   replicator/softmax) — the mechanism is rival-removal inside
+   winner-take-all selection, so that is where the universality test
+   belongs. Never a law claim beyond tested substrates AND engine class.
 
 **The three-space separation (now formal).** Structure/dynamics
 X_{t+1}=F_P(X_t,ξ_t); observation y_t=O_G(X_t); invariant measurement
