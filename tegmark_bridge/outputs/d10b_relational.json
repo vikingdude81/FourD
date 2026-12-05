@@ -1,0 +1,608 @@
+{
+ "summary": {
+  "carrier": true,
+  "Z1": true,
+  "Z1b": true,
+  "Z2": true,
+  "R1": true,
+  "n_gated": 5,
+  "own_mean": 0.4203,
+  "cross_mean": 0.3089,
+  "untr_mean": 0.0453,
+  "eff_mean": 0.8845,
+  "rewire_survive_match": true,
+  "own_beats_untr": true,
+  "pol_control_pass": true,
+  "inf_mean": 0.3918,
+  "gen_mean": 0.0944,
+  "tv_mean": 0.7778,
+  "verdict": "D10B_REL_POSITIVE_DEGREE_MEDIATED"
+ },
+ "pairs": {
+  "9801": {
+   "seed": 9801,
+   "gate_pass": false,
+   "flipped": false,
+   "argA": 23,
+   "argB": 23,
+   "argS": 23,
+   "G_oracle": 0.0,
+   "oracle_adv": 0.0,
+   "learner_actions_A": [
+    23,
+    23,
+    1
+   ],
+   "learner_actions_B": [
+    23,
+    1,
+    23
+   ],
+   "liv": [
+    0.254,
+    0.2537,
+    0.2539
+   ],
+   "dW": 0.069,
+   "dW_ctrl": 0.01,
+   "informed": [
+    0.3823,
+    0.2164
+   ],
+   "tv": 1.0,
+   "generic": [
+    0.0568,
+    0.0727,
+    0.0289
+   ],
+   "own_A": [
+    0.3881,
+    0.3881,
+    0.3823
+   ],
+   "own_B": [
+    0.2164,
+    0.1618,
+    0.2164
+   ],
+   "crossed_A": [
+    0.2164,
+    0.2164,
+    0.1618
+   ],
+   "crossed_B": [
+    0.3881,
+    0.3823,
+    0.3881
+   ],
+   "untrained": [
+    0.0296,
+    0.0282
+   ],
+   "rew_ratio_match": 0.9971,
+   "indep_own": 0.3881,
+   "policy_dist_cross": 0.489,
+   "policy_dist_same": 0.2335
+  },
+  "9802": {
+   "seed": 9802,
+   "gate_pass": true,
+   "flipped": true,
+   "argA": 2,
+   "argB": 11,
+   "argS": 11,
+   "G_oracle": 0.106,
+   "oracle_adv": 0.2396,
+   "learner_actions_A": [
+    10,
+    2,
+    10
+   ],
+   "learner_actions_B": [
+    15,
+    11,
+    11
+   ],
+   "liv": [
+    0.2692,
+    0.2629,
+    0.2656
+   ],
+   "dW": 0.2266,
+   "dW_ctrl": 0.0099,
+   "informed": [
+    0.4584,
+    0.488
+   ],
+   "tv": 1.0,
+   "generic": [
+    0.2029,
+    0.1072,
+    0.0311
+   ],
+   "own_A": [
+    0.4241,
+    0.4584,
+    0.4241
+   ],
+   "own_B": [
+    0.4346,
+    0.488,
+    0.488
+   ],
+   "crossed_A": [
+    0.2091,
+    0.2208,
+    0.2091
+   ],
+   "crossed_B": [
+    0.1996,
+    0.2465,
+    0.2465
+   ],
+   "untrained": [
+    0.0261,
+    0.0361
+   ],
+   "rew_ratio_match": 0.9876,
+   "indep_own": 0.4241,
+   "policy_dist_cross": 0.4345,
+   "policy_dist_same": 0.1767
+  },
+  "9804": {
+   "seed": 9804,
+   "gate_pass": false,
+   "flipped": true,
+   "argA": 10,
+   "argB": 4,
+   "argS": 10,
+   "G_oracle": 0.0138,
+   "oracle_adv": 0.0361,
+   "learner_actions_A": [
+    10,
+    10,
+    10
+   ],
+   "learner_actions_B": [
+    4,
+    4,
+    10
+   ],
+   "liv": [
+    0.2596,
+    0.2598,
+    0.2552
+   ],
+   "dW": 0.0521,
+   "dW_ctrl": 0.0064,
+   "informed": [
+    0.4897,
+    0.2049
+   ],
+   "tv": 1.0,
+   "generic": [
+    0.0278,
+    0.0375,
+    0.0244
+   ],
+   "own_A": [
+    0.4897,
+    0.4897,
+    0.4897
+   ],
+   "own_B": [
+    0.2049,
+    0.2049,
+    0.1774
+   ],
+   "crossed_A": [
+    0.1774,
+    0.1774,
+    0.1774
+   ],
+   "crossed_B": [
+    0.4451,
+    0.4451,
+    0.4897
+   ],
+   "untrained": [
+    0.0249,
+    0.0239
+   ],
+   "rew_ratio_match": 0.9993,
+   "indep_own": 0.4897,
+   "policy_dist_cross": 0.5599,
+   "policy_dist_same": 0.1169
+  },
+  "9805": {
+   "seed": 9805,
+   "gate_pass": true,
+   "flipped": true,
+   "argA": 5,
+   "argB": 7,
+   "argS": 5,
+   "G_oracle": 0.0162,
+   "oracle_adv": 0.1053,
+   "learner_actions_A": [
+    5,
+    5,
+    5
+   ],
+   "learner_actions_B": [
+    5,
+    5,
+    7
+   ],
+   "liv": [
+    0.268,
+    0.2628,
+    0.27
+   ],
+   "dW": 0.1148,
+   "dW_ctrl": 0.0108,
+   "informed": [
+    0.499,
+    0.4562
+   ],
+   "tv": 1.0,
+   "generic": [
+    0.0417,
+    0.115,
+    0.0585
+   ],
+   "own_A": [
+    0.499,
+    0.499,
+    0.499
+   ],
+   "own_B": [
+    0.4239,
+    0.4239,
+    0.4562
+   ],
+   "crossed_A": [
+    0.4239,
+    0.4239,
+    0.4239
+   ],
+   "crossed_B": [
+    0.499,
+    0.499,
+    0.3207
+   ],
+   "untrained": [
+    0.0407,
+    0.0762
+   ],
+   "rew_ratio_match": 1.0,
+   "indep_own": 0.499,
+   "policy_dist_cross": 0.2097,
+   "policy_dist_same": 0.1147
+  },
+  "9806": {
+   "seed": 9806,
+   "gate_pass": true,
+   "flipped": true,
+   "argA": 15,
+   "argB": 8,
+   "argS": 8,
+   "G_oracle": 0.0218,
+   "oracle_adv": 0.1071,
+   "learner_actions_A": [
+    15,
+    15,
+    15
+   ],
+   "learner_actions_B": [
+    12,
+    8,
+    8
+   ],
+   "liv": [
+    0.2602,
+    0.2537,
+    0.2619
+   ],
+   "dW": 0.1461,
+   "dW_ctrl": 0.0087,
+   "informed": [
+    0.3992,
+    0.5019
+   ],
+   "tv": 1.0,
+   "generic": [
+    0.0318,
+    0.1765,
+    0.0701
+   ],
+   "own_A": [
+    0.3992,
+    0.3992,
+    0.3992
+   ],
+   "own_B": [
+    0.3384,
+    0.5019,
+    0.5019
+   ],
+   "crossed_A": [
+    0.3311,
+    0.3311,
+    0.3311
+   ],
+   "crossed_B": [
+    0.2497,
+    0.3557,
+    0.3557
+   ],
+   "untrained": [
+    0.0629,
+    0.0772
+   ],
+   "rew_ratio_match": 0.9234,
+   "indep_own": 0.3992,
+   "policy_dist_cross": 0.3052,
+   "policy_dist_same": 0.1985
+  },
+  "9807": {
+   "seed": 9807,
+   "gate_pass": true,
+   "flipped": true,
+   "argA": 21,
+   "argB": 18,
+   "argS": 18,
+   "G_oracle": 0.0124,
+   "oracle_adv": 0.0894,
+   "learner_actions_A": [
+    21,
+    21,
+    18
+   ],
+   "learner_actions_B": [
+    18,
+    18,
+    18
+   ],
+   "liv": [
+    0.2544,
+    0.2443,
+    0.2585
+   ],
+   "dW": 0.2815,
+   "dW_ctrl": 0.0068,
+   "informed": [
+    0.3305,
+    0.4444
+   ],
+   "tv": 1.0,
+   "generic": [
+    0.0982,
+    0.1378,
+    0.0248
+   ],
+   "own_A": [
+    0.3305,
+    0.3305,
+    0.3057
+   ],
+   "own_B": [
+    0.4444,
+    0.4444,
+    0.4444
+   ],
+   "crossed_A": [
+    0.2903,
+    0.2903,
+    0.4444
+   ],
+   "crossed_B": [
+    0.3057,
+    0.3057,
+    0.3057
+   ],
+   "untrained": [
+    0.0252,
+    0.0245
+   ],
+   "rew_ratio_match": 1.0028,
+   "indep_own": 0.3057,
+   "policy_dist_cross": 0.3131,
+   "policy_dist_same": 0.1584
+  },
+  "9808": {
+   "seed": 9808,
+   "gate_pass": false,
+   "flipped": false,
+   "argA": 3,
+   "argB": 3,
+   "argS": 3,
+   "G_oracle": -0.0,
+   "oracle_adv": -0.0,
+   "learner_actions_A": [
+    3,
+    7,
+    3
+   ],
+   "learner_actions_B": [
+    7,
+    3,
+    7
+   ],
+   "liv": [
+    0.2627,
+    0.2529,
+    0.2636
+   ],
+   "dW": 0.2184,
+   "dW_ctrl": 0.0067,
+   "informed": [
+    0.2925,
+    0.4167
+   ],
+   "tv": 0.0,
+   "generic": [
+    0.3019,
+    0.1605,
+    0.0152
+   ],
+   "own_A": [
+    0.2925,
+    0.2801,
+    0.2925
+   ],
+   "own_B": [
+    0.3237,
+    0.4167,
+    0.3237
+   ],
+   "crossed_A": [
+    0.4167,
+    0.3237,
+    0.4167
+   ],
+   "crossed_B": [
+    0.2801,
+    0.2925,
+    0.2801
+   ],
+   "untrained": [
+    0.015,
+    0.0154
+   ],
+   "rew_ratio_match": 0.9933,
+   "indep_own": 0.2801,
+   "policy_dist_cross": 0.2777,
+   "policy_dist_same": 0.2259
+  },
+  "9809": {
+   "seed": 9809,
+   "gate_pass": false,
+   "flipped": false,
+   "argA": 1,
+   "argB": 1,
+   "argS": 1,
+   "G_oracle": 0.0,
+   "oracle_adv": 0.0,
+   "learner_actions_A": [
+    1,
+    1,
+    14
+   ],
+   "learner_actions_B": [
+    1,
+    1,
+    1
+   ],
+   "liv": [
+    0.252,
+    0.2469,
+    0.2544
+   ],
+   "dW": 0.1069,
+   "dW_ctrl": 0.006,
+   "informed": [
+    0.3998,
+    0.3181
+   ],
+   "tv": 0.0,
+   "generic": [
+    0.0833,
+    0.0968,
+    0.0254
+   ],
+   "own_A": [
+    0.3998,
+    0.3998,
+    0.3172
+   ],
+   "own_B": [
+    0.3181,
+    0.3181,
+    0.3181
+   ],
+   "crossed_A": [
+    0.3181,
+    0.3181,
+    0.2937
+   ],
+   "crossed_B": [
+    0.3998,
+    0.3998,
+    0.3998
+   ],
+   "untrained": [
+    0.0248,
+    0.026
+   ],
+   "rew_ratio_match": 0.7551,
+   "indep_own": 0.3998,
+   "policy_dist_cross": 0.2102,
+   "policy_dist_same": 0.1428
+  },
+  "9810": {
+   "seed": 9810,
+   "gate_pass": true,
+   "flipped": true,
+   "argA": 16,
+   "argB": 17,
+   "argS": 16,
+   "G_oracle": 0.0062,
+   "oracle_adv": 0.0864,
+   "learner_actions_A": [
+    3,
+    16,
+    18
+   ],
+   "learner_actions_B": [
+    17,
+    17,
+    17
+   ],
+   "liv": [
+    0.2596,
+    0.2521,
+    0.2624
+   ],
+   "dW": 0.202,
+   "dW_ctrl": 0.0103,
+   "informed": [
+    0.3624,
+    0.3917
+   ],
+   "tv": 1.0,
+   "generic": [
+    0.3254,
+    0.1558,
+    0.042
+   ],
+   "own_A": [
+    0.3618,
+    0.3624,
+    0.351
+   ],
+   "own_B": [
+    0.3917,
+    0.3917,
+    0.3917
+   ],
+   "crossed_A": [
+    0.1632,
+    0.3794,
+    0.2999
+   ],
+   "crossed_B": [
+    0.2019,
+    0.2019,
+    0.2019
+   ],
+   "untrained": [
+    0.0395,
+    0.0445
+   ],
+   "rew_ratio_match": 0.9996,
+   "indep_own": 0.3618,
+   "policy_dist_cross": 0.3383,
+   "policy_dist_same": 0.1838
+  }
+ }
+}

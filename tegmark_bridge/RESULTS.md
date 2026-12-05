@@ -2234,3 +2234,46 @@ lock-in, and use the delta-min degree-preserving rewire with matched
 ratios. L5 audit-path query from the reviewer resolved: corrected
 receipts live at harmonic-field-consciousness root AUDIT_NOV2026.md
 and paper/l5_*.md (not probes/results/).
+
+
+## 5.60 D10b: oracle-gated relational test — POSITIVE, degree-mediated (2026-12-05)
+
+Pre-registration `e4e3c7d` (three registered deltas only, per §5.59
+diagnosis: B1 pre-task stationary-action oracle gate with GATE_ADV=0.08
+and argmax-flip requirement over fixed candidate seeds 9801-9810; B2
+three learners per body + epsilon-greedy 0.25; B3 delta-min
+degree-preserving rewire with matched denominators). Scored defaults
+as D10 (DEV=2000, EPISODES=300, EVAL_EP=10).
+
+Gate at scored scale reproduced the §5.59 retro exactly on the
+overlapping seeds (9801 no-flip FAIL, 9802 adv 0.2396 PASS, 9804 adv
+0.0361 FAIL, 9805 adv 0.1053 PASS) and newly admitted 9806 (0.1071),
+9807 (0.0894), 9810 (0.0864); 9808/9809 no-flip FAIL; 9803 culled.
+5 gated pairs >= required 3. Instrument validated by pre-run agreement.
+
+RESULT: R1 PASS — first certified bearer x substrate RELATIONAL
+IDENTITY in the D-series. own_mean 0.4203 vs crossed_mean 0.3089,
+aggregate margin 0.1114 >= locked 0.08, and every gated pair strictly
+own > crossed (per-pair margins 0.2309 / 0.0351 / 0.0976 / 0.0596 /
+0.1337). Untrained 0.0453 << own (own_beats_untr). Policy-distance
+control passes on every gated pair (cross-body 0.21-0.43 vs
+same-substrate learner control 0.11-0.20). Realization efficiency
+mean 0.8845: learners captured ~88% of the oracle-certified task
+headroom; the §5.59 lock-in failure mode is largely fixed (9805
+margin now positive 0.0351, eff 0.333 — one B-learner still locked
+on the shared action 5; 9810 eff 1.547).
+
+ATTRIBUTION (registered, not post-hoc): matched rewire ratios
+0.9876 / 1.0000 / 0.9234 / 1.0028 / 0.9996, mean 0.9827 >= 0.80 ->
+D10B_REL_POSITIVE_DEGREE_MEDIATED. Frozen greedy competence survives
+delta-min degree-preserving configuration rewiring essentially
+intactly: the developed connectivity that bearers are relationally
+bound to rides on the weighted-degree/coarse distribution, not exact
+edge placement. Contrast D9, where the same class of rewiring
+preserved SIGN recovery; here it preserves TASK competence — the
+relational identity is of the coarse weight distribution.
+
+x99 replication: gate/body/summary lines IDENTICAL. Artifacts
+d10b_log.txt, d10b_relational.json, d10b_artifacts.npz (all W matrices
+and learner biases per C3), d10b_run_stdout.txt, d10b_x99_log.txt.
+
