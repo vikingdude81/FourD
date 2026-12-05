@@ -25,6 +25,12 @@ CELLS (pre-registered; seeds 3 x body seeds 9401..9403):
  C6 c learned on body s, tested on body with 25% signs flipped (partial)
 VERDICT DEV_IDENTITY: per-seed M(C5)>0.7 AND M(C4)<0.35 AND M(C3)>0.7
   -> bearer-specific developmental identity POSITIVE in FourD.
+
+E10b (this file, 2026-12-05) = bug fixes only, gates unchanged: C4 wired
+as s*c_wrong per pre-registered intent (E10 scored the wrong-body record
+against its own training body); hill-climb probes paired via common random
+numbers (identical policy, reduced measurement noise). Output goes to
+outputs/e10b_body_signs.json; E10 original null preserved.
 """
 import sys, os, inspect, textwrap, json
 import numpy as np
@@ -76,33 +82,37 @@ def run(P, body_seed, policy_fn, seed, signs=None):
             Ms.append(eng.u_t.mean(0).norm().item())
     return float(np.mean(Ms)), c
 
+def paired_probes(eng, effA, effB):
+    """Common-random-numbers paired probes: both configurations probed from
+    the identical state with the identical RNG stream (E10b fix: same policy,
+    less measurement noise)."""
+    saved = (eng.u_t.clone(), eng.fatigue.clone(), eng.step_count)
+    rng_state = torch.random.get_rng_state()
+    cuda_state = torch.cuda.get_rng_state_all() if torch.cuda.is_available() else None
+    def probe(eff):
+        eng.agent_sign = torch.tensor(eff, dtype=torch.float32, device=DEV)
+        ms = []
+        for _ in range(PROBE):
+            eng.step(); ms.append(eng.u_t.mean(0).norm().item())
+        return float(np.mean(ms))
+    mA = probe(effA)
+    eng.u_t, eng.fatigue, eng.step_count = saved
+    torch.random.set_rng_state(rng_state)
+    if cuda_state is not None: torch.cuda.set_rng_state_all(cuda_state)
+    mB = probe(effB)
+    eng.u_t, eng.fatigue, eng.step_count = saved
+    torch.random.set_rng_state(rng_state)
+    if cuda_state is not None: torch.cuda.set_rng_state_all(cuda_state)
+    return mA, mB
+
 def hillclimb(eng, c, signs, seed):
     g = torch.Generator(device=DEV); g.manual_seed(seed + int(eng.step_count))
     i = int(torch.randint(0, N, (1,), generator=g, device=DEV).item())
     c_try = c.copy(); c_try[i] *= -1
-    eng.agent_sign = torch.tensor(c_try * signs, dtype=torch.float32, device=DEV)
-    M0 = probe_M(eng, c_try * signs, seed)
-    if M0 > current_probe(eng, c * signs, seed):
-        return c_try, M0
+    m_try, m_cur = paired_probes(eng, c_try * signs, c * signs)
+    if m_try > m_cur:
+        return c_try, m_try
     return c, None
-
-def probe_M(eng, eff_signs, seed):
-    saved_u = eng.u_t.clone(); saved_f = eng.fatigue.clone(); saved_t = eng.step_count
-    eng.agent_sign = torch.tensor(eff_signs, dtype=torch.float32, device=DEV)
-    ms = []
-    for _ in range(PROBE):
-        eng.step(); ms.append(eng.u_t.mean(0).norm().item())
-    eng.u_t = saved_u; eng.fatigue = saved_f; eng.step_count = saved_t
-    return float(np.mean(ms))
-
-def current_probe(eng, eff_signs, seed):
-    saved = (eng.u_t.clone(), eng.fatigue.clone(), eng.step_count)
-    eng.agent_sign = torch.tensor(eff_signs, dtype=torch.float32, device=DEV)
-    ms = []
-    for _ in range(PROBE):
-        eng.step(); ms.append(eng.u_t.mean(0).norm().item())
-    eng.u_t, eng.fatigue, eng.step_count = saved
-    return float(np.mean(ms))
 
 # --- substrate: dodeca19 (same construction as B4) ---
 phi = (1 + 5 ** 0.5) / 2
@@ -135,7 +145,7 @@ print("CALIB:", json.dumps(cal))
 ok = all(v["C2_open_naive"] > 0.7 and v["C1_repel_naive"] < 0.30 for v in cal.values())
 if not ok:
     print("CALIBRATION FAIL: naive open/repeller contrast not achieved -> logged null")
-    json.dump({"calib": cal}, open(os.path.join(ROOT, "tegmark_bridge", "outputs", "e10_body_signs.json"), "w"), indent=1)
+    json.dump({"calib": cal}, open(os.path.join(ROOT, "tegmark_bridge", "outputs", "e10b_body_signs.json"), "w"), indent=1)
     sys.exit(2)
 
 res = {}
@@ -151,7 +161,7 @@ for bs in BODY_SEEDS:
     _, c_wrong = run(P19, bs + 100, hillclimb, 9201, signs=sp)
     # proper C4/C5/C6: freeze policy: effective signs = c*sgn; a bearer record
     # learned on the wrong body mismatches wherever the bodies differ:
-    r["C4"] = run(P19, bs, None, 9202, signs=sp * c_wrong)[0]
+    r["C4"] = run(P19, bs, None, 9202, signs=s * c_wrong)[0]  # E10b fix: wrong-body record against body s
     r["C5"] = run(P19, bs, None, 9202, signs=s * c_learned)[0]
     s6 = s.copy(); flip = np.random.RandomState(bs + 7).choice(N, N // 4, replace=False); s6[flip] *= -1
     r["C6_25pct_body_shift"] = run(P19, bs, None, 9202, signs=s6 * c_learned)[0]
@@ -162,4 +172,4 @@ for bs in BODY_SEEDS:
 dv = all(res[bs]["C5"] > 0.7 and res[bs]["C4"] < 0.35 and res[bs]["C3"] > 0.7 for bs in BODY_SEEDS)
 print("DEV_IDENTITY:", "POSITIVE" if dv else "not met")
 json.dump({"calib": cal, "cells": res, "dev_identity": dv},
-          open(os.path.join(ROOT, "tegmark_bridge", "outputs", "e10_body_signs.json"), "w"), indent=1)
+          open(os.path.join(ROOT, "tegmark_bridge", "outputs", "e10b_body_signs.json"), "w"), indent=1)
