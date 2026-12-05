@@ -277,3 +277,26 @@ Expected: seed-deterministic numbers within ±0.1 z on reruns (fixed seeds).
    co-rotating frame the form survives every rotation tested (≤180°).
 8. Horizon-conditioned states (random60) mean any label at 1000 steps needs
    the 4000-step check.
+
+## D-series (developmental architecture, 2026-12-05): ledger + run commands
+
+Full sections in RESULTS.md 5.44-5.61. Modules d0..d10c in tegmark_bridge/.
+All D-series artifacts (json/npz/logs incl x99) are force-committed under
+tegmark_bridge/outputs/ (d10b_artifacts.npz, d10c_carrier.json etc.).
+
+.venv/Scripts/python.exe tegmark_bridge/d1_enacted.py        # 5.45 ENACTED_IDENTITY 3/3
+.venv/Scripts/python.exe tegmark_bridge/d6_round.py          # 5.53 D6a EDGE-MEMORY POSITIVE
+.venv/Scripts/python.exe tegmark_bridge/d7_closed_loop.py    # 5.54 D7_NULL (row-sum readout scope)
+.venv/Scripts/python.exe tegmark_bridge/d8_laplacian_substrate.py  # 5.56 NULL-INTERVENTION
+.venv/Scripts/python.exe tegmark_bridge/d9_history_certify.py # 5.57 D9_NULL (carrier certified, bearer-inert)
+.venv/Scripts/python.exe tegmark_bridge/d10_relational_task.py  # 5.58 D10_NULL_RELATIONAL
+.venv/Scripts/python.exe tegmark_bridge/d10b_relational_task.py # 5.60 D10B_REL_POSITIVE (R1 margin .1114)
+.venv/Scripts/python.exe tegmark_bridge/d10c_rewire_carrier.py  # 5.61 DEGREE-PLACEMENT CARRIER (loads d10b artifacts)
+
+Pre-registrations: D10 chain in D10_DESIGN_NOTE.md (7287048, e4e3c7d, e595d05).
+x99 replication: all D-series pure-numpy runs bit-identical or within tol on
+~/research/fourd (torch arms use ~/research/torchvenv).
+Headline: D10b first certified bearer-substrate relational identity
+(own .4203 vs crossed .3089); D10c localizes storage to per-node
+weighted-degree placement (E-arm collapse .1158, S-arm hold .9827).
+D-arc attribution question closed at this resolution.
