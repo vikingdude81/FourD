@@ -442,8 +442,18 @@ and are NOT to be re-litigated or silently re-interpreted:
    Confirmed domain currently: FourD-class fatigue-steered engines
    (per-agent x per-subject history-bearing rival removal). The
    competitive-selection generalization is UNCONFIRMED, not refuted —
-   what extra ingredient the cascade needs is unidentified. Never a law
-   claim beyond tested substrates AND engine class.
+   what extra ingredient the cascade needs is unidentified. D5 (§5.49)
+   then tested the §5.39-named ingredient directly (per-agent x per-
+   subject PERMANENT fatigue added to the density-discount engine,
+   arms isolating permanence and per-agent-ness, identical gates,
+   X99 bit-identical replication): all 10 arms LAW_NOT_COPIED,
+   agent_perm dM <= +0.004 — MECHANISM_NOT_CONFIRMED. The named
+   channel is NOT the sufficient ingredient; the competitive-engine
+   line is CLOSED by pre-registered goalpost discipline; what FourD
+   additionally uses remains unidentified (remaining candidates:
+   substrate/basin co-evolution under fatigue, basin reassignment
+   semantics). Never a law claim beyond tested substrates AND engine
+   class.
 
 **The three-space separation (now formal).** Structure/dynamics
 X_{t+1}=F_P(X_t,ξ_t); observation y_t=O_G(X_t); invariant measurement

@@ -87,11 +87,69 @@ scope conditions.
   not an identity limit. Trajectory (C3 fit 0.36–0.44) still lags
   frozen competence (0.68–0.75).
 
+## §5.5 The developmental arc: where does history live? (D-series, §§5.43–5.48)
+- Question: can a system's history be PHYSICALLY incorporated into the
+  structure through which it continues (substrate-side developmental
+  identity), or only stored in an acquired record?
+- D0 (§5.44) retrospective: path dependence is real and strong
+  (clarity-at-lesion ANOVA F=1795.5, p~1e-29; lesion-hour clarity
+  ramp_up 0.109 / direct 0.242 / ramp_down 0.296) — but earlier
+  "persistent deficit" language was largely fatigue-state carryover
+  (t_recovery 2998–3000 at lesion offset, 9/10 seeds).
+- D1 (§5.45) ENACTED_IDENTITY POSITIVE 3/3: the hill-climber is removed;
+  each slot grows its own value from proprioceptive success (eligibility
+  trace) and COMMITS at a consolidation threshold (θ=7). Frozen record:
+  own-body fit 0.839–0.848, wrong-body 0.000, gauge-mirror −c 0.000
+  (orientation-defined payoff from E12). Threshold ablation: the
+  threshold is load-bearing for PERMANENCE, not acquisition — 2000
+  threshold-off steps churn 33,198 flips vs 293 committed; Θ =
+  permanence, not acquisition.
+- D2 (§5.46) substrate-side NEGATIVE: substrate develops in-lifetime
+  (use-driven node drift, far-field addition, consolidation freeze);
+  bearer-lesion histories leave final node-set displacement
+  0.0097–0.0098, >>10× below the 0.05 individuation gate. Transplant
+  battery locates the information: developed bearer + fresh substrate
+  fit 0.858; fresh bearer + developed substrate fit 0.0.
+- D2b control: removing consolidation entirely (never-freezing
+  substrate) doubles the residual path difference (0.0177–0.0183) but
+  never individuates; consolidation also stabilizes function
+  (fit 0.843 vs 0.820).
+- D4 (§5.47) gate-order NULL: early-heavy vs late-heavy spectral gating
+  under an identical 1400-step budget on the never-freezing substrate
+  gives Δfit 0.0000 and displacement 0.0000 — byte-identical arms.
+- D3 (§5.48) permanent body-side damage NULL: permanent gain loss
+  (0.25) for a fixed 20% agent subset from step 500 — the enacted
+  bearer re-converges (acc 1.000) and the substrate displacement is
+  0.0080–0.0081; cross-hosting penalty 0.0019.
+- CLOSURE (§5.48): four injection routes — bearer-path history (D2),
+  maximal plasticity (D2b), gate order (D4), permanent body-side
+  damage (D3) — all wash out through ONE mechanism: ATTRACTOR
+  CONVERGENCE. The bearer endpoint (c·signs fixed point) determines the
+  terminal cloud configuration; residual path differences never exceed
+  ~0.018. In this regime the substrate is a convergent organ, not a
+  memory: developmental identity is carried by the BEARER RECORD (D1).
+- Scope condition: all four failures occur where a bearer attractor
+  exists. The attractor-free regime is interrogated by D5 (§5.49):
+  per-agent × per-subject PERMANENT fatigue (the §5.39 named missing
+  ingredient) added to the foreign competitive engine —
+  MECHANISM_NOT_CONFIRMED: all 10 arms LAW_NOT_COPIED, agent_perm ΔM
+  ≤ +0.004 (vs 0.70 gate), though per-agent history does lift M(full)
+  from 0.014 (shared-rho anti-concentration) to noise-floor 0.085-0.088.
+  Controls (permanence-alone, per-agent-transient) pass as predicted;
+  X99 Linux lane reproduces every cell bit-identically. The
+  competitive-engine line closes here (pre-registered goalpost
+  discipline): the Law's confirmed domain is FOURD-CLASS FATIGUE-
+  STEERED engines; generalization UNCONFIRMED, and the missing-
+  ingredient hypothesis itself is now NOT CONFIRMED — what FourD
+  additionally uses remains unidentified.
+
 ## §6 What died (nulls table)
 Market dynasties (fixed- and rotated-grid), closed-form glory (E1),
 E9/E9b body knobs, B1 transplant, D3 multi-observer, alignment-engine
-Law extension, xi-gap detector claim (adjacent program). Each with the
-gate that killed it.
+Law extension, missing-ingredient transfer D5 (§5.49: per-agent
+permanent fatigue does not copy the Law into competitive engines),
+xi-gap detector claim (adjacent program). Each with the gate that
+killed it.
 
 ## §7 Related work
 - Structural graph control / network synchronizability (removal of
@@ -132,3 +190,5 @@ lane; JSONs under outputs/. Fixed seeds listed per script.
 | body-specific record ~18x | §5.33-5.35 | 3 bodies, counterfactual-probe learning |
 | record = gauge class (payoff-relative) | §5.35, 5.41 | ANY substrate with magnitude payoff; chiral substrate does not rescue |
 | literal body knowledge learnable under orientation-defined payoff | §5.42 | chiral substrate, γ-clamped fitness, one seed/body |
+| enacted developmental identity: self-grown + consolidated bearer record | §5.45 | E12-style harness, θ=7, 3 bodies; permanence not acquisition |
+| substrate-side developmental identity NEGATIVE via 4 injection routes | §5.46–5.48 | regime WITH a bearer attractor; attractor convergence washes path out |
