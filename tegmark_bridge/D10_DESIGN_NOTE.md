@@ -112,3 +112,55 @@ completed memory-encoding implementation; do not cite as results).
 - HELIOS transfer entropy as evidence (implementation inadequate).
 - Reviewer's G7/L5 chart values were approximations; canonical numbers
   are the ones above from committed files.
+
+## Consolidated-review round (2026-12-05, share t_6b14744be28…, 20,201 chars)
+
+Reviewer produced a combined D8–D9 + repo-scan summary. Its D8–D9
+numbers match our committed artifacts exactly (dW 0.1267–0.1271,
+controls 0.0047–0.0053, 24–27x, cross-fit 0.8524, g_rew 0.0011).
+Reviewer noted x99 replication pending at retrieval; CONFIRMED as of
+FourD 5525f30. Newly adopted constraints:
+
+C1. Interface scale invariance. D8/D9 normalize `Lhat = L/max(deg)`,
+    so `Lhat(aW) ~= Lhat(W)` for any a>0: the ACCUMULATED AMOUNT of
+    historical weight is quotiented out by the interface. D10 must
+    either use a scale-aware readout (unnormalized L, or fixed
+    reference scale) or explicitly state the equivalence class it
+    tests. Three-level taxonomy adopted: stored information (full W_t
+    history) / accessible information (what the interface transmits) /
+    constitutive information (what competency requires).
+
+C2. Graph-native state evolution as the candidate substrate loop:
+    `x_{t+1} = x_t - eta*L(W_t)*x_t + B*a_t` — bearer-selected actions
+    drive an independently evolving network state (signal
+    transmission / synthesis / control through the developed network),
+    replacing preference-only steering.
+
+C3. Artifact requirement: D9 JSON holds summary metrics only, no full
+    W matrices. D10 runs must archive W_t, bearer records, initial
+    conditions, seeds and trajectories; D9 substrates cannot be reused
+    for transplants.
+
+C4. THIRD recurrence of the withdrawn L5 sign, rejected again with
+    receipts: consolidated review §4.3 cites record-erasure ΔNLL
+    −0.26375, "causally active but costly", "grown-in worse overall".
+    All three are struck-through padding artifacts per the
+    CORRECTION 2026-11-11 header of
+    `l5_memory_construction_order_report.md`: pad = id 0 scored on
+    15.4% of targets. Real tokens: M3 grown-in ΔNLL **+0.037**
+    canonical, **+0.052 [+0.032, +0.092] over 15 seeds, 15/15
+    DEPENDS_ON_RECORD** — erasure HURTS; the grown-in record is
+    load-bearing. Corrected sign STRENGTHENS the P3 construction-order
+    precedent. The L5 friction profile (M3 L0 −1.48, L3 +0.96) stands:
+    independent instrument, pad-free, re-verified this round.
+
+Re-verified this round: G7 K2 record-wipe identity control (518 cells,
+max |advantage| = 0.0); G7 day trajectory +0.439 → −0.229 (D≈60–105)
+→ +0.4368/+0.4382/+0.4404 at 200/400/600; Constitutive GPT
+write-freeze ablation-to-chance gate.
+
+Reviewer's proposed D10 protocol (gate-zero foreclosure before bearer
+training; own/crossed bearer×substrate transplant matrix with frozen
+learning at evaluation; untrained-bearer baseline; construction-order
+extension kept separate) is consistent with items 1–5 above and is
+adopted as the pre-registration skeleton.
