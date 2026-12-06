@@ -302,3 +302,69 @@ VERDICT LADDER (registered, in order):
     investigate before any claim)
 
 D10C_LIMIT smoke mode never scored. No seed/pair selection changes.
+
+
+---
+
+PRE-REGISTRATION — D11 (locked 2026-12-05, before any scored run)
+
+Question: does frozen learned competency PERSIST through deep substrate
+turnover while the bearer keeps working — and is that persistence bound
+to the degree-placement carrier identified by D10c?
+
+Zero re-development: load archived D10b substrates (WA/WB) and frozen
+learner biases from d10b_artifacts.npz only. Pairs: the five D10b gated
+pairs 9802/9805/9806/9807/9810. Geometry, targets, eta, greedy evaluate,
+own-score denominators identical to D10b/D10c. EVAL_EP=10, EP=100.
+
+REGISTERED DESIGN HISTORY (all smoke-only, never scored):
+ - v1 node-replacement turnover (replace each node's incident edges,
+   preferring non-current partners) failed instrument checks: partner
+   weight inflation broke weighted degrees (deg_rel ~0.6) and it
+   collapsed competency faster than the scramble arm. Abandoned.
+ - Sparsification (drop weights below global median, run turnover on the
+   sparse substrate) was probed and REJECTED: competency of 9805
+   collapses in the sparse regime (ratio 0.03 at light turnover). Abandoned.
+ - Probe: the exact delta-min 2-swap walk saturates support turnover at
+   0.04-0.16 on these dense developed substrates regardless of budget
+   (few free non-adjacent slots survive exact degree preservation), and
+   valid-swap density saturates near churn ~1.6 at 1536x attempt depth.
+   D11 therefore measures depth as CHURN (valid swaps per support edge)
+   on the FULL substrate, not support turnover, and gates it.
+
+MECHANISM: repeated delta-min 2-swaps, verbatim D10b B3 / D10c S loop,
+attempt budget 3*r*m0 at stages r = 1, 8, 64, 512 (m0 = initial support
+size; r=1 = exactly the D10b budget 3*m0). Weighted-degree deviation
+asserted < 1e-9 after every stage.
+
+ARMS (body A primary; body B for X symmetry; rng seeds fixed):
+  T-DEV  bearer at work: before each swap stage, development runs under
+         the frozen policy mixture's greedy routine (DEV_T=5 episodes =
+         500 steps per stage; total 2000 steps = D10b lifetime
+         development): W += BETA_H*outer(x,x) - DECAY_W*W, clip [0,4].
+         rng seed+111.
+  T-NO   turnover only, no development. rng seed+81 (D10c S rng).
+  T-X    matched-attempt-budget destroyer: same stage budgets, whole
+         edge weights relocated to new non-adjacent partners WITHOUT
+         degree compensation. rng seed+91 body A, seed+124 body B.
+         Ratio_X = min over bodies.
+
+LOCKED GATES (final stage r=512, means over the five gated pairs):
+  R3a INSTRUMENT-DEPTH    mean churn(T-NO, r=512) >= 1.0
+  R3b INSTRUMENT-REPRO    |ratio(T-NO, r=1) - stored d10b
+                          rew_ratio_match| <= 0.001 for EVERY pair
+  R1  PERSISTENCE         mean ratio(T-DEV, r=512) >= 0.80
+  R2  CARRIER-DEPENDENCE  mean ratio(T-X,   r=512) <  0.80
+HOLD = 0.80 (inherited).
+
+VERDICT LADDER (registered, in order):
+  not R3a or not R3b   -> D11_INSTRUMENT_NULL_TURNOVER
+  R1 and R2            -> D11_PERSISTENCE_DEGREE_LOCKED
+  not R1               -> D11_NULL_TURNOVER
+  R1 and not R2        -> D11_TURNOVER_INSENSITIVE
+
+Descriptive only: ratio and sup_turn trajectories over r, churn
+trajectories, deg_rel per arm, spectral rel-dist (expected to
+mis-rank damage per D10c). D11_LIMIT smoke mode never scored. No
+seed/pair/threshold changes after scoring. x99 replication expected
+byte-identical on pair|SUMMARY lines.
