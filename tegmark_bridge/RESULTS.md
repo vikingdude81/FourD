@@ -2319,3 +2319,69 @@ crossed) is the bearer's fit to that code.
 
 x99 replication: SUMMARY byte-identical (`d10c_x99_log.txt`).
 Artifacts: outputs/d10c_carrier.json, d10c_log.txt, d10c_x99_log.txt.
+
+
+## 5.62 D11 — persistence: frozen competency under deep degree-preserving substrate turnover (D11_PERSISTENCE_DEGREE_LOCKED)
+
+Pre-reg `1ab49b8`. Question: does the D10b/D10c carrier support PERSISTENCE —
+does frozen learned competency survive substantive substrate turnover while
+the bearer keeps working, and is that survival bound to the degree-placement
+carrier? Zero re-development (D10b artifacts + frozen learners only); the
+five gated pairs; greedy evaluate, same denominators.
+
+Instrument history (registered pre-scoring, smoke-only): node-replacement
+turnover broke weighted degrees (deg_rel ~0.6) and was abandoned;
+sparsification was rejected (9805 collapses to 0.03 in the sparse regime).
+The exact delta-min 2-swap walk's support turnover saturates at 0.02-0.17
+on dense developed substrates regardless of budget (few free non-adjacent
+slots under exact degree preservation) — registered instrument limit;
+depth is therefore measured as CHURN = valid swaps per support edge.
+Mechanism: verbatim D10b B3 delta-min loop, attempt budget 3*r*m0 at
+stages r = 1, 8, 64, 512 (r=1 = exactly the D10b budget).
+
+Arms: T-DEV (bearer at work: development under the frozen mixture policy
+between stages, total budget = D10b lifetime development), T-NO (turnover
+only), T-X (matched-budget destroyer: whole weights relocated without
+degree compensation).
+
+Gates: R3a mean churn(T-NO, final) = 1.0962 >= 1.0 PASS (average support
+edge weight fully relocated at least once); R3b T-NO r=1 reproduces D10b
+stored rew_ratio_match with deviation 0.0 on all five pairs (exact
+mechanism identity); R1 mean ratio(T-DEV) = 0.9273 >= 0.80 PASS;
+R2 mean ratio(T-X) = 0.305 < 0.80 PASS.
+Verdict: D11_PERSISTENCE_DEGREE_LOCKED.
+
+Final ratios (r=512) per pair (DEV / NO / X): 9802 .8043 / .7687 / .0839;
+9805 1.1512 / 1.0 / .658; 9806 .9253 / .9618 / .1482; 9807 .9056 / .9826 /
+.0403; 9810 .8502 / 1.0011 / .5944. T-NO deg displacement exactly 0.0
+(asserted); T-DEV deg displacement .56-.67 (development moves degrees).
+
+Reading: at churn depth — every support edge's weight relocated on average
+at least once, degrees exactly preserved — frozen competency on the
+developed substrate is essentially intact (mean T-NO .9428). D10b's
+"degree-mediated rewiring survival" was shallow (support turnover <= 0.14);
+D11 shows it deepens correctly: survival is not an artifact of touching
+few edges. With the bearer simultaneously developing under its own frozen
+policy (T-DEV), persistence holds at mean .9273 while degrees themselves
+drift substantially. Destroying degree PLACEMENT at matched attempt budget
+(T-X) collapses competency to .305 — persistence is carrier-dependent,
+and the carrier is the same degree-placement code D10c identified.
+Descriptive: on 9802 — the pair where passive deep turnover did hurt
+(T-NO .7687 < .80) — working development protected (T-DEV .8043 > T-NO);
+on 9805 development under its own policy raised competency above baseline
+(1.15). Activity-vs-passthrough difference is pair-local, not scored.
+Descriptive: spectral rel-dist again mis-ranks (T-DEV spec .41-.71 with
+competency intact; T-NO spec .02-.14): structure-distance is no proxy for
+task state (third independent confirmation after D10c).
+
+Bearer Theory status: this is the persistence row the 2.0 edition was
+missing — competency of a developed bearer survives substantive material
+turnover of its substrate carrier while the bearer remains at work, and
+fails exactly when the carrier code (degree placement) is destroyed at
+matched budget. Scope: five gated pairs, one task class, functional
+competence only, churn ~1.1 (full weight pass over a stable support
+skeleton), not wholesale node replacement; support turnover 0.02-0.17
+is the instrument's reach under exact degree preservation.
+
+x99 replication: pair+SUMMARY lines byte-identical (`d11_x99_log.txt`).
+Artifacts: outputs/d11_turnover.json, d11_run_stdout.txt, d11_x99_log.txt.

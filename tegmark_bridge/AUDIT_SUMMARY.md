@@ -280,7 +280,7 @@ Expected: seed-deterministic numbers within ±0.1 z on reruns (fixed seeds).
 
 ## D-series (developmental architecture, 2026-12-05): ledger + run commands
 
-Full sections in RESULTS.md 5.44-5.61. Modules d0..d10c in tegmark_bridge/.
+Full sections in RESULTS.md 5.44-5.62. Modules d0..d10c in tegmark_bridge/.
 All D-series artifacts (json/npz/logs incl x99) are force-committed under
 tegmark_bridge/outputs/ (d10b_artifacts.npz, d10c_carrier.json etc.).
 
@@ -292,11 +292,15 @@ tegmark_bridge/outputs/ (d10b_artifacts.npz, d10c_carrier.json etc.).
 .venv/Scripts/python.exe tegmark_bridge/d10_relational_task.py  # 5.58 D10_NULL_RELATIONAL
 .venv/Scripts/python.exe tegmark_bridge/d10b_relational_task.py # 5.60 D10B_REL_POSITIVE (R1 margin .1114)
 .venv/Scripts/python.exe tegmark_bridge/d10c_rewire_carrier.py  # 5.61 DEGREE-PLACEMENT CARRIER (loads d10b artifacts)
+.venv/Scripts/python.exe tegmark_bridge/d11_turnover.py  # 5.62 D11_PERSISTENCE_DEGREE_LOCKED (loads d10b artifacts)
 
-Pre-registrations: D10 chain in D10_DESIGN_NOTE.md (7287048, e4e3c7d, e595d05).
+Pre-registrations: D10 chain in D10_DESIGN_NOTE.md (7287048, e4e3c7d, e595d05, 1ab49b8).
 x99 replication: all D-series pure-numpy runs bit-identical or within tol on
 ~/research/fourd (torch arms use ~/research/torchvenv).
 Headline: D10b first certified bearer-substrate relational identity
 (own .4203 vs crossed .3089); D10c localizes storage to per-node
 weighted-degree placement (E-arm collapse .1158, S-arm hold .9827).
-D-arc attribution question closed at this resolution.
+D-arc attribution question closed at this resolution. D11 persistence row:
+frozen competency survives churn-depth degree-preserving turnover at work
+(.9273) while matched placement destruction collapses (.305) —
+PERSISTENCE_DEGREE-LOCKED.
