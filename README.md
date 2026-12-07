@@ -4,18 +4,16 @@ An emerging research platform for higher-dimensional consciousness-like dynamics
 FourD combines a geometric consciousness simulation, GPU-accelerated ensemble experiments,
 phase-transition analysis, and a QRNG / latent-analysis pipeline in a single repo.
 
-> **Repo status (August 2026):** active development.  The GPU ensemble backend and
-> experiment suites are implemented and runnable.  A second research thread (April–August
-> 2026) grew out of Observer Patch Holography (OPH)-inspired boundary-negotiation work:
-> a modular `UniversalEngine` (swappable manifold/topology/fatigue), basin-gateway and
-> combinatorial-graph readouts, and — newest — a persistent **bearer state** layered on
-> top of the engine to test whether interface geometry is *constitutive* (gates which
-> competencies survive lesion/perturbation) rather than merely descriptive. See
-> [Boundary Negotiation / Interface-Competency Thread](#boundary-negotiation--interface-competency-thread)
-> below. The `src/` QRNG pipeline is partially bridged into this thread (see
-> `rqa_boundary_analysis.py`, `latent_boundary_mapping.py`) but not yet fully unified.
-> A planned `core/` package extraction and unified output schema are future work — see
-> [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+> **Repo status (December 2026):** active.  The interface-competency thread has become the
+> **pre-registered D-arc identity program** (`tegmark_bridge/`, RESULTS.md ledger through
+> §5.62): enacted literal body-knowledge grown from self-perception alone (D1, §5.45);
+> ~18× record-body non-transferability with structurally foreclosed escape (E10c, §§5.33-5.35);
+> the first relational bearer×substrate identity positive in the program (D10b, §5.60, margin
+> 0.1114 over a locked 0.08 gate, 5/5 pairs); its carrier isolated to per-node weighted-degree
+> placement (D10c, §5.61) with persistence riding the same code (D11, §5.62).  All runs
+> pre-registered before scoring, null-preserving (D4-D10 null battery §§5.50-5.58), and
+> byte-identically replicated on a second machine (X99).  A planned `core/` package extraction
+> and unified output schema remain future work — see [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 ---
 
