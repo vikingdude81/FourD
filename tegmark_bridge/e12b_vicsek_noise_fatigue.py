@@ -27,11 +27,12 @@ def main():
               (-1, 1), (0, 1), (1, 1)]
     eta = 0.4 if a.noise == "in" else 0.6
 
-    def sim(N, lam_fixed=None, record_lam=False):
+    def sim(N, lam_fixed=None, record_lam=False, force_arm=None):
+        arm = force_arm or a.arm
         pos = rng.random((N, 2)) * a.L
         th = rng.random(N) * np.pi * 2
-        lam = np.ones(N) if a.arm == "normal" else (
-            lam_fixed.copy() if a.arm == "null" else np.ones(N))
+        lam = np.ones(N) if arm == "normal" else (
+            lam_fixed.copy() if arm == "null" else np.ones(N))
         vx = np.cos(th); vy = np.sin(th)
         phi = []
         lam_hist = np.zeros(N)
@@ -77,7 +78,7 @@ def main():
             else:
                 newth = th[has] + lam[has] * dth
             th[has] = newth
-            if a.arm == "fatigue":
+            if arm == "fatigue":
                 usage = np.abs(lam[has] * dth)
                 lam[has] = np.clip(lam[has] - 0.0003 * usage
                                    + 0.0003 * (1 - lam[has]), 0.0, 1.0)
@@ -99,7 +100,7 @@ def main():
         lam_fixed = None
         if a.arm == "null":
             # calibrate: run fatigue coupling once to get per-particle mean lam
-            _, _, lm = sim(N, record_lam=True)
+            _, _, lm = sim(N, record_lam=True, force_arm="fatigue")
             lam_fixed = np.sort(lm)
         phi_m, phi_s, _ = sim(N, lam_fixed=lam_fixed,
                               record_lam=False)
