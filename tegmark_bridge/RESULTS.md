@@ -2385,3 +2385,20 @@ is the instrument's reach under exact degree preservation.
 
 x99 replication: pair+SUMMARY lines byte-identical (`d11_x99_log.txt`).
 Artifacts: outputs/d11_turnover.json, d11_run_stdout.txt, d11_x99_log.txt.
+
+## 5.63 External companion: CM wrap-event law = recordability variable of absence (2026-12-08, no new FourD sims)
+
+Public lane https://github.com/vikingdude81/computational-metaphysics
+(hidden-identification, periodized-Gaussian channel, lattice MLE, fully
+pre-registered). Registered draws 200–219 (v2.1) and 300–319 (v2.2
+follow-up) establish E = n·2Φ(−L1/2σ) as the single variable governing
+whether an inaccessible-form boundary is recordable: E=27 → 20/20
+detects; E=0.63 → 0/20 under stability-gated τ although 12/20 seeds
+contain a genuine boundary event; E≈2e-5 → all apparent detections are
+threshold artifacts (plane-null FPs vanish after τ recalibration;
+attempt-1 QA1 failure disclosed, ns≥902000 frozen). Companion doc:
+`CM_BRIDGE_2026-12-08.md`. Scope: identifiability-of-form only; no
+bearer/presence transfer (per §5.55 fixes). Method import: never
+calibrate a detection threshold against the same sample it scores
+(QA1 split-half), and calibration namespaces strictly disjoint from
+registered namespaces.
