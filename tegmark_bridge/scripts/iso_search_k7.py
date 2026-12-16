@@ -25,7 +25,7 @@ EDGES = list(itertools.combinations(range(N), 2))
 E = len(EDGES)  # 21
 NODE_EDGES = [[i for i, (u, v) in enumerate(EDGES) if u == k or v == k] for k in range(N)]
 TARGET_DEG = (7, 7, 7, 8, 8, 8, 9)
-TOTAL_EXTRA = 11
+TOTAL_EXTRA = 6  # endpoint extras sum to (54-42)=12 -> edge extras sum = 6 (I first wrote 11 from a bad degree sum: 7*3+8*3+9=54, not 64)
 
 def mat_mul(A, B):
     return [[sum(A[i][k] * B[k][j] for k in range(N)) for j in range(N)] for i in range(N)]
@@ -65,7 +65,7 @@ def worker(subset_range):
             chosen.append(b.bit_length() - 1)
             x ^= b
         ne = len(chosen)
-        if not (7 <= ne <= TOTAL_EXTRA):
+        if not (4 <= ne <= TOTAL_EXTRA):
             continue
         # H must cover all nodes and Delta_H <= 3
         cnt = [0] * N
@@ -79,9 +79,9 @@ def worker(subset_range):
             continue
         # backtrack extras 1|2 with node caps 3, total extra 11
         Wf = [0] * (N * N)
-        for eidx in chosen:
-            u, v = EDGES[eidx]
-            Wf[u * N + v] = Wf[v * N + u] = 1
+        for a in range(N):
+            for b in range(a + 1, N):
+                Wf[a * N + b] = Wf[b * N + a] = 1  # K7: EVERY edge has base weight 1
         caps_extra = [3] * N  # remaining extra budget per node (extra_i >=1 enforced by coverage + final degree check)
         chosen_edges = [EDGES[e] for e in chosen]
         def bt(i, used):
@@ -138,15 +138,16 @@ def main():
         bykey.setdefault((key, wm), []).append((Wf, m, deg))
     pairs = []
     for k, lst in bykey.items():
+        key_cp, wm = k
         if len(lst) < 2:
             continue
         for a, b in itertools.combinations(lst, 2):
             if a[0] != b[0] and a[1] != b[1]:
                 pairs.append({
-                    "key_charpoly": list(a[0][0]),
-                    "wmultiset": list(a[0][1]),
-                    "A": [list(a[1][i*N:(i+1)*N]) for i in range(N)],
-                    "B": [list(b[1][i*N:(i+1)*N]) for i in range(N)],
+                    "key_charpoly": list(key_cp),
+                    "wmultiset": list(wm),
+                    "A": [list(a[0][i*N:(i+1)*N]) for i in range(N)],
+                    "B": [list(b[0][i*N:(i+1)*N]) for i in range(N)],
                     "degA": list(a[2]), "degB": list(b[2]),
                     "mixA": list(a[1]), "mixB": list(b[1]),
                 })
