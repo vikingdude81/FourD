@@ -1,5 +1,5 @@
 # ATG Bridge — Arithmetic Tensor Geometry × FourD × Ozaki FP64 lane
-**STATUS: PROPOSAL — no gates run, no claims. Per L3 (two-sided pre-registration) each probe needs its own pre-reg before execution. Per standing gate this plan gets fresh-context cross-model review BEFORE any probe runs.**
+**STATUS: REVISED after fresh-context cross-model review (2026-12-15, ChatGPT web via BrowserOS neo — full transcript: `reviews/CHATGPT_REVIEW_ATG_BRIDGE_2026-12-15.md`). Verdicts: D12 revise-before-prereg (add Q_placement specificity + mixed-trace/directional-derivative instruments I3′/J_k + D12c isospectral challenge + holdout discipline); P-OZ1 REJECT Feng-arc gate → replace with arithmetic-certificate protocol; D13 demoted to exploratory only (Fermi function ≡ logistic sigmoid — fatal identification confound); gauge framing accept with revised wording (even/odd payoff decomposition, no derivative claim from γ=±0.9). Execution order per review: D12a → D12b → D12c → gauge-decomp → absence-interaction → revised-P-OZ1 → D13. No gates run; each probe still needs its own pre-reg (L3).**
 
 Sources on disk (`E:\research\arith-tensor-geometry\`):
 - `openai_arithmetic_tensor_geometry_2026-12-11.pdf` — primary (104 pp, unreviewed OpenAI corpus preprint)
