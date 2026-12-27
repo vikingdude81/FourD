@@ -59,7 +59,7 @@ def nrm_pair(x: wp.int64) -> wp.vec2f:
     h1 = wp.min(h1, wp.float32(0.999999))
     h3 = wp.max(hash_u(x + wp.int64(7919)), wp.float32(1e-6))
     h3 = wp.min(h3, wp.float32(0.999999))
-    rr = wp.sqrt(wp.log(wp.float32(1.0) / (wp.float32(1.0) - h1)))
+    rr = wp.sqrt(wp.float32(2.0) * wp.log(wp.float32(1.0) / (wp.float32(1.0) - h1)))
     th = wp.float32(6.283185307179586) * h3
     return wp.vec2f(rr * wp.cos(th), rr * wp.sin(th))
 
@@ -170,11 +170,14 @@ def make_kernel(NS, STEPS, fat_mode=0):
     return ue_agent
 
 # ------------------------- numpy reference (semantics) -----------------------
-def ue_ref(steps, en=0.0, n_agents=8, seed=1, fat_mode=0, P=None, MC=None):
+def ue_ref(steps, en=0.0, n_agents=8, seed=1, fat_mode=0, P=None, MC=None, ic=None):
     P = PREF if P is None else P.astype(np.float32)
     rng = np.random.RandomState(seed)
-    u = rng.randn(n_agents, 4).astype(np.float32)
-    u = u / np.linalg.norm(u, axis=1, keepdims=True)
+    if ic is None:
+        u = rng.randn(n_agents, 4).astype(np.float32)
+        u = u / np.linalg.norm(u, axis=1, keepdims=True)
+    else:
+        u = np.asarray(ic, dtype=np.float32)
     fat = np.zeros((n_agents, P.shape[0]), np.float32)
     CL = np.zeros((n_agents, steps), np.float32)
     BAS = np.zeros((n_agents, steps), np.int16)

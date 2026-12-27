@@ -1,0 +1,76 @@
+{
+ "prereg": "wu-dist-2026-12-26",
+ "passed": true,
+ "seed0": 4200,
+ "reps": 64,
+ "steps": 4000,
+ "fat_mode": 0,
+ "pars": {
+  "steering": 0.707,
+  "frate": 0.217,
+  "en": 0.25,
+  "beta": 11.375,
+  "recov": 0.025,
+  "floor": 0.05,
+  "nw": 0.6
+ },
+ "wall_warp_s": 3.839,
+ "wall_cpu_s": 3.481,
+ "speedup_walltime": 0.9,
+ "per_observable": [
+  {
+   "observable": "clarity_mean",
+   "mean_warp": 0.3051322400569916,
+   "mean_cpu": 0.30519902938976884,
+   "abs_diff": 6.678933277726173e-05,
+   "pooled_sd": 0.0007329870437708053,
+   "ks_stat": 0.125,
+   "ks_p": 0.7035732508935619,
+   "G1_EQUIV": true,
+   "G2_KS": true
+  },
+  {
+   "observable": "basin_churn",
+   "mean_warp": 0.3909440104166667,
+   "mean_cpu": 0.39185416666666667,
+   "abs_diff": 0.0009101562499999605,
+   "pooled_sd": 0.004087377815870216,
+   "ks_stat": 0.140625,
+   "ks_p": 0.5550743827707426,
+   "G1_EQUIV": true,
+   "G2_KS": true
+  },
+  {
+   "observable": "dsu_churn",
+   "mean_warp": 0.8748847656250001,
+   "mean_cpu": 0.874935546875,
+   "abs_diff": 5.0781249999909406e-05,
+   "pooled_sd": 0.0020064029982535462,
+   "ks_stat": 0.09375,
+   "ks_p": 0.9439990378651473,
+   "G1_EQUIV": true,
+   "G2_KS": true
+  },
+  {
+   "observable": "basin_entropy",
+   "mean_warp": 0.6614530438878363,
+   "mean_cpu": 0.6632127060859833,
+   "abs_diff": 0.0017596621981469385,
+   "pooled_sd": 0.0062818121881055315,
+   "ks_stat": 0.140625,
+   "ks_p": 0.5550743827707426,
+   "G1_EQUIV": true,
+   "G2_KS": true
+  },
+  {
+   "observable": "sanity_clarity[warp]",
+   "mean": 0.3051322400569916,
+   "G3_SANITY": true
+  },
+  {
+   "observable": "sanity_clarity[cpu]",
+   "mean": 0.30519902938976884,
+   "G3_SANITY": true
+  }
+ ]
+}
